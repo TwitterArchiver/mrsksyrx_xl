@@ -1,0 +1,307 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1934880636319485955",
+    "conversation_id": "2111664396477026351",
+    "created_at": "2026-10-19T02:43:07.000Z",
+    "display_text_range": [
+      27,
+      28
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-19T03:43:07.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2112011632658526532"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 10,
+          "id": "1512456859776851972",
+          "start": 0,
+          "username": "wanliyan3"
+        },
+        {
+          "end": 26,
+          "id": "2038173281170194432",
+          "start": 11,
+          "username": "CandyflossTian"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2112011632658526532",
+    "in_reply_to_user_id": "1512456859776851972",
+    "lang": "qme",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2111781490992558300",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@wanliyan3 @CandyflossTian 😭"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1934880636319485955",
+        "conversation_id": "2111664396477026351",
+        "created_at": "2026-10-19T02:43:07.000Z",
+        "display_text_range": [
+          27,
+          28
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-19T03:43:07.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2112011632658526532"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "1512456859776851972",
+              "start": 0,
+              "username": "wanliyan3"
+            },
+            {
+              "end": 26,
+              "id": "2038173281170194432",
+              "start": 11,
+              "username": "CandyflossTian"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2112011632658526532",
+        "in_reply_to_user_id": "1512456859776851972",
+        "lang": "qme",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2111781490992558300",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@wanliyan3 @CandyflossTian 😭"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1512456859776851972",
+        "conversation_id": "2111664396477026351",
+        "created_at": "2026-10-18T11:28:37.000Z",
+        "display_text_range": [
+          16,
+          30
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-18T12:28:37.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2111781490992558300"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "2038173281170194432",
+              "start": 0,
+              "username": "CandyflossTian"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111781490992558300",
+        "in_reply_to_user_id": "2038173281170194432",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 61,
+          "like_count": 2,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2111664396477026351",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@CandyflossTian 問題是沒被煩過，要怎麼嫌呢？"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-06-17T07:48:01.000Z",
+        "description": "MtF/小证2026.6/家长党/持证含糖 2026.10.5/DIY HRT 26.5.10-6.22/诞生日2009.10.10/高一休学/175cm/63kg/重庆&苏州/想要变可爱/友所有人/同类贴贴/缺爱/INFP-T/双/二次元/音游/百合/术力口\n详细自介→https://t.co/P1QvnGUZDW",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "i.sgexilq.com",
+                "end": 159,
+                "expanded_url": "https://i.sgexilq.com",
+                "start": 136,
+                "url": "https://t.co/P1QvnGUZDW"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "sgexilq.com",
+                "end": 23,
+                "expanded_url": "https://sgexilq.com",
+                "start": 0,
+                "url": "https://t.co/lYYLB3nMq8"
+              }
+            ]
+          }
+        },
+        "id": "1934880636319485955",
+        "is_identity_verified": false,
+        "location": "谢谢你，让我做了一场甜甜的梦",
+        "most_recent_tweet_id": "2112011632658526532",
+        "name": "雪泠酱🍥🏳️‍⚧️",
+        "pinned_tweet_id": "2102392920439734600",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1934880636319485955/1772993220",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2096590535536603136/BS8SOQEU_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 540,
+          "following_count": 718,
+          "like_count": 6461,
+          "listed_count": 0,
+          "media_count": 77,
+          "tweet_count": 704
+        },
+        "url": "https://t.co/lYYLB3nMq8",
+        "username": "mrsksyrx_xl",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-04-08T15:48:30.000Z",
+        "description": "這裡是組長拿鐵",
+        "id": "1512456859776851972",
+        "is_identity_verified": false,
+        "location": "高雄",
+        "most_recent_tweet_id": "2111977260521783387",
+        "name": "拿铁🇹🇼",
+        "pinned_tweet_id": "2111886621503271029",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1512456859776851972/1785590479",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2098415298408017920/C1BSicbH_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 264,
+          "following_count": 745,
+          "like_count": 2361,
+          "listed_count": 0,
+          "media_count": 173,
+          "tweet_count": 2272
+        },
+        "url": "",
+        "username": "wanliyan3",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-03-29T08:36:02.000Z",
+        "description": "19岁｜无证含糖｜超级喜欢长头发！｜药物重度依赖｜双相｜进食障碍｜会🔪手｜可爱的mtx｜病娇重力｜想要很多好朋友｜非常孤独.......\n最好的姐姐同时也是爱人.@LingYuejiejie\n个人小号.@tangtangmianhua\n匿名提问:https://t.co/hvKroraiKM",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 95,
+                "start": 81,
+                "username": "LingYuejiejie"
+              },
+              {
+                "end": 117,
+                "start": 101,
+                "username": "tangtangmianhua"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "ngl.link/candyflosstian",
+                "end": 146,
+                "expanded_url": "https://ngl.link/candyflosstian",
+                "start": 123,
+                "url": "https://t.co/hvKroraiKM"
+              }
+            ]
+          }
+        },
+        "id": "2038173281170194432",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2111833997013917984",
+        "name": "田村棉花糖🍥",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2038173281170194432/1782554656",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2070810392532840448/ud7xN0ts_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1366,
+          "following_count": 599,
+          "like_count": 230,
+          "listed_count": 4,
+          "media_count": 69,
+          "tweet_count": 455
+        },
+        "url": "",
+        "username": "CandyflossTian",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

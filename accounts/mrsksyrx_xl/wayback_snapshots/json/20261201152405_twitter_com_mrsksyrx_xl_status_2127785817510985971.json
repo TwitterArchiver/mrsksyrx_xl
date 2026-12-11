@@ -1,0 +1,295 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1934880636319485955",
+    "conversation_id": "2127769630945198468",
+    "created_at": "2026-12-01T15:24:05.000Z",
+    "display_text_range": [
+      15,
+      34
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-01T16:24:05.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2127785817510985971"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "1935394687084544003",
+          "start": 0,
+          "username": "Richelieu_ego"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2127785817510985971",
+    "in_reply_to_user_id": "1935394687084544003",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2127769630945198468",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Richelieu_ego 哇哇，好厉害的样子ww\n这是什么捏（？"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 3120,
+        "media_key": "3_2127769616470691841",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HYdbMVma0AEYlL8.jpg",
+        "width": 1440
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1934880636319485955",
+        "conversation_id": "2127769630945198468",
+        "created_at": "2026-12-01T15:24:05.000Z",
+        "display_text_range": [
+          15,
+          34
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-01T16:24:05.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2127785817510985971"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "1935394687084544003",
+              "start": 0,
+              "username": "Richelieu_ego"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127785817510985971",
+        "in_reply_to_user_id": "1935394687084544003",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2127769630945198468",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Richelieu_ego 哇哇，好厉害的样子ww\n这是什么捏（？"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2127769616470691841"
+          ]
+        },
+        "author_id": "1935394687084544003",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2127769630945198468",
+        "created_at": "2026-12-01T14:19:46.000Z",
+        "display_text_range": [
+          0,
+          17
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-01T15:19:46.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2127769630945198468"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/YiBjLVubjj",
+              "end": 41,
+              "expanded_url": "https://x.com/Richelieu_ego/status/2127769630945198468/photo/1",
+              "media_key": "3_2127769616470691841",
+              "start": 18,
+              "url": "https://t.co/YiBjLVubjj"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2127769630945198468",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2127769616470691841"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 45,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "今日进展\nqqtg部分一笔没动。。 https://t.co/YiBjLVubjj"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-06-17T07:48:01.000Z",
+        "description": "跨女MtF🏳️‍⚧️｜小证家长党｜持证含糖 HRT2026.10.5\n诞生日2009.10.10｜高一休学｜175/64｜重庆&苏州\nINFP-T/双｜二次元/音游/百合/术力口\n想要变可爱呜呜｜有人能陪陪咱嘛喵qwq\n匿名提问：https://t.co/kvG9RGwV1R",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "ngl.sgexilq.com",
+                "end": 138,
+                "expanded_url": "http://ngl.sgexilq.com",
+                "start": 115,
+                "url": "https://t.co/kvG9RGwV1R"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "i.sgexilq.com",
+                "end": 23,
+                "expanded_url": "https://i.sgexilq.com",
+                "start": 0,
+                "url": "https://t.co/P1QvnGUZDW"
+              }
+            ]
+          }
+        },
+        "id": "1934880636319485955",
+        "is_identity_verified": false,
+        "location": "谢谢你，让我做了一场甜甜的梦",
+        "most_recent_tweet_id": "2127785817510985971",
+        "name": "雪泠酱🍥🏳️‍⚧️",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1934880636319485955/1772993220",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2096590535536603136/BS8SOQEU_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 640,
+          "following_count": 894,
+          "like_count": 7787,
+          "listed_count": 0,
+          "media_count": 82,
+          "tweet_count": 985
+        },
+        "url": "https://t.co/P1QvnGUZDW",
+        "username": "mrsksyrx_xl",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-06-18T17:50:35.000Z",
+        "description": "/ 全推最尊重木桶飯之人 / 碎碎念。偶尔产粮 / 日子人\n🥰:@zqtlovekris99",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 46,
+                "start": 32,
+                "username": "zqtlovekris99"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "richelieu-cassette.com",
+                "end": 23,
+                "expanded_url": "https://richelieu-cassette.com/",
+                "start": 0,
+                "url": "https://t.co/KR6MUL1gDI"
+              }
+            ]
+          }
+        },
+        "id": "1935394687084544003",
+        "is_identity_verified": false,
+        "location": "Zolpidem Union",
+        "most_recent_tweet_id": "2127772925667442854",
+        "name": "只是个八级法战黎塞留？！",
+        "pinned_tweet_id": "2095683539606147508",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1935394687084544003/1786687483",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2126112503377920000/TX_lqfSS_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 338,
+          "following_count": 236,
+          "like_count": 645,
+          "listed_count": 0,
+          "media_count": 53,
+          "tweet_count": 466
+        },
+        "url": "https://t.co/KR6MUL1gDI",
+        "username": "Richelieu_ego",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

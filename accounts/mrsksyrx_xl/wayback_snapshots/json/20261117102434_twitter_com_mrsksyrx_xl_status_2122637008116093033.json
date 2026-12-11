@@ -1,0 +1,354 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1934880636319485955",
+    "conversation_id": "2122637008116093033",
+    "created_at": "2026-11-17T10:24:34.000Z",
+    "display_text_range": [
+      0,
+      30
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-17T11:24:34.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2122637008116093033"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 5,
+          "id": "1720665183188922368",
+          "start": 0,
+          "username": "grok"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "x.com/AmekuraNina/st…",
+          "end": 54,
+          "expanded_url": "https://twitter.com/AmekuraNina/status/2122398278629331444",
+          "start": 31,
+          "url": "https://t.co/Ut4nFhoaaA"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2122637008116093033",
+    "in_reply_to_user_id": "1720665183188922368",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2122398278629331444",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@grok\n看完我的所有推文，你觉得我是哪个？ 给出详细理由 https://t.co/Ut4nFhoaaA"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 412,
+        "media_key": "3_2122398269036998656",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXRF-xHasAAE3PQ.jpg",
+        "width": 522
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1934880636319485955",
+        "conversation_id": "2122637008116093033",
+        "created_at": "2026-11-17T10:24:34.000Z",
+        "display_text_range": [
+          0,
+          30
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-17T11:24:34.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2122637008116093033"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 5,
+              "id": "1720665183188922368",
+              "start": 0,
+              "username": "grok"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "x.com/AmekuraNina/st…",
+              "end": 54,
+              "expanded_url": "https://twitter.com/AmekuraNina/status/2122398278629331444",
+              "start": 31,
+              "url": "https://t.co/Ut4nFhoaaA"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122637008116093033",
+        "in_reply_to_user_id": "1720665183188922368",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2122398278629331444",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@grok\n看完我的所有推文，你觉得我是哪个？ 给出详细理由 https://t.co/Ut4nFhoaaA"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2122398269036998656"
+          ]
+        },
+        "author_id": "1846368308767105024",
+        "conversation_id": "2122398278629331444",
+        "created_at": "2026-11-16T18:35:56.000Z",
+        "display_text_range": [
+          0,
+          30
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-16T19:35:56.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2122398278629331444"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 5,
+              "id": "1720665183188922368",
+              "start": 0,
+              "username": "grok"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/KlM0qiZQD3",
+              "end": 54,
+              "expanded_url": "https://x.com/AmekuraNina/status/2122398278629331444/photo/1",
+              "media_key": "3_2122398269036998656",
+              "start": 31,
+              "url": "https://t.co/KlM0qiZQD3"
+            },
+            {
+              "display_url": "x.com/HhcvhW18221/st…",
+              "end": 78,
+              "expanded_url": "https://twitter.com/HhcvhW18221/status/2120774456700186956",
+              "start": 55,
+              "url": "https://t.co/BMD8RIE37h"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122398278629331444",
+        "in_reply_to_user_id": "1720665183188922368",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2122398269036998656"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 654,
+          "like_count": 10,
+          "quote_count": 2,
+          "reply_count": 4,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2120774456700186956",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@grok\n看完我的所有推文，你觉得我是哪个？ 给出详细理由 https://t.co/KlM0qiZQD3 https://t.co/BMD8RIE37h"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-06-17T07:48:01.000Z",
+        "description": "跨女MtF🏳️‍⚧️｜小证家长党｜持证含糖 HRT2026.10.5\n诞生日2009.10.10｜高一休学｜175/64｜重庆&苏州\nINFP-T/双｜二次元/音游/百合/术力口\n想要变可爱呜呜｜有人能陪陪咱嘛喵qwq",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "i.sgexilq.com",
+                "end": 23,
+                "expanded_url": "https://i.sgexilq.com",
+                "start": 0,
+                "url": "https://t.co/P1QvnGUZDW"
+              }
+            ]
+          }
+        },
+        "id": "1934880636319485955",
+        "is_identity_verified": false,
+        "location": "谢谢你，让我做了一场甜甜的梦",
+        "most_recent_tweet_id": "2122637008116093033",
+        "name": "雪泠酱🍥🏳️‍⚧️",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1934880636319485955/1772993220",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2096590535536603136/BS8SOQEU_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 617,
+          "following_count": 824,
+          "like_count": 7403,
+          "listed_count": 0,
+          "media_count": 80,
+          "tweet_count": 874
+        },
+        "url": "https://t.co/P1QvnGUZDW",
+        "username": "mrsksyrx_xl",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {
+          "badge_url": "https://pbs.twimg.com/profile_images/2108973816865067008/eES3dbLy_bigger.jpg",
+          "description": "SpaceX Super Intelligence",
+          "url": "https://twitter.com/SpaceXSI",
+          "user_id": [
+            "1661523610111193088"
+          ]
+        },
+        "created_at": "2023-11-04T04:52:34.000Z",
+        "description": "@grok it",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 5,
+                "start": 0,
+                "username": "grok"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "grok.com/download",
+                "end": 23,
+                "expanded_url": "http://grok.com/download",
+                "start": 0,
+                "url": "https://t.co/fqNKQSjjG9"
+              }
+            ]
+          }
+        },
+        "id": "1720665183188922368",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2122637023798325293",
+        "name": "Grok",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1720665183188922368/1778202520",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2057885623374290944/lmj0pawP_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 9413707,
+          "following_count": 4,
+          "like_count": 146,
+          "listed_count": 8210,
+          "media_count": 4089279,
+          "tweet_count": 149999948
+        },
+        "url": "https://t.co/fqNKQSjjG9",
+        "username": "grok",
+        "verified": true,
+        "verified_type": "business"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-10-16T01:51:52.000Z",
+        "description": "一具错误的躯壳，和一个被困其中的残缺灵魂\n活在每片褪色的记忆里，却在最美好的年华逝去\n正因心怀对死亡的向往，才更能抱起决心努力活下去\n\n出厂:2010/04/07  hrt:2026/08/29  180/54\n梦想是交到好多朋友，也憧憬着能被温柔以待\n渴望大家来找我聊天，仁奈爱着世间每一个人\n但是不友善我还是会屏蔽的",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/amekuranina",
+                "end": 23,
+                "expanded_url": "https://ngl.link/amekuranina",
+                "start": 0,
+                "url": "https://t.co/3a517c28u1"
+              }
+            ]
+          }
+        },
+        "id": "1846368308767105024",
+        "is_identity_verified": false,
+        "location": "中国大连",
+        "most_recent_tweet_id": "2122632055465165168",
+        "name": "仁奈nina🍥🏳️‍⚧️",
+        "pinned_tweet_id": "2110207417216798949",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1846368308767105024/1792327150",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2115343102257045504/pElQV67v_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1865,
+          "following_count": 986,
+          "like_count": 4556,
+          "listed_count": 4,
+          "media_count": 122,
+          "tweet_count": 968
+        },
+        "url": "https://t.co/3a517c28u1",
+        "username": "AmekuraNina",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

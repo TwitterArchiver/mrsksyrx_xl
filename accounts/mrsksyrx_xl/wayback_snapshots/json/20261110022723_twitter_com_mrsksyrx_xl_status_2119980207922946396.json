@@ -1,0 +1,251 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1934880636319485955",
+    "conversation_id": "2119820758117667252",
+    "created_at": "2026-11-10T02:27:23.000Z",
+    "display_text_range": [
+      13,
+      25
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-10T03:27:23.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2119980207922946396"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "2104613534231621632",
+          "start": 0,
+          "username": "negi_mk39xx"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2119980207922946396",
+    "in_reply_to_user_id": "2104613534231621632",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2119820758117667252",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@negi_mk39xx 姐姐不可以死喵嗚嗚😭😭😭"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1934880636319485955",
+        "conversation_id": "2119820758117667252",
+        "created_at": "2026-11-10T02:27:23.000Z",
+        "display_text_range": [
+          13,
+          25
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-10T03:27:23.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2119980207922946396"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "2104613534231621632",
+              "start": 0,
+              "username": "negi_mk39xx"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2119980207922946396",
+        "in_reply_to_user_id": "2104613534231621632",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2119820758117667252",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@negi_mk39xx 姐姐不可以死喵嗚嗚😭😭😭"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2104613534231621632",
+        "conversation_id": "2119820758117667252",
+        "created_at": "2026-11-09T15:53:47.000Z",
+        "display_text_range": [
+          0,
+          142
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-09T16:53:47.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2119820758117667252"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2119820758117667252",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1,
+          "impression_count": 320,
+          "like_count": 5,
+          "quote_count": 0,
+          "reply_count": 3,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "关于自杀，我应该会选择几年前失败的那次类似的，用超量安眠药+延时+电击，并且配上全套锁定装置和生命监测装置，确保生命结束\n第二选择是使用高浓度氮气面罩，在密闭空间内结束，可能需要一个密闭环境和工业防毒面具\n我应该会在最近起草医嘱、遗体捐赠和资产分配并且寻找法律公证。我认为尊严很重要。"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-06-17T07:48:01.000Z",
+        "description": "MtF/小证2026.6/家长党/持证含糖 HRT2026.10.5/诞生日2009.10.10/高一休学/175cm/64kg/重庆&苏州/想要变可爱/友所有人/同类贴贴/缺爱/INFP-T/双/二次元/音游/百合/术力口\n详细自介→https://t.co/P1QvnGUZDW",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "i.sgexilq.com",
+                "end": 141,
+                "expanded_url": "https://i.sgexilq.com",
+                "start": 118,
+                "url": "https://t.co/P1QvnGUZDW"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "sgexilq.com",
+                "end": 23,
+                "expanded_url": "https://sgexilq.com",
+                "start": 0,
+                "url": "https://t.co/lYYLB3nMq8"
+              }
+            ]
+          }
+        },
+        "id": "1934880636319485955",
+        "is_identity_verified": false,
+        "location": "谢谢你，让我做了一场甜甜的梦",
+        "most_recent_tweet_id": "2119980207922946396",
+        "name": "雪泠酱🍥🏳️‍⚧️",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1934880636319485955/1772993220",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2096590535536603136/BS8SOQEU_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 584,
+          "following_count": 782,
+          "like_count": 7071,
+          "listed_count": 0,
+          "media_count": 80,
+          "tweet_count": 814
+        },
+        "url": "https://t.co/lYYLB3nMq8",
+        "username": "mrsksyrx_xl",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-09-28T16:50:16.000Z",
+        "description": "一只笨葱🌱，会倒栽和猫猫叫🐱，会涩涩和发电⚡咕噜咕噜咕噜咕\nMtF HRT 24.1.31 | SRS 26.2.14 | 抑郁焦虑双相 | 视力残障 | 在校女大 | 独立开发者 | 抚蒂魔 | 拉拉 最好的姐姐 @RrkWM10400",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 119,
+                "start": 108,
+                "username": "RrkWM10400"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "snowmiku-home.top/ask",
+                "end": 23,
+                "expanded_url": "https://snowmiku-home.top/ask",
+                "start": 0,
+                "url": "https://t.co/sdlYqlFhdJ"
+              }
+            ]
+          }
+        },
+        "id": "2104613534231621632",
+        "is_identity_verified": false,
+        "location": "提问箱→",
+        "most_recent_tweet_id": "2119903917794562296",
+        "name": "酱葱🌈",
+        "pinned_tweet_id": "2116218277764771922",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2104613534231621632/1791751036",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2109382848407097344/IpB3HrcS_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 729,
+          "following_count": 65,
+          "like_count": 164,
+          "listed_count": 4,
+          "media_count": 18,
+          "tweet_count": 115
+        },
+        "url": "https://t.co/sdlYqlFhdJ",
+        "username": "negi_mk39xx",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

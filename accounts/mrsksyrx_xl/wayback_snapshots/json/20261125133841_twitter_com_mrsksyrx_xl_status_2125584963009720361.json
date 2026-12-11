@@ -1,0 +1,237 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1934880636319485955",
+    "conversation_id": "2125584963009720361",
+    "created_at": "2026-11-25T13:38:41.000Z",
+    "display_text_range": [
+      0,
+      120
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-25T14:38:41.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2125584963009720361"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 19,
+          "id": "1573576966900715520",
+          "start": 3,
+          "username": "3440585173Kenny"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2125584963009720361",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 2
+    },
+    "referenced_tweets": [
+      {
+        "id": "2125405075728474185",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @3440585173Kenny: 好吧，外表真的能改变一个人的社交圈……\n在尝试无性别穿搭作为RLE过渡的时候发现之前交的朋友似乎像是在看异类一样看我，似乎想把我切割了😰\n很难绷住，可能他们真的是按照性别来划分自己应该和谁做朋友的😅"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1934880636319485955",
+        "conversation_id": "2125584963009720361",
+        "created_at": "2026-11-25T13:38:41.000Z",
+        "display_text_range": [
+          0,
+          120
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-25T14:38:41.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2125584963009720361"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 19,
+              "id": "1573576966900715520",
+              "start": 3,
+              "username": "3440585173Kenny"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125584963009720361",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 2
+        },
+        "referenced_tweets": [
+          {
+            "id": "2125405075728474185",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @3440585173Kenny: 好吧，外表真的能改变一个人的社交圈……\n在尝试无性别穿搭作为RLE过渡的时候发现之前交的朋友似乎像是在看异类一样看我，似乎想把我切割了😰\n很难绷住，可能他们真的是按照性别来划分自己应该和谁做朋友的😅"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1573576966900715520",
+        "conversation_id": "2125405075728474185",
+        "created_at": "2026-11-25T01:43:52.000Z",
+        "display_text_range": [
+          0,
+          99
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-25T02:43:52.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2125405075728474185"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2125405075728474185",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 5,
+          "impression_count": 3118,
+          "like_count": 73,
+          "quote_count": 0,
+          "reply_count": 9,
+          "retweet_count": 2
+        },
+        "reply_settings": "everyone",
+        "text": "好吧，外表真的能改变一个人的社交圈……\n在尝试无性别穿搭作为RLE过渡的时候发现之前交的朋友似乎像是在看异类一样看我，似乎想把我切割了😰\n很难绷住，可能他们真的是按照性别来划分自己应该和谁做朋友的😅"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-06-17T07:48:01.000Z",
+        "description": "跨女MtF🏳️‍⚧️｜小证家长党｜持证含糖 HRT2026.10.5\n诞生日2009.10.10｜高一休学｜175/64｜重庆&苏州\nINFP-T/双｜二次元/音游/百合/术力口\n想要变可爱呜呜｜有人能陪陪咱嘛喵qwq\n匿名提问：https://t.co/kvG9RGwV1R",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "ngl.sgexilq.com",
+                "end": 138,
+                "expanded_url": "http://ngl.sgexilq.com",
+                "start": 115,
+                "url": "https://t.co/kvG9RGwV1R"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "i.sgexilq.com",
+                "end": 23,
+                "expanded_url": "https://i.sgexilq.com",
+                "start": 0,
+                "url": "https://t.co/P1QvnGUZDW"
+              }
+            ]
+          }
+        },
+        "id": "1934880636319485955",
+        "is_identity_verified": false,
+        "location": "谢谢你，让我做了一场甜甜的梦",
+        "most_recent_tweet_id": "2125584963009720361",
+        "name": "雪泠酱🍥🏳️‍⚧️",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1934880636319485955/1772993220",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2096590535536603136/BS8SOQEU_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 637,
+          "following_count": 880,
+          "like_count": 7730,
+          "listed_count": 0,
+          "media_count": 80,
+          "tweet_count": 955
+        },
+        "url": "https://t.co/P1QvnGUZDW",
+        "username": "mrsksyrx_xl",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2022-09-24T07:36:05.000Z",
+        "description": "birth🎂06.11.16｜ESTP｜UNNC AE｜🏳‍⚧️｜\n出没于宁波/杭州，微社恐但欢迎来找我聊天鸭\n人生最大的珍宝：@Jeffrey20011221",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 80,
+                "start": 64,
+                "username": "Jeffrey20011221"
+              }
+            ]
+          }
+        },
+        "id": "1573576966900715520",
+        "is_identity_verified": false,
+        "location": "Nottingham, England",
+        "most_recent_tweet_id": "2125534800333398306",
+        "name": "渡辺 カい",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1573576966900715520/1738336295",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2040112825427992576/U7s91xrr_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 24,
+          "following_count": 71,
+          "like_count": 174,
+          "listed_count": 0,
+          "media_count": 11,
+          "tweet_count": 67
+        },
+        "url": "",
+        "username": "3440585173Kenny",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

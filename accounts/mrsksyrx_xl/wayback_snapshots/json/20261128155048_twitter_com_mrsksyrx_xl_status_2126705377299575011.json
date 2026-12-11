@@ -1,0 +1,247 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1934880636319485955",
+    "conversation_id": "2126705377299575011",
+    "created_at": "2026-11-28T15:50:48.000Z",
+    "display_text_range": [
+      0,
+      86
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-28T16:50:48.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2126705377299575011"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "2007024792172699649",
+          "start": 3,
+          "username": "Yzmtsky6666"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2126705377299575011",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 26
+    },
+    "referenced_tweets": [
+      {
+        "id": "2126606676635926942",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @Yzmtsky6666: 采访取消了，因为徐师傅刚刚收到官方警告，要停止拍摄和下架一切与跨性别相关的内容\n以前的视频也要删了\n看样子境内网络对跨性别的封锁愈加严重了"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1934880636319485955",
+        "conversation_id": "2126705377299575011",
+        "created_at": "2026-11-28T15:50:48.000Z",
+        "display_text_range": [
+          0,
+          86
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-28T16:50:48.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2126705377299575011"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "2007024792172699649",
+              "start": 3,
+              "username": "Yzmtsky6666"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126705377299575011",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 26
+        },
+        "referenced_tweets": [
+          {
+            "id": "2126606676635926942",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @Yzmtsky6666: 采访取消了，因为徐师傅刚刚收到官方警告，要停止拍摄和下架一切与跨性别相关的内容\n以前的视频也要删了\n看样子境内网络对跨性别的封锁愈加严重了"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2007024792172699649",
+        "conversation_id": "2126606676635926942",
+        "created_at": "2026-11-28T09:18:36.000Z",
+        "display_text_range": [
+          0,
+          69
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-28T10:18:36.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2126606676635926942"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2126606676635926942",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 48,
+          "impression_count": 27653,
+          "like_count": 330,
+          "quote_count": 13,
+          "reply_count": 36,
+          "retweet_count": 26
+        },
+        "reply_settings": "everyone",
+        "text": "采访取消了，因为徐师傅刚刚收到官方警告，要停止拍摄和下架一切与跨性别相关的内容\n以前的视频也要删了\n看样子境内网络对跨性别的封锁愈加严重了"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-06-17T07:48:01.000Z",
+        "description": "跨女MtF🏳️‍⚧️｜小证家长党｜持证含糖 HRT2026.10.5\n诞生日2009.10.10｜高一休学｜175/64｜重庆&苏州\nINFP-T/双｜二次元/音游/百合/术力口\n想要变可爱呜呜｜有人能陪陪咱嘛喵qwq\n匿名提问：https://t.co/kvG9RGwV1R",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "ngl.sgexilq.com",
+                "end": 138,
+                "expanded_url": "http://ngl.sgexilq.com",
+                "start": 115,
+                "url": "https://t.co/kvG9RGwV1R"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "i.sgexilq.com",
+                "end": 23,
+                "expanded_url": "https://i.sgexilq.com",
+                "start": 0,
+                "url": "https://t.co/P1QvnGUZDW"
+              }
+            ]
+          }
+        },
+        "id": "1934880636319485955",
+        "is_identity_verified": false,
+        "location": "谢谢你，让我做了一场甜甜的梦",
+        "most_recent_tweet_id": "2126705377299575011",
+        "name": "雪泠酱🍥🏳️‍⚧️",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1934880636319485955/1772993220",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2096590535536603136/BS8SOQEU_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 641,
+          "following_count": 891,
+          "like_count": 7769,
+          "listed_count": 0,
+          "media_count": 81,
+          "tweet_count": 976
+        },
+        "url": "https://t.co/P1QvnGUZDW",
+        "username": "mrsksyrx_xl",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-01-02T09:43:04.000Z",
+        "description": "tg群邀请链:https://t.co/TFLondy2En\nhttps://t.co/asUqL9odwU\nmtx？🏳️‍⚧️|在极致的理性与感性间反复横跳|进步主义者|高敏型|生物爱好者|不od，远离成瘾物|无性别刻板，性取向立场|相信自由意志与个体的主观能动性|相信人造子宫是让全人类通向平等的希望。",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "t.me/yzmtsky6666",
+                "end": 30,
+                "expanded_url": "https://t.me/yzmtsky6666",
+                "start": 7,
+                "url": "https://t.co/TFLondy2En"
+              },
+              {
+                "display_url": "ngl.link/yzmtsky6666",
+                "end": 54,
+                "expanded_url": "https://ngl.link/yzmtsky6666",
+                "start": 31,
+                "url": "https://t.co/asUqL9odwU"
+              }
+            ]
+          }
+        },
+        "id": "2007024792172699649",
+        "is_identity_verified": false,
+        "location": "世界的尽头",
+        "most_recent_tweet_id": "2126687462668087547",
+        "name": "Yzmt🏳️‍⚧️",
+        "pinned_tweet_id": "2123972175400944107",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2007024792172699649/1795366266",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2124546226989236224/sL4cEpXl_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3647,
+          "following_count": 574,
+          "like_count": 7053,
+          "listed_count": 6,
+          "media_count": 122,
+          "tweet_count": 2771
+        },
+        "url": "",
+        "username": "Yzmtsky6666",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

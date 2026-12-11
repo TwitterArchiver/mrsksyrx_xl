@@ -1,0 +1,239 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1934880636319485955",
+    "conversation_id": "2117585810652291109",
+    "created_at": "2026-11-03T11:52:54.000Z",
+    "display_text_range": [
+      0,
+      120
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-03T12:52:54.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2117585810652291109"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 19,
+          "id": "1870315714638385152",
+          "start": 3,
+          "username": "Murong_WangKezi"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2117585810652291109",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 2
+    },
+    "referenced_tweets": [
+      {
+        "id": "2117466803404251419",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @Murong_WangKezi: 我们几个下课的时候在一起聊天，我同桌下意识靠在我身上\n她说这说明已经完全接纳我了w，就是把我当同性的那种\n不过可惜的是确实不方便一起贴贴呢呜呜，我要是再pass一点就好了🥺（不过还是有点开心的嘿嘿）"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1934880636319485955",
+        "conversation_id": "2117585810652291109",
+        "created_at": "2026-11-03T11:52:54.000Z",
+        "display_text_range": [
+          0,
+          120
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-03T12:52:54.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2117585810652291109"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 19,
+              "id": "1870315714638385152",
+              "start": 3,
+              "username": "Murong_WangKezi"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2117585810652291109",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 2
+        },
+        "referenced_tweets": [
+          {
+            "id": "2117466803404251419",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @Murong_WangKezi: 我们几个下课的时候在一起聊天，我同桌下意识靠在我身上\n她说这说明已经完全接纳我了w，就是把我当同性的那种\n不过可惜的是确实不方便一起贴贴呢呜呜，我要是再pass一点就好了🥺（不过还是有点开心的嘿嘿）"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1870315714638385152",
+        "conversation_id": "2117466803404251419",
+        "created_at": "2026-11-03T04:00:01.000Z",
+        "display_text_range": [
+          0,
+          99
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-03T05:00:01.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2117466803404251419"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2117466803404251419",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 3,
+          "impression_count": 1215,
+          "like_count": 34,
+          "quote_count": 0,
+          "reply_count": 2,
+          "retweet_count": 2
+        },
+        "reply_settings": "everyone",
+        "text": "我们几个下课的时候在一起聊天，我同桌下意识靠在我身上\n她说这说明已经完全接纳我了w，就是把我当同性的那种\n不过可惜的是确实不方便一起贴贴呢呜呜，我要是再pass一点就好了🥺（不过还是有点开心的嘿嘿）"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-06-17T07:48:01.000Z",
+        "description": "MtF/小证2026.6/家长党/持证含糖 HRT2026.10.5/诞生日2009.10.10/高一休学/175cm/64kg/重庆&苏州/想要变可爱/友所有人/同类贴贴/缺爱/INFP-T/双/二次元/音游/百合/术力口\n详细自介→https://t.co/P1QvnGUZDW",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "i.sgexilq.com",
+                "end": 141,
+                "expanded_url": "https://i.sgexilq.com",
+                "start": 118,
+                "url": "https://t.co/P1QvnGUZDW"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "sgexilq.com",
+                "end": 23,
+                "expanded_url": "https://sgexilq.com",
+                "start": 0,
+                "url": "https://t.co/lYYLB3nMq8"
+              }
+            ]
+          }
+        },
+        "id": "1934880636319485955",
+        "is_identity_verified": false,
+        "location": "谢谢你，让我做了一场甜甜的梦",
+        "most_recent_tweet_id": "2117585810652291109",
+        "name": "雪泠酱🍥🏳️‍⚧️",
+        "pinned_tweet_id": "2102392920439734600",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1934880636319485955/1772993220",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2096590535536603136/BS8SOQEU_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 566,
+          "following_count": 759,
+          "like_count": 6854,
+          "listed_count": 0,
+          "media_count": 80,
+          "tweet_count": 783
+        },
+        "url": "https://t.co/lYYLB3nMq8",
+        "username": "mrsksyrx_xl",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-12-21T03:50:05.000Z",
+        "description": "MtF HRT:2025.8.10（具体正式开始时间已不可考）\n业余摄影 | 偶尔发癫 | Minecraft | 好闺蜜@Murong_WangKezi |\n亲友互fo 欢迎扩列～\n清水推～ 欢迎来找语言文字差错ww",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 77,
+                "start": 61,
+                "username": "Murong_WangKezi"
+              }
+            ]
+          }
+        },
+        "id": "1870315714638385152",
+        "is_identity_verified": false,
+        "location": "Xi'an, Shaanxi Province, China",
+        "most_recent_tweet_id": "2117466803404251419",
+        "name": "Murong🏳️‍⚧️🍥",
+        "pinned_tweet_id": "2105579849285066878",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1870315714638385152/1790846082",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2112217915110174720/_4Ie0uC__normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1388,
+          "following_count": 138,
+          "like_count": 11511,
+          "listed_count": 1,
+          "media_count": 1007,
+          "tweet_count": 5702
+        },
+        "url": "",
+        "username": "Murong_WangKezi",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

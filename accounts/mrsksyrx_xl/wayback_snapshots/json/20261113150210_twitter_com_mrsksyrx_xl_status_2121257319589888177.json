@@ -1,0 +1,236 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1934880636319485955",
+    "conversation_id": "2121257319589888177",
+    "created_at": "2026-11-13T15:02:10.000Z",
+    "display_text_range": [
+      0,
+      56
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-13T16:02:10.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2121257319589888177"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "2007024792172699649",
+          "start": 3,
+          "username": "Yzmtsky6666"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2121257319589888177",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2121200769755910288",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @Yzmtsky6666: 老实当男孩子，很枯燥吧\n老实抗雄，很枯燥吧\n老实攒srs手术费，很枯燥吧！！！"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1934880636319485955",
+        "conversation_id": "2121257319589888177",
+        "created_at": "2026-11-13T15:02:10.000Z",
+        "display_text_range": [
+          0,
+          56
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-13T16:02:10.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2121257319589888177"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "2007024792172699649",
+              "start": 3,
+              "username": "Yzmtsky6666"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121257319589888177",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2121200769755910288",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @Yzmtsky6666: 老实当男孩子，很枯燥吧\n老实抗雄，很枯燥吧\n老实攒srs手术费，很枯燥吧！！！"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2007024792172699649",
+        "conversation_id": "2121200769755910288",
+        "created_at": "2026-11-13T11:17:28.000Z",
+        "display_text_range": [
+          0,
+          39
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-13T12:17:28.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2121200769755910288"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2121200769755910288",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 3,
+          "impression_count": 526,
+          "like_count": 25,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "老实当男孩子，很枯燥吧\n老实抗雄，很枯燥吧\n老实攒srs手术费，很枯燥吧！！！"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-06-17T07:48:01.000Z",
+        "description": "跨女MtF🏳️‍⚧️｜小证家长党｜持证含糖 HRT2026.10.5\n诞生日2009.10.10｜高一休学｜175/64｜重庆&苏州\nINFP-T/双｜二次元/音游/百合/术力口\n想要变可爱呜呜｜有人能陪陪咱嘛喵qwq",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "i.sgexilq.com",
+                "end": 23,
+                "expanded_url": "https://i.sgexilq.com",
+                "start": 0,
+                "url": "https://t.co/P1QvnGUZDW"
+              }
+            ]
+          }
+        },
+        "id": "1934880636319485955",
+        "is_identity_verified": false,
+        "location": "谢谢你，让我做了一场甜甜的梦",
+        "most_recent_tweet_id": "2121257319589888177",
+        "name": "雪泠酱🍥🏳️‍⚧️",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1934880636319485955/1772993220",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2096590535536603136/BS8SOQEU_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 598,
+          "following_count": 798,
+          "like_count": 7224,
+          "listed_count": 0,
+          "media_count": 80,
+          "tweet_count": 846
+        },
+        "url": "https://t.co/P1QvnGUZDW",
+        "username": "mrsksyrx_xl",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-01-02T09:43:04.000Z",
+        "description": "tg群邀请链:https://t.co/TFLondy2En\nhttps://t.co/asUqL9odwU\nmtx？🏳️‍⚧️|在极致的理性与感性间反复横跳|进步主义者|高敏型|生物爱好者|不od，远离成瘾物|无性别刻板，性取向立场|相信自由意志与个体的主观能动性|相信人造子宫是让全人类通向平等的希望。",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "t.me/yzmtsky6666",
+                "end": 30,
+                "expanded_url": "https://t.me/yzmtsky6666",
+                "start": 7,
+                "url": "https://t.co/TFLondy2En"
+              },
+              {
+                "display_url": "ngl.link/yzmtsky6666",
+                "end": 54,
+                "expanded_url": "https://ngl.link/yzmtsky6666",
+                "start": 31,
+                "url": "https://t.co/asUqL9odwU"
+              }
+            ]
+          }
+        },
+        "id": "2007024792172699649",
+        "is_identity_verified": false,
+        "location": "世界的尽头",
+        "most_recent_tweet_id": "2121219590516863422",
+        "name": "Yzmt🏳️‍⚧️",
+        "pinned_tweet_id": "2112488857140892092",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2007024792172699649/1790069776",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2110374050510086144/rrYoTLdp_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3043,
+          "following_count": 540,
+          "like_count": 6254,
+          "listed_count": 3,
+          "media_count": 124,
+          "tweet_count": 2530
+        },
+        "url": "",
+        "username": "Yzmtsky6666",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

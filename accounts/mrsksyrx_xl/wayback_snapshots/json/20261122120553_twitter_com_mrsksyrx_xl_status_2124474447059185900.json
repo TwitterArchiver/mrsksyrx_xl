@@ -1,0 +1,301 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1934880636319485955",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to makeup, perfumes and skin care",
+          "id": "1557696505548394496",
+          "name": "Beauty, Cosmetic & Personal Care Business"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "1441472383211114515",
+          "name": "Stuffed toys"
+        }
+      }
+    ],
+    "conversation_id": "2124474447059185900",
+    "created_at": "2026-11-22T12:05:53.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-22T13:05:53.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2124474447059185900"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "2085650223381250048",
+          "start": 3,
+          "username": "reina_nyan06"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2124474447059185900",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 296
+    },
+    "referenced_tweets": [
+      {
+        "id": "2124138970892353901",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @reina_nyan06: 男で生まれて楽しいことが何もない\n女子で生まれて好きな髪型､好きな服装､好きなメイク､あとはかわいいぬいぐるみをたくさん集めたり可愛い物で癒されたい人生だった…\n要らないテストステロン､起きて欲しくない二次性徴､嫌な身体の見た目で私の楽しみた…"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1934880636319485955",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to makeup, perfumes and skin care",
+              "id": "1557696505548394496",
+              "name": "Beauty, Cosmetic & Personal Care Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1441472383211114515",
+              "name": "Stuffed toys"
+            }
+          }
+        ],
+        "conversation_id": "2124474447059185900",
+        "created_at": "2026-11-22T12:05:53.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-22T13:05:53.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2124474447059185900"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "2085650223381250048",
+              "start": 3,
+              "username": "reina_nyan06"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124474447059185900",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 296
+        },
+        "referenced_tweets": [
+          {
+            "id": "2124138970892353901",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @reina_nyan06: 男で生まれて楽しいことが何もない\n女子で生まれて好きな髪型､好きな服装､好きなメイク､あとはかわいいぬいぐるみをたくさん集めたり可愛い物で癒されたい人生だった…\n要らないテストステロン､起きて欲しくない二次性徴､嫌な身体の見た目で私の楽しみた…"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2085650223381250048",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to makeup, perfumes and skin care",
+              "id": "1557696505548394496",
+              "name": "Beauty, Cosmetic & Personal Care Business"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "1441472383211114515",
+              "name": "Stuffed toys"
+            }
+          }
+        ],
+        "conversation_id": "2124138970892353901",
+        "created_at": "2026-11-21T13:52:49.000Z",
+        "display_text_range": [
+          0,
+          137
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-21T14:52:49.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2124138970892353901"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2124138970892353901",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 514,
+          "impression_count": 117077,
+          "like_count": 2798,
+          "quote_count": 103,
+          "reply_count": 72,
+          "retweet_count": 296
+        },
+        "reply_settings": "everyone",
+        "text": "男で生まれて楽しいことが何もない\n女子で生まれて好きな髪型､好きな服装､好きなメイク､あとはかわいいぬいぐるみをたくさん集めたり可愛い物で癒されたい人生だった…\n要らないテストステロン､起きて欲しくない二次性徴､嫌な身体の見た目で私の楽しみたかった青春はどこに行ったのかな…"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-06-17T07:48:01.000Z",
+        "description": "跨女MtF🏳️‍⚧️｜小证家长党｜持证含糖 HRT2026.10.5\n诞生日2009.10.10｜高一休学｜175/64｜重庆&苏州\nINFP-T/双｜二次元/音游/百合/术力口\n想要变可爱呜呜｜有人能陪陪咱嘛喵qwq\n匿名提问：https://t.co/kvG9RGwV1R",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "ngl.sgexilq.com",
+                "end": 138,
+                "expanded_url": "http://ngl.sgexilq.com",
+                "start": 115,
+                "url": "https://t.co/kvG9RGwV1R"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "i.sgexilq.com",
+                "end": 23,
+                "expanded_url": "https://i.sgexilq.com",
+                "start": 0,
+                "url": "https://t.co/P1QvnGUZDW"
+              }
+            ]
+          }
+        },
+        "id": "1934880636319485955",
+        "is_identity_verified": false,
+        "location": "谢谢你，让我做了一场甜甜的梦",
+        "most_recent_tweet_id": "2124474447059185900",
+        "name": "雪泠酱🍥🏳️‍⚧️",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1934880636319485955/1772993220",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2096590535536603136/BS8SOQEU_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 633,
+          "following_count": 846,
+          "like_count": 7652,
+          "listed_count": 0,
+          "media_count": 80,
+          "tweet_count": 923
+        },
+        "url": "https://t.co/P1QvnGUZDW",
+        "username": "mrsksyrx_xl",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-08-07T09:02:17.000Z",
+        "description": "06|HSP|MTF|コミュ障\nフラホル2026.6.30",
+        "id": "2085650223381250048",
+        "is_identity_verified": false,
+        "location": "メンタル豆腐",
+        "most_recent_tweet_id": "2124350306775663027",
+        "name": "れいな🍥",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2085650223381250048/1793852453",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2124288538116247552/C9ynUzC7_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 314,
+          "following_count": 429,
+          "like_count": 11601,
+          "listed_count": 3,
+          "media_count": 62,
+          "tweet_count": 2610
+        },
+        "url": "",
+        "username": "reina_nyan06",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

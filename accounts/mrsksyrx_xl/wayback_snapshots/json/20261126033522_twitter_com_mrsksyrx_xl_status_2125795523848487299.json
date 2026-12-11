@@ -1,0 +1,250 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1934880636319485955",
+    "conversation_id": "2125795523848487299",
+    "created_at": "2026-11-26T03:35:22.000Z",
+    "display_text_range": [
+      0,
+      57
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-26T04:35:22.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2125795523848487299"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 18,
+          "id": "1845674780416208897",
+          "start": 3,
+          "username": "mikumi_huihui5"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2125795523848487299",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2125500988970651681",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @mikumi_huihui5: 说真的，抱抱我吧，我真的已经蛮累的了……\n为什么世界上会有这么多人骂我们？"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1934880636319485955",
+        "conversation_id": "2125795523848487299",
+        "created_at": "2026-11-26T03:35:22.000Z",
+        "display_text_range": [
+          0,
+          57
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-26T04:35:22.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2125795523848487299"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 18,
+              "id": "1845674780416208897",
+              "start": 3,
+              "username": "mikumi_huihui5"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125795523848487299",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2125500988970651681",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @mikumi_huihui5: 说真的，抱抱我吧，我真的已经蛮累的了……\n为什么世界上会有这么多人骂我们？"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1845674780416208897",
+        "conversation_id": "2125500988970651681",
+        "created_at": "2026-11-25T08:05:00.000Z",
+        "display_text_range": [
+          0,
+          37
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-25T09:05:00.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2125500988970651681"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2125500988970651681",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 3545,
+          "like_count": 103,
+          "quote_count": 0,
+          "reply_count": 23,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "说真的，抱抱我吧，我真的已经蛮累的了……\n为什么世界上会有这么多人骂我们？"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-06-17T07:48:01.000Z",
+        "description": "跨女MtF🏳️‍⚧️｜小证家长党｜持证含糖 HRT2026.10.5\n诞生日2009.10.10｜高一休学｜175/64｜重庆&苏州\nINFP-T/双｜二次元/音游/百合/术力口\n想要变可爱呜呜｜有人能陪陪咱嘛喵qwq\n匿名提问：https://t.co/kvG9RGwV1R",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "ngl.sgexilq.com",
+                "end": 138,
+                "expanded_url": "http://ngl.sgexilq.com",
+                "start": 115,
+                "url": "https://t.co/kvG9RGwV1R"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "i.sgexilq.com",
+                "end": 23,
+                "expanded_url": "https://i.sgexilq.com",
+                "start": 0,
+                "url": "https://t.co/P1QvnGUZDW"
+              }
+            ]
+          }
+        },
+        "id": "1934880636319485955",
+        "is_identity_verified": false,
+        "location": "谢谢你，让我做了一场甜甜的梦",
+        "most_recent_tweet_id": "2125795523848487299",
+        "name": "雪泠酱🍥🏳️‍⚧️",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1934880636319485955/1772993220",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2096590535536603136/BS8SOQEU_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 636,
+          "following_count": 0,
+          "like_count": 7747,
+          "listed_count": 0,
+          "media_count": 80,
+          "tweet_count": 962
+        },
+        "url": "https://t.co/P1QvnGUZDW",
+        "username": "mrsksyrx_xl",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-10-14T03:55:43.000Z",
+        "description": "同类互fo\n买糖🍬/药物咨询🍥/心理辅导❤️\nTG消息秒回：https://t.co/mhMUnF6GNe\n微信：mikumi22334\nqq:2157056288\n21|心理委员|依存症|mtf|xyn|二次元|特别粘人|不可以欺负我|特别害羞|杂鱼|腹黑|病娇|缺爱|抖M/S|重抑",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "t.me/mikumi_huihui",
+                "end": 53,
+                "expanded_url": "http://t.me/mikumi_huihui",
+                "start": 30,
+                "url": "https://t.co/mhMUnF6GNe"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/mikumi_huihui",
+                "end": 23,
+                "expanded_url": "http://t.me/mikumi_huihui",
+                "start": 0,
+                "url": "https://t.co/mhMUnF6GNe"
+              }
+            ]
+          }
+        },
+        "id": "1845674780416208897",
+        "is_identity_verified": false,
+        "location": "東亞",
+        "most_recent_tweet_id": "2125774289479872527",
+        "name": "惠惠(糖🍥商)🏳️‍⚧️（中二病也要mtf）",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1845674780416208897/1793421305",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2116388405701693440/9u0klEbP_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 8900,
+          "following_count": 1129,
+          "like_count": 5830,
+          "listed_count": 8,
+          "media_count": 421,
+          "tweet_count": 2501
+        },
+        "url": "https://t.co/mhMUnF6GNe",
+        "username": "mikumi_huihui5",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

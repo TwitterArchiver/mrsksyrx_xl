@@ -1,0 +1,328 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2124416698606616576"
+      ],
+      "media_source_tweet_id": [
+        "2124416708450668545"
+      ]
+    },
+    "author_id": "1934880636319485955",
+    "conversation_id": "2124473001798484108",
+    "created_at": "2026-11-22T12:00:09.000Z",
+    "display_text_range": [
+      0,
+      111
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-22T13:00:09.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2124473001798484108"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "2081830725364727809",
+          "start": 3,
+          "username": "QiNian1604"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/1R0CTmI5vc",
+          "end": 111,
+          "expanded_url": "https://x.com/QiNian1604/status/2124416708450668545/photo/1",
+          "media_key": "3_2124416698606616576",
+          "start": 88,
+          "url": "https://t.co/1R0CTmI5vc"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2124473001798484108",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2124416698606616576"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 10
+    },
+    "referenced_tweets": [
+      {
+        "id": "2124416708450668545",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @QiNian1604: 跨女最大的悲剧在于，她们为了让被困在男性身体里的灵魂看见自己，她们会用刀一刀一刀的割自己，然后指着自己流出的血说：看，这是我的月经。我是女人了 https://t.co/1R0CTmI5vc"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1439,
+        "media_key": "3_2124416698606616576",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXtxu1NbAAAwIsM.jpg",
+        "width": 1017
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2124416698606616576"
+          ],
+          "media_source_tweet_id": [
+            "2124416708450668545"
+          ]
+        },
+        "author_id": "1934880636319485955",
+        "conversation_id": "2124473001798484108",
+        "created_at": "2026-11-22T12:00:09.000Z",
+        "display_text_range": [
+          0,
+          111
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-22T13:00:09.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2124473001798484108"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "2081830725364727809",
+              "start": 3,
+              "username": "QiNian1604"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/1R0CTmI5vc",
+              "end": 111,
+              "expanded_url": "https://x.com/QiNian1604/status/2124416708450668545/photo/1",
+              "media_key": "3_2124416698606616576",
+              "start": 88,
+              "url": "https://t.co/1R0CTmI5vc"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124473001798484108",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2124416698606616576"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 10
+        },
+        "referenced_tweets": [
+          {
+            "id": "2124416708450668545",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @QiNian1604: 跨女最大的悲剧在于，她们为了让被困在男性身体里的灵魂看见自己，她们会用刀一刀一刀的割自己，然后指着自己流出的血说：看，这是我的月经。我是女人了 https://t.co/1R0CTmI5vc"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2124416698606616576"
+          ]
+        },
+        "author_id": "2081830725364727809",
+        "conversation_id": "2124416708450668545",
+        "created_at": "2026-11-22T08:16:27.000Z",
+        "display_text_range": [
+          0,
+          71
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-22T09:16:27.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2124416708450668545"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/1R0CTmI5vc",
+              "end": 95,
+              "expanded_url": "https://x.com/QiNian1604/status/2124416708450668545/photo/1",
+              "media_key": "3_2124416698606616576",
+              "start": 72,
+              "url": "https://t.co/1R0CTmI5vc"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124416708450668545",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2124416698606616576"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 5,
+          "impression_count": 1108,
+          "like_count": 74,
+          "quote_count": 0,
+          "reply_count": 2,
+          "retweet_count": 10
+        },
+        "reply_settings": "everyone",
+        "text": "跨女最大的悲剧在于，她们为了让被困在男性身体里的灵魂看见自己，她们会用刀一刀一刀的割自己，然后指着自己流出的血说：看，这是我的月经。我是女人了 https://t.co/1R0CTmI5vc"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-06-17T07:48:01.000Z",
+        "description": "跨女MtF🏳️‍⚧️｜小证家长党｜持证含糖 HRT2026.10.5\n诞生日2009.10.10｜高一休学｜175/64｜重庆&苏州\nINFP-T/双｜二次元/音游/百合/术力口\n想要变可爱呜呜｜有人能陪陪咱嘛喵qwq\n匿名提问：https://t.co/kvG9RGwV1R",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "ngl.sgexilq.com",
+                "end": 138,
+                "expanded_url": "http://ngl.sgexilq.com",
+                "start": 115,
+                "url": "https://t.co/kvG9RGwV1R"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "i.sgexilq.com",
+                "end": 23,
+                "expanded_url": "https://i.sgexilq.com",
+                "start": 0,
+                "url": "https://t.co/P1QvnGUZDW"
+              }
+            ]
+          }
+        },
+        "id": "1934880636319485955",
+        "is_identity_verified": false,
+        "location": "谢谢你，让我做了一场甜甜的梦",
+        "most_recent_tweet_id": "2124473001798484108",
+        "name": "雪泠酱🍥🏳️‍⚧️",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1934880636319485955/1772993220",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2096590535536603136/BS8SOQEU_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 633,
+          "following_count": 845,
+          "like_count": 7642,
+          "listed_count": 0,
+          "media_count": 80,
+          "tweet_count": 921
+        },
+        "url": "https://t.co/P1QvnGUZDW",
+        "username": "mrsksyrx_xl",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-07-27T20:00:00.000Z",
+        "description": "| 無證含糖🍥 | 未出櫃 | 09年11月24日🎂 | 重抑 | 中焦 | 重人際關係敏感 | 邊緣型人格 | 創傷后應激障礙 | 26年7月24日🏳️‍⚧️ |［互fo］\n『家反黨』『天殘黨』『簡、繁中區』\n〔妹妹❤：@qian67068〕\n〔對象💕：@Zhezhi_QWQ〕\n【172cm】BMI：18.6",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 121,
+                "start": 111,
+                "username": "qian67068"
+              },
+              {
+                "end": 139,
+                "start": 128,
+                "username": "Zhezhi_QWQ"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "xhslink.cn/o/9Eno178tKK7",
+                "end": 23,
+                "expanded_url": "https://xhslink.cn/o/9Eno178tKK7",
+                "start": 0,
+                "url": "https://t.co/907XT11jSQ"
+              }
+            ]
+          }
+        },
+        "id": "2081830725364727809",
+        "is_identity_verified": false,
+        "location": "都市🌒",
+        "most_recent_tweet_id": "2124470464789836006",
+        "name": "念什酱🍥",
+        "pinned_tweet_id": "2113604306201129322",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2081830725364727809/1795152052",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2123107398865104897/JgulpkJ7_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 624,
+          "following_count": 414,
+          "like_count": 811,
+          "listed_count": 1,
+          "media_count": 147,
+          "tweet_count": 397
+        },
+        "url": "https://t.co/907XT11jSQ",
+        "username": "QiNian1604",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

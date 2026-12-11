@@ -1,0 +1,256 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1934880636319485955",
+    "conversation_id": "2118684163117314322",
+    "created_at": "2026-11-07T02:50:23.000Z",
+    "display_text_range": [
+      13,
+      16
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-07T03:50:23.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2118898832666972243"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "2086130299067637761",
+          "start": 0,
+          "username": "AmiyaArkCat"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2118898832666972243",
+    "in_reply_to_user_id": "2086130299067637761",
+    "lang": "qme",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2118684163117314322",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@AmiyaArkCat 🥵🥵🥵"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1934880636319485955",
+        "conversation_id": "2118684163117314322",
+        "created_at": "2026-11-07T02:50:23.000Z",
+        "display_text_range": [
+          13,
+          16
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-07T03:50:23.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2118898832666972243"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "2086130299067637761",
+              "start": 0,
+              "username": "AmiyaArkCat"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118898832666972243",
+        "in_reply_to_user_id": "2086130299067637761",
+        "lang": "qme",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2118684163117314322",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@AmiyaArkCat 🥵🥵🥵"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2086130299067637761",
+        "conversation_id": "2118684163117314322",
+        "created_at": "2026-11-06T12:37:22.000Z",
+        "display_text_range": [
+          0,
+          25
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-06T13:37:22.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2118684163117314322"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2118684163117314322",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 4,
+          "impression_count": 544,
+          "like_count": 44,
+          "quote_count": 0,
+          "reply_count": 13,
+          "retweet_count": 1
+        },
+        "reply_settings": "everyone",
+        "text": "好无聊喵，接代孕单，怀上后结账，怀不上可以一直干🥵"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-06-17T07:48:01.000Z",
+        "description": "MtF/小证2026.6/家长党/持证含糖 HRT2026.10.5/诞生日2009.10.10/高一休学/175cm/64kg/重庆&苏州/想要变可爱/友所有人/同类贴贴/缺爱/INFP-T/双/二次元/音游/百合/术力口\n详细自介→https://t.co/P1QvnGUZDW",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "i.sgexilq.com",
+                "end": 141,
+                "expanded_url": "https://i.sgexilq.com",
+                "start": 118,
+                "url": "https://t.co/P1QvnGUZDW"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "sgexilq.com",
+                "end": 23,
+                "expanded_url": "https://sgexilq.com",
+                "start": 0,
+                "url": "https://t.co/lYYLB3nMq8"
+              }
+            ]
+          }
+        },
+        "id": "1934880636319485955",
+        "is_identity_verified": false,
+        "location": "谢谢你，让我做了一场甜甜的梦",
+        "most_recent_tweet_id": "2118898832666972243",
+        "name": "雪泠酱🍥🏳️‍⚧️",
+        "pinned_tweet_id": "2102392920439734600",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1934880636319485955/1772993220",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2096590535536603136/BS8SOQEU_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 578,
+          "following_count": 770,
+          "like_count": 6994,
+          "listed_count": 0,
+          "media_count": 80,
+          "tweet_count": 802
+        },
+        "url": "https://t.co/lYYLB3nMq8",
+        "username": "mrsksyrx_xl",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-08-08T16:42:54.000Z",
+        "description": "家人：最好最温柔的风铃姐姐@KanoYumoe\n闺蜜：超级可爱的雪穗姐姐@Yukiho_910\nshe/her║INFP-T║Pansexual🏳️‍🌈\nMTF🍥║LGBTQ+全友好\n追逐的那个她到底是是真实的还是影子呢\n绝对不能忘记的日子：08/27  10/25",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 23,
+                "start": 13,
+                "username": "KanoYumoe"
+              },
+              {
+                "end": 47,
+                "start": 36,
+                "username": "Yukiho_910"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/amiyaark01061/…",
+                "end": 23,
+                "expanded_url": "https://ngl.link/amiyaark01061/pt",
+                "start": 0,
+                "url": "https://t.co/btkZjBj0Hb"
+              }
+            ]
+          }
+        },
+        "id": "2086130299067637761",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2118891191035203939",
+        "name": "猫猫🍥ark🐱🏳️‍⚧️",
+        "pinned_tweet_id": "2116208850579951632",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2086130299067637761/1792231888",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2103720915507044352/80k5dZvl_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 870,
+          "following_count": 721,
+          "like_count": 5079,
+          "listed_count": 1,
+          "media_count": 117,
+          "tweet_count": 2953
+        },
+        "url": "https://t.co/btkZjBj0Hb",
+        "username": "AmiyaArkCat",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

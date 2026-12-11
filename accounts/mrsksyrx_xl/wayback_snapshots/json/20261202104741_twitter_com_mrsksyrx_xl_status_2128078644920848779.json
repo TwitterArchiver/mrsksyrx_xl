@@ -1,0 +1,226 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1934880636319485955",
+    "conversation_id": "2128078644920848779",
+    "created_at": "2026-12-02T10:47:41.000Z",
+    "display_text_range": [
+      0,
+      66
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-02T11:47:41.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2128078644920848779"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "2101682983103299584",
+          "start": 3,
+          "username": "ggerxiaojie"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2128078644920848779",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 8
+    },
+    "referenced_tweets": [
+      {
+        "id": "2127778053556412861",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @ggerxiaojie: hrt之后心理的感觉\n\n跨男：想做爱想做爱\n\n跨女：好难受、好想哭、好想死\n\n感觉跨女就是渡劫来的"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1934880636319485955",
+        "conversation_id": "2128078644920848779",
+        "created_at": "2026-12-02T10:47:41.000Z",
+        "display_text_range": [
+          0,
+          66
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-02T11:47:41.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2128078644920848779"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "2101682983103299584",
+              "start": 3,
+              "username": "ggerxiaojie"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2128078644920848779",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 8
+        },
+        "referenced_tweets": [
+          {
+            "id": "2127778053556412861",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @ggerxiaojie: hrt之后心理的感觉\n\n跨男：想做爱想做爱\n\n跨女：好难受、好想哭、好想死\n\n感觉跨女就是渡劫来的"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2101682983103299584",
+        "conversation_id": "2127778053556412861",
+        "created_at": "2026-12-01T14:53:14.000Z",
+        "display_text_range": [
+          0,
+          49
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-01T15:53:14.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2127778053556412861"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2127778053556412861",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 19,
+          "impression_count": 8838,
+          "like_count": 192,
+          "quote_count": 4,
+          "reply_count": 19,
+          "retweet_count": 8
+        },
+        "reply_settings": "everyone",
+        "text": "hrt之后心理的感觉\n\n跨男：想做爱想做爱\n\n跨女：好难受、好想哭、好想死\n\n感觉跨女就是渡劫来的"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-06-17T07:48:01.000Z",
+        "description": "跨女MtF🏳️‍⚧️｜小证家长党｜持证含糖 HRT2026.10.5\n诞生日2009.10.10｜高一休学｜175/64｜重庆&苏州\nINFP-T/双｜二次元/音游/百合/术力口\n想要变可爱呜呜｜有人能陪陪咱嘛喵qwq\n匿名提问：https://t.co/kvG9RGwV1R",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "ngl.sgexilq.com",
+                "end": 138,
+                "expanded_url": "http://ngl.sgexilq.com",
+                "start": 115,
+                "url": "https://t.co/kvG9RGwV1R"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "i.sgexilq.com",
+                "end": 23,
+                "expanded_url": "https://i.sgexilq.com",
+                "start": 0,
+                "url": "https://t.co/P1QvnGUZDW"
+              }
+            ]
+          }
+        },
+        "id": "1934880636319485955",
+        "is_identity_verified": false,
+        "location": "谢谢你，让我做了一场甜甜的梦",
+        "most_recent_tweet_id": "2128078644920848779",
+        "name": "雪泠酱🍥🏳️‍⚧️",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1934880636319485955/1772993220",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2096590535536603136/BS8SOQEU_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 638,
+          "following_count": 894,
+          "like_count": 7800,
+          "listed_count": 0,
+          "media_count": 82,
+          "tweet_count": 988
+        },
+        "url": "https://t.co/P1QvnGUZDW",
+        "username": "mrsksyrx_xl",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-09-20T14:41:37.000Z",
+        "description": "MtX纯药娘攻|西格玛药娘|hrt23.01.07",
+        "id": "2101682983103299584",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2128075627106549762",
+        "name": "乖乖哒二小姐🍥(蓝v互关)",
+        "pinned_tweet_id": "2101686624883183907",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2101682983103299584/1789915367",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2107048200649785344/mzuuwh64_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 457,
+          "following_count": 195,
+          "like_count": 922,
+          "listed_count": 0,
+          "media_count": 97,
+          "tweet_count": 209
+        },
+        "url": "",
+        "username": "ggerxiaojie",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

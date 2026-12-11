@@ -1,0 +1,225 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1934880636319485955",
+    "conversation_id": "2124312187762331739",
+    "created_at": "2026-11-22T01:21:08.000Z",
+    "display_text_range": [
+      0,
+      80
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-22T02:21:08.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2124312187762331739"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "2114144691411390464",
+          "start": 3,
+          "username": "berrymeow__"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2124312187762331739",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 15
+    },
+    "referenced_tweets": [
+      {
+        "id": "2124006069324394686",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @berrymeow__: 感觉自己活不下去了， HRT从19岁才开始太晚了，好多男性化特征已经没法改变了，想飞升，要是4了的话下辈子说不定是真正的女孩了"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1934880636319485955",
+        "conversation_id": "2124312187762331739",
+        "created_at": "2026-11-22T01:21:08.000Z",
+        "display_text_range": [
+          0,
+          80
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-22T02:21:08.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2124312187762331739"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "2114144691411390464",
+              "start": 3,
+              "username": "berrymeow__"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124312187762331739",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 15
+        },
+        "referenced_tweets": [
+          {
+            "id": "2124006069324394686",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @berrymeow__: 感觉自己活不下去了， HRT从19岁才开始太晚了，好多男性化特征已经没法改变了，想飞升，要是4了的话下辈子说不定是真正的女孩了"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2114144691411390464",
+        "conversation_id": "2124006069324394686",
+        "created_at": "2026-11-21T05:04:43.000Z",
+        "display_text_range": [
+          0,
+          63
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-21T06:04:43.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2124006069324394686"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2124006069324394686",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 62,
+          "impression_count": 18183,
+          "like_count": 444,
+          "quote_count": 1,
+          "reply_count": 32,
+          "retweet_count": 15
+        },
+        "reply_settings": "everyone",
+        "text": "感觉自己活不下去了， HRT从19岁才开始太晚了，好多男性化特征已经没法改变了，想飞升，要是4了的话下辈子说不定是真正的女孩了"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-06-17T07:48:01.000Z",
+        "description": "跨女MtF🏳️‍⚧️｜小证家长党｜持证含糖 HRT2026.10.5\n诞生日2009.10.10｜高一休学｜175/64｜重庆&苏州\nINFP-T/双｜二次元/音游/百合/术力口\n想要变可爱呜呜｜有人能陪陪咱嘛喵qwq\n匿名提问：https://t.co/kvG9RGwV1R",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "ngl.sgexilq.com",
+                "end": 138,
+                "expanded_url": "http://ngl.sgexilq.com",
+                "start": 115,
+                "url": "https://t.co/kvG9RGwV1R"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "i.sgexilq.com",
+                "end": 23,
+                "expanded_url": "https://i.sgexilq.com",
+                "start": 0,
+                "url": "https://t.co/P1QvnGUZDW"
+              }
+            ]
+          }
+        },
+        "id": "1934880636319485955",
+        "is_identity_verified": false,
+        "location": "谢谢你，让我做了一场甜甜的梦",
+        "most_recent_tweet_id": "2124312187762331739",
+        "name": "雪泠酱🍥🏳️‍⚧️",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1934880636319485955/1772993220",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2096590535536603136/BS8SOQEU_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 628,
+          "following_count": 836,
+          "like_count": 7587,
+          "listed_count": 0,
+          "media_count": 80,
+          "tweet_count": 911
+        },
+        "url": "https://t.co/P1QvnGUZDW",
+        "username": "mrsksyrx_xl",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-10-25T00:01:35.000Z",
+        "description": "07年yn🍥MTF丨\n无证含🍬丨\n24年10月衣服已出柜丨半家长党丨\n177cm丨60kg丨\n同类求互关",
+        "id": "2114144691411390464",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2124069612790898809",
+        "name": "浆果berry🍥🏳️‍⚧️",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2114144691411390464/1794646546",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2121312331187793920/MpTwin8j_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 54,
+          "following_count": 36,
+          "like_count": 4,
+          "listed_count": 0,
+          "media_count": 2,
+          "tweet_count": 6
+        },
+        "url": "",
+        "username": "berrymeow__",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

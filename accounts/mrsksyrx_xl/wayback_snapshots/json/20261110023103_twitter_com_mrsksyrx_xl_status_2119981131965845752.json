@@ -1,0 +1,257 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1934880636319485955",
+    "conversation_id": "2119834727070965927",
+    "created_at": "2026-11-10T02:31:03.000Z",
+    "display_text_range": [
+      16,
+      40
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-10T03:31:03.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2119981131965845752"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "1621891135240081409",
+          "start": 0,
+          "username": "xiaoqimiao0907"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2119981131965845752",
+    "in_reply_to_user_id": "1621891135240081409",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2119834727070965927",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@xiaoqimiao0907 欸？原來京東可以買補佳樂嘛？\n方舟都變嚴了qwq"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1406,
+        "media_key": "3_2119834719533801475",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWsqcjBaIAMpekj.jpg",
+        "width": 905
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1934880636319485955",
+        "conversation_id": "2119834727070965927",
+        "created_at": "2026-11-10T02:31:03.000Z",
+        "display_text_range": [
+          16,
+          40
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-10T03:31:03.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2119981131965845752"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1621891135240081409",
+              "start": 0,
+              "username": "xiaoqimiao0907"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2119981131965845752",
+        "in_reply_to_user_id": "1621891135240081409",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2119834727070965927",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@xiaoqimiao0907 欸？原來京東可以買補佳樂嘛？\n方舟都變嚴了qwq"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2119834719533801475"
+          ]
+        },
+        "author_id": "1621891135240081409",
+        "conversation_id": "2119834727070965927",
+        "created_at": "2026-11-09T16:49:18.000Z",
+        "display_text_range": [
+          0,
+          110
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-09T17:49:18.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2119834727070965927"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/pFOWcU9yLD",
+              "end": 134,
+              "expanded_url": "https://x.com/xiaoqimiao0907/status/2119834727070965927/photo/1",
+              "media_key": "3_2119834719533801475",
+              "start": 111,
+              "url": "https://t.co/pFOWcU9yLD"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2119834727070965927",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2119834719533801475"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 3,
+          "impression_count": 2853,
+          "like_count": 36,
+          "quote_count": 0,
+          "reply_count": 6,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "讲个好笑的，昨天京东买补佳乐开药时有个医生只问了我两个问题我都还没来得及回答上就直接急着问我开几盒药准备开方了（京东要求开处方时医生要确认3-5个关于你身体状况的问题）人家也是来赚钱的懒得管你那么多，打工人只想早点下班😂 https://t.co/pFOWcU9yLD"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-06-17T07:48:01.000Z",
+        "description": "MtF/小证2026.6/家长党/持证含糖 HRT2026.10.5/诞生日2009.10.10/高一休学/175cm/64kg/重庆&苏州/想要变可爱/友所有人/同类贴贴/缺爱/INFP-T/双/二次元/音游/百合/术力口\n详细自介→https://t.co/P1QvnGUZDW",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "i.sgexilq.com",
+                "end": 141,
+                "expanded_url": "https://i.sgexilq.com",
+                "start": 118,
+                "url": "https://t.co/P1QvnGUZDW"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "sgexilq.com",
+                "end": 23,
+                "expanded_url": "https://sgexilq.com",
+                "start": 0,
+                "url": "https://t.co/lYYLB3nMq8"
+              }
+            ]
+          }
+        },
+        "id": "1934880636319485955",
+        "is_identity_verified": false,
+        "location": "谢谢你，让我做了一场甜甜的梦",
+        "most_recent_tweet_id": "2119981131965845752",
+        "name": "雪泠酱🍥🏳️‍⚧️",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1934880636319485955/1772993220",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2096590535536603136/BS8SOQEU_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 584,
+          "following_count": 782,
+          "like_count": 7075,
+          "listed_count": 0,
+          "media_count": 80,
+          "tweet_count": 815
+        },
+        "url": "https://t.co/lYYLB3nMq8",
+        "username": "mrsksyrx_xl",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-02-04T15:19:27.000Z",
+        "description": "07🏳️‍⚧️🍥｜无证含🍬｜HRT:2026.9.7｜深柜（出柜筹备中）｜家长不同意党｜焦虑症已痊愈｜抑郁｜摄影，化妆，游戏，数码｜INFP｜吃🍥获得活下去的希望✨\n不知道未来的自己会不会幸福，但我想亲自去看看～\n可以找我交友吗喵？😋",
+        "id": "1621891135240081409",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2119973011625476599",
+        "name": "柒🍥🏳️‍⚧️",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1621891135240081409/1793285882",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2115814875889094656/K-PbY8K6_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 663,
+          "following_count": 876,
+          "like_count": 1388,
+          "listed_count": 0,
+          "media_count": 28,
+          "tweet_count": 375
+        },
+        "url": "",
+        "username": "xiaoqimiao0907",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

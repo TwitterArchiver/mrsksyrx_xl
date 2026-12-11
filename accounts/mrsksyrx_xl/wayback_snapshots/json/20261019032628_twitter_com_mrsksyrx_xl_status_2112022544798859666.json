@@ -1,0 +1,281 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1934880636319485955",
+    "conversation_id": "2112022544798859666",
+    "created_at": "2026-10-19T03:26:28.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-19T04:26:28.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2112022544798859666"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 17,
+          "id": "1791585754755350528",
+          "start": 3,
+          "username": "RainLemon0715"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2112022544798859666",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 3
+    },
+    "referenced_tweets": [
+      {
+        "id": "2111726272984564174",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @RainLemon0715: 被人轻轻擦掉眼泪是什么感觉?\n哭的时候被人搂在怀里是什么感觉？\n被人安慰是什么感觉？\n被人拥抱又是什么感觉？\n我不知道，我好像一直都不知道。\n我只知道哭的时候要找个没人的地方，眼泪掉下来就自己擦掉，难过了也不说。\n如果我哭了，有人把我抱过来…"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 600,
+        "media_key": "3_2111726259420151809",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HU5b2DOaQAE_z54.jpg",
+        "width": 1162
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1934880636319485955",
+        "conversation_id": "2112022544798859666",
+        "created_at": "2026-10-19T03:26:28.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-19T04:26:28.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2112022544798859666"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 17,
+              "id": "1791585754755350528",
+              "start": 3,
+              "username": "RainLemon0715"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2112022544798859666",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 3
+        },
+        "referenced_tweets": [
+          {
+            "id": "2111726272984564174",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @RainLemon0715: 被人轻轻擦掉眼泪是什么感觉?\n哭的时候被人搂在怀里是什么感觉？\n被人安慰是什么感觉？\n被人拥抱又是什么感觉？\n我不知道，我好像一直都不知道。\n我只知道哭的时候要找个没人的地方，眼泪掉下来就自己擦掉，难过了也不说。\n如果我哭了，有人把我抱过来…"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2111726259420151809"
+          ]
+        },
+        "author_id": "1791585754755350528",
+        "conversation_id": "2111726272984564174",
+        "created_at": "2026-10-18T07:49:12.000Z",
+        "display_text_range": [
+          0,
+          141
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-18T08:49:12.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2111726272984564174"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/cNByT0dBgR",
+              "end": 165,
+              "expanded_url": "https://x.com/RainLemon0715/status/2111726272984564174/photo/1",
+              "media_key": "3_2111726259420151809",
+              "start": 142,
+              "url": "https://t.co/cNByT0dBgR"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111726272984564174",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2111726259420151809"
+          }
+        ],
+        "note_tweet": {
+          "entities": {},
+          "text": "被人轻轻擦掉眼泪是什么感觉?\n哭的时候被人搂在怀里是什么感觉？\n被人安慰是什么感觉？\n被人拥抱又是什么感觉？\n我不知道，我好像一直都不知道。\n我只知道哭的时候要找个没人的地方，眼泪掉下来就自己擦掉，难过了也不说。\n如果我哭了，有人把我抱过来，是不是可以一直哭，哭得很难看也没关系嘛？\n是不是不用再咬着嘴唇憋住声音，不用再攥紧衣角强撑着冷静，连呼吸都可以跟着情绪一起起伏。\n迄今为止，我都不知道被人接住的时候自己究竟应该是什么样子的。\n是该笑着说我没事，还是该就这么安安静静地靠在肩膀上，让那些没说出口的委屈都在拥抱里慢慢融化。\n后来，终于有人把哭得发抖的我搂进怀里，我以为攒了那么多年的委屈总算可以哭个痛快。\n可她越温柔，我越不敢出声，甚至下意识说了句对不起。\n原来，最让我崩溃的不是没人抱我，是被抱住以后，我还在担心自己的眼泪会把她赶走。"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 8,
+          "impression_count": 820,
+          "like_count": 35,
+          "quote_count": 1,
+          "reply_count": 1,
+          "retweet_count": 3
+        },
+        "reply_settings": "everyone",
+        "text": "被人轻轻擦掉眼泪是什么感觉?\n哭的时候被人搂在怀里是什么感觉？\n被人安慰是什么感觉？\n被人拥抱又是什么感觉？\n我不知道，我好像一直都不知道。\n我只知道哭的时候要找个没人的地方，眼泪掉下来就自己擦掉，难过了也不说。\n如果我哭了，有人把我抱过来，是不是可以一直哭，哭得很难看也没关系嘛？ https://t.co/cNByT0dBgR"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-06-17T07:48:01.000Z",
+        "description": "MtF/小证2026.6/家长党/持证含糖 2026.10.5/DIY HRT 26.5.10-6.22/诞生日2009.10.10/高一休学/175cm/63kg/重庆&苏州/想要变可爱/友所有人/同类贴贴/缺爱/INFP-T/双/二次元/音游/百合/术力口\n详细自介→https://t.co/P1QvnGUZDW",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "i.sgexilq.com",
+                "end": 159,
+                "expanded_url": "https://i.sgexilq.com",
+                "start": 136,
+                "url": "https://t.co/P1QvnGUZDW"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "sgexilq.com",
+                "end": 23,
+                "expanded_url": "https://sgexilq.com",
+                "start": 0,
+                "url": "https://t.co/lYYLB3nMq8"
+              }
+            ]
+          }
+        },
+        "id": "1934880636319485955",
+        "is_identity_verified": false,
+        "location": "谢谢你，让我做了一场甜甜的梦",
+        "most_recent_tweet_id": "2112022544798859666",
+        "name": "雪泠酱🍥🏳️‍⚧️",
+        "pinned_tweet_id": "2102392920439734600",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1934880636319485955/1772993220",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2096590535536603136/BS8SOQEU_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 541,
+          "following_count": 718,
+          "like_count": 6495,
+          "listed_count": 0,
+          "media_count": 78,
+          "tweet_count": 711
+        },
+        "url": "https://t.co/lYYLB3nMq8",
+        "username": "mrsksyrx_xl",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-05-17T21:45:14.000Z",
+        "description": "07🍥🏳️‍⚧️/Lee｜持证含糖，hrt21.1.8｜究极家暴党｜双向+重抑|欢迎来找我贴贴｜现居山东｜不od不割手｜INFP｜想当个女孩子｜SRS资金筹备ing｜无政治立场｜努力rle中｜新名字:妤蓁｜最好的老婆@whalexxs，我的此生挚爱~|“我欲穿花寻路，直入白云深处，浩气展虹霓。”",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 117,
+                "start": 108,
+                "username": "whalexxs"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/+iN5huf7JvPkxY…",
+                "end": 23,
+                "expanded_url": "https://t.me/+iN5huf7JvPkxYWE9",
+                "start": 0,
+                "url": "https://t.co/GweBgmAiDG"
+              }
+            ]
+          }
+        },
+        "id": "1791585754755350528",
+        "is_identity_verified": false,
+        "location": "明天",
+        "most_recent_tweet_id": "2111990369827299715",
+        "name": "🍥雨檬&妤蓁🏳️‍⚧️🍬（🍥🍬shop）",
+        "pinned_tweet_id": "2111770991395574143",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1791585754755350528/1743065018",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2108776332746473472/NOfFgVTb_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 5078,
+          "following_count": 338,
+          "like_count": 8312,
+          "listed_count": 3,
+          "media_count": 371,
+          "tweet_count": 2654
+        },
+        "url": "https://t.co/GweBgmAiDG",
+        "username": "RainLemon0715",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

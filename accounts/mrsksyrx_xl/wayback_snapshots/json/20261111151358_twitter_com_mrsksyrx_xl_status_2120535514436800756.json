@@ -1,0 +1,260 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1934880636319485955",
+    "conversation_id": "2120535514436800756",
+    "created_at": "2026-11-11T15:13:58.000Z",
+    "display_text_range": [
+      0,
+      26
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-11T16:13:58.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2120535514436800756"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/AmiyaArkCat/st…",
+          "end": 50,
+          "expanded_url": "https://twitter.com/AmiyaArkCat/status/2120400788963184647",
+          "start": 27,
+          "url": "https://t.co/5H0J3o0Mwn"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2120535514436800756",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2120400788963184647",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "你朋友好多啊，真受欢迎。我呢，平时都是一个人等死哦。 https://t.co/5H0J3o0Mwn"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1934880636319485955",
+        "conversation_id": "2120535514436800756",
+        "created_at": "2026-11-11T15:13:58.000Z",
+        "display_text_range": [
+          0,
+          26
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-11T16:13:58.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2120535514436800756"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/AmiyaArkCat/st…",
+              "end": 50,
+              "expanded_url": "https://twitter.com/AmiyaArkCat/status/2120400788963184647",
+              "start": 27,
+              "url": "https://t.co/5H0J3o0Mwn"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2120535514436800756",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2120400788963184647",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "你朋友好多啊，真受欢迎。我呢，平时都是一个人等死哦。 https://t.co/5H0J3o0Mwn"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2086130299067637761",
+        "conversation_id": "2120400788963184647",
+        "created_at": "2026-11-11T06:18:37.000Z",
+        "display_text_range": [
+          0,
+          26
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-11T07:18:37.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2120400788963184647"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/Sorcerer1311/s…",
+              "end": 50,
+              "expanded_url": "https://twitter.com/Sorcerer1311/status/2120382333115367817",
+              "start": 27,
+              "url": "https://t.co/Ql3r0pp45L"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2120400788963184647",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 2,
+          "impression_count": 1823,
+          "like_count": 35,
+          "quote_count": 8,
+          "reply_count": 9,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2120382333115367817",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "你朋友好多啊，真受欢迎。我呢，平时都是一个人等死哦。 https://t.co/Ql3r0pp45L"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-06-17T07:48:01.000Z",
+        "description": "跨女MtF🏳️‍⚧️｜小证家长党｜持证含糖 HRT2026.10.5\n诞生日2009.10.10｜高一休学｜175/64｜重庆&苏州\nINFP-T/双｜二次元/音游/百合/术力口\n想要变可爱呜呜｜有人能陪陪咱嘛喵qwq",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "i.sgexilq.com",
+                "end": 23,
+                "expanded_url": "https://i.sgexilq.com",
+                "start": 0,
+                "url": "https://t.co/P1QvnGUZDW"
+              }
+            ]
+          }
+        },
+        "id": "1934880636319485955",
+        "is_identity_verified": false,
+        "location": "谢谢你，让我做了一场甜甜的梦",
+        "most_recent_tweet_id": "2120535514436800756",
+        "name": "雪泠酱🍥🏳️‍⚧️",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1934880636319485955/1772993220",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2096590535536603136/BS8SOQEU_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 588,
+          "following_count": 786,
+          "like_count": 7133,
+          "listed_count": 0,
+          "media_count": 80,
+          "tweet_count": 830
+        },
+        "url": "https://t.co/P1QvnGUZDW",
+        "username": "mrsksyrx_xl",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-08-08T16:42:54.000Z",
+        "description": "家人：最好最温柔的风铃姐姐@KanoYumoe\n闺蜜：超级可爱的雪穗姐姐@Yukiho_910\nshe/her║INFP-T║Pansexual🏳️‍🌈\nMTF🍥║LGBTQ+全友好║情绪稳定\n追逐的那个她到底是是真实的还是影子呢\n绝对不能忘记的日子：08/27  10/25",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 23,
+                "start": 13,
+                "username": "KanoYumoe"
+              },
+              {
+                "end": 47,
+                "start": 36,
+                "username": "Yukiho_910"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/amiyaark01061/…",
+                "end": 23,
+                "expanded_url": "https://ngl.link/amiyaark01061/pt",
+                "start": 0,
+                "url": "https://t.co/btkZjBj0Hb"
+              }
+            ]
+          }
+        },
+        "id": "2086130299067637761",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2120533411832246770",
+        "name": "猫猫🍥ark🐱🏳️‍⚧️",
+        "pinned_tweet_id": "2116208850579951632",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2086130299067637761/1792231888",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2103720915507044352/80k5dZvl_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 956,
+          "following_count": 775,
+          "like_count": 5682,
+          "listed_count": 1,
+          "media_count": 130,
+          "tweet_count": 3368
+        },
+        "url": "https://t.co/btkZjBj0Hb",
+        "username": "AmiyaArkCat",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

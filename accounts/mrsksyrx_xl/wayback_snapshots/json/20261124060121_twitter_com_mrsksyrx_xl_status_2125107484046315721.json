@@ -1,0 +1,281 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1934880636319485955",
+    "conversation_id": "2124819401623097724",
+    "created_at": "2026-11-24T06:01:21.000Z",
+    "display_text_range": [
+      13,
+      21
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-24T07:01:21.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2125107484046315721"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "1846368308767105024",
+          "start": 0,
+          "username": "AmekuraNina"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2125107484046315721",
+    "in_reply_to_user_id": "1846368308767105024",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2124819401623097724",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@AmekuraNina 姐姐终于回来了🥹"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 3345,
+        "media_key": "3_2124819384590016512",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXzf-PZaIAAbkTp.jpg",
+        "width": 3072
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1934880636319485955",
+        "conversation_id": "2124819401623097724",
+        "created_at": "2026-11-24T06:01:21.000Z",
+        "display_text_range": [
+          13,
+          21
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-24T07:01:21.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2125107484046315721"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1846368308767105024",
+              "start": 0,
+              "username": "AmekuraNina"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125107484046315721",
+        "in_reply_to_user_id": "1846368308767105024",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2124819401623097724",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@AmekuraNina 姐姐终于回来了🥹"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2124819384590016512"
+          ]
+        },
+        "author_id": "1846368308767105024",
+        "conversation_id": "2124819401623097724",
+        "created_at": "2026-11-23T10:56:37.000Z",
+        "display_text_range": [
+          0,
+          0
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-23T11:56:37.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2124819401623097724"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/KTn8LZBEs3",
+              "end": 23,
+              "expanded_url": "https://x.com/AmekuraNina/status/2124819401623097724/photo/1",
+              "media_key": "3_2124819384590016512",
+              "start": 0,
+              "url": "https://t.co/KTn8LZBEs3"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124819401623097724",
+        "lang": "zxx",
+        "media_metadata": [
+          {
+            "media_key": "3_2124819384590016512"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 5,
+          "impression_count": 7395,
+          "like_count": 174,
+          "quote_count": 2,
+          "reply_count": 60,
+          "retweet_count": 12
+        },
+        "reply_settings": "everyone",
+        "text": "https://t.co/KTn8LZBEs3"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-06-17T07:48:01.000Z",
+        "description": "跨女MtF🏳️‍⚧️｜小证家长党｜持证含糖 HRT2026.10.5\n诞生日2009.10.10｜高一休学｜175/64｜重庆&苏州\nINFP-T/双｜二次元/音游/百合/术力口\n想要变可爱呜呜｜有人能陪陪咱嘛喵qwq\n匿名提问：https://t.co/kvG9RGwV1R",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "ngl.sgexilq.com",
+                "end": 138,
+                "expanded_url": "http://ngl.sgexilq.com",
+                "start": 115,
+                "url": "https://t.co/kvG9RGwV1R"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "i.sgexilq.com",
+                "end": 23,
+                "expanded_url": "https://i.sgexilq.com",
+                "start": 0,
+                "url": "https://t.co/P1QvnGUZDW"
+              }
+            ]
+          }
+        },
+        "id": "1934880636319485955",
+        "is_identity_verified": false,
+        "location": "谢谢你，让我做了一场甜甜的梦",
+        "most_recent_tweet_id": "2125107484046315721",
+        "name": "雪泠酱🍥🏳️‍⚧️",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1934880636319485955/1772993220",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2096590535536603136/BS8SOQEU_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 635,
+          "following_count": 866,
+          "like_count": 7703,
+          "listed_count": 0,
+          "media_count": 80,
+          "tweet_count": 940
+        },
+        "url": "https://t.co/P1QvnGUZDW",
+        "username": "mrsksyrx_xl",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-10-16T01:51:52.000Z",
+        "description": "一具错误的躯壳，和一个被困其中的残缺灵魂\n活在每片褪色的记忆里，却在最美好的年华凋零\n正因心怀对…的向往，才更能抱起决心努力活下去\n——————————\n二代目@AmekuraNina_mtf\n——————————\n梦想交到好多朋友，憧憬能被温柔以待\n但是不友好的话我还是会屏蔽的\n\n“飞跃卡门线，我们终会在月球相见”",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 96,
+                "start": 80,
+                "username": "AmekuraNina_mtf"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "ngl.link/amekuranina",
+                "end": 23,
+                "expanded_url": "https://ngl.link/amekuranina",
+                "start": 0,
+                "url": "https://t.co/3a517c28u1"
+              }
+            ]
+          }
+        },
+        "id": "1846368308767105024",
+        "is_identity_verified": false,
+        "location": "中国北京",
+        "most_recent_tweet_id": "2124819401623097724",
+        "name": "仁奈nina🍥🏳️‍⚧️",
+        "pinned_tweet_id": "2110207417216798949",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1846368308767105024/1792327150",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2115343102257045504/pElQV67v_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2087,
+          "following_count": 1040,
+          "like_count": 4855,
+          "listed_count": 5,
+          "media_count": 127,
+          "tweet_count": 1013
+        },
+        "url": "https://t.co/3a517c28u1",
+        "username": "AmekuraNina",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

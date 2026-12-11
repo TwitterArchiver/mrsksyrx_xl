@@ -1,0 +1,292 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1934880636319485955",
+    "conversation_id": "2122554786260430969",
+    "created_at": "2026-11-17T15:35:38.000Z",
+    "display_text_range": [
+      12,
+      17
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-17T16:35:38.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2122715290438140079"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "1818920358403256320",
+          "start": 0,
+          "username": "xuanyu_awa"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2122715290438140079",
+    "in_reply_to_user_id": "1818920358403256320",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2122554786260430969",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@xuanyu_awa 好可爱ww"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1440,
+        "media_key": "3_2122554772888907776",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXTUUfZacAA-QhZ.jpg",
+        "width": 1080
+      },
+      {
+        "height": 1440,
+        "media_key": "3_2122554779645956096",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXTUU4ka0AAf2l3.jpg",
+        "width": 1080
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1934880636319485955",
+        "conversation_id": "2122554786260430969",
+        "created_at": "2026-11-17T15:35:38.000Z",
+        "display_text_range": [
+          12,
+          17
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-17T16:35:38.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2122715290438140079"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1818920358403256320",
+              "start": 0,
+              "username": "xuanyu_awa"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122715290438140079",
+        "in_reply_to_user_id": "1818920358403256320",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2122554786260430969",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@xuanyu_awa 好可爱ww"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2122554772888907776",
+            "3_2122554779645956096"
+          ]
+        },
+        "author_id": "1818920358403256320",
+        "conversation_id": "2122554786260430969",
+        "created_at": "2026-11-17T04:57:50.000Z",
+        "display_text_range": [
+          0,
+          27
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-17T05:57:50.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2122554786260430969"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/ChEAZyVFGF",
+              "end": 51,
+              "expanded_url": "https://x.com/xuanyu_awa/status/2122554786260430969/photo/1",
+              "media_key": "3_2122554772888907776",
+              "start": 28,
+              "url": "https://t.co/ChEAZyVFGF"
+            },
+            {
+              "display_url": "pic.x.com/ChEAZyVFGF",
+              "end": 51,
+              "expanded_url": "https://x.com/xuanyu_awa/status/2122554786260430969/photo/2",
+              "media_key": "3_2122554779645956096",
+              "start": 28,
+              "url": "https://t.co/ChEAZyVFGF"
+            },
+            {
+              "display_url": "x.com/ye_and_yae/sta…",
+              "end": 75,
+              "expanded_url": "https://twitter.com/ye_and_yae/status/2122358871360745783",
+              "start": 52,
+              "url": "https://t.co/08Xkfrc9hT"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122554786260430969",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2122554772888907776"
+          },
+          {
+            "media_key": "3_2122554779645956096"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 24,
+          "impression_count": 6170,
+          "like_count": 228,
+          "quote_count": 1,
+          "reply_count": 21,
+          "retweet_count": 7
+        },
+        "referenced_tweets": [
+          {
+            "id": "2122358871360745783",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "避雷一下西南大学附中，我们家好端端的儿子变成这个样子了 https://t.co/ChEAZyVFGF https://t.co/08Xkfrc9hT"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-06-17T07:48:01.000Z",
+        "description": "跨女MtF🏳️‍⚧️｜小证家长党｜持证含糖 HRT2026.10.5\n诞生日2009.10.10｜高一休学｜175/64｜重庆&苏州\nINFP-T/双｜二次元/音游/百合/术力口\n想要变可爱呜呜｜有人能陪陪咱嘛喵qwq\n匿名提问：https://t.co/kvG9RGwV1R",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "ngl.sgexilq.com",
+                "end": 138,
+                "expanded_url": "http://ngl.sgexilq.com",
+                "start": 115,
+                "url": "https://t.co/kvG9RGwV1R"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "i.sgexilq.com",
+                "end": 23,
+                "expanded_url": "https://i.sgexilq.com",
+                "start": 0,
+                "url": "https://t.co/P1QvnGUZDW"
+              }
+            ]
+          }
+        },
+        "id": "1934880636319485955",
+        "is_identity_verified": false,
+        "location": "谢谢你，让我做了一场甜甜的梦",
+        "most_recent_tweet_id": "2122715290438140079",
+        "name": "雪泠酱🍥🏳️‍⚧️",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1934880636319485955/1772993220",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2096590535536603136/BS8SOQEU_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 621,
+          "following_count": 824,
+          "like_count": 7407,
+          "listed_count": 0,
+          "media_count": 80,
+          "tweet_count": 875
+        },
+        "url": "https://t.co/P1QvnGUZDW",
+        "username": "mrsksyrx_xl",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-08-01T08:03:18.000Z",
+        "description": "mtf🍥🏳️‍⚧️/birthday:2010.4.14/hrt:2024.3.16/小证2026.9.7？/疑似家长不管？/CChOer（距离省队只差几名的废物…）/高二物化生/彩笔音游人/精神状态随机波动中/坐标重庆主城/欢迎来找我面基或者聊天哦",
+        "id": "1818920358403256320",
+        "is_identity_verified": false,
+        "location": "重庆",
+        "most_recent_tweet_id": "2122561202522141171",
+        "name": "萱雨🍥🏳️‍⚧️",
+        "pinned_tweet_id": "2054504636170817941",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1818920358403256320/1769963861",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2038619597285576704/qBOYoEc1_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 4141,
+          "following_count": 4673,
+          "like_count": 44120,
+          "listed_count": 6,
+          "media_count": 146,
+          "tweet_count": 1453
+        },
+        "url": "",
+        "username": "xuanyu_awa",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

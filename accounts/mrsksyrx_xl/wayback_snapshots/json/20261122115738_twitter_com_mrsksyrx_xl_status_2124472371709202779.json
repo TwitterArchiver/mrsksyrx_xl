@@ -1,0 +1,270 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1934880636319485955",
+    "conversation_id": "2124377963944919232",
+    "created_at": "2026-11-22T11:57:38.000Z",
+    "display_text_range": [
+      14,
+      19
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-22T12:57:38.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2124472371709202779"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "2012932925646573568",
+          "start": 0,
+          "username": "xiaoguan0318"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2124472371709202779",
+    "in_reply_to_user_id": "2012932925646573568",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2124377963944919232",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@xiaoguan0318 sb顺直男"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2124377952213512193",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXtOffpbsAEVBu7.jpg",
+        "width": 942
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1934880636319485955",
+        "conversation_id": "2124377963944919232",
+        "created_at": "2026-11-22T11:57:38.000Z",
+        "display_text_range": [
+          14,
+          19
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-22T12:57:38.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2124472371709202779"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "2012932925646573568",
+              "start": 0,
+              "username": "xiaoguan0318"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124472371709202779",
+        "in_reply_to_user_id": "2012932925646573568",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2124377963944919232",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@xiaoguan0318 sb顺直男"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2124377952213512193"
+          ]
+        },
+        "author_id": "2012932925646573568",
+        "conversation_id": "2124377963944919232",
+        "created_at": "2026-11-22T05:42:30.000Z",
+        "display_text_range": [
+          0,
+          26
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-22T06:42:30.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2124377963944919232"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/cwsGsYaACN",
+              "end": 50,
+              "expanded_url": "https://x.com/xiaoguan0318/status/2124377963944919232/photo/1",
+              "media_key": "3_2124377952213512193",
+              "start": 27,
+              "url": "https://t.co/cwsGsYaACN"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124377963944919232",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2124377952213512193"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 1999,
+          "like_count": 38,
+          "quote_count": 0,
+          "reply_count": 15,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "妈的傻逼吧 我他吗才15\nQQ号3828259909 https://t.co/cwsGsYaACN"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-06-17T07:48:01.000Z",
+        "description": "跨女MtF🏳️‍⚧️｜小证家长党｜持证含糖 HRT2026.10.5\n诞生日2009.10.10｜高一休学｜175/64｜重庆&苏州\nINFP-T/双｜二次元/音游/百合/术力口\n想要变可爱呜呜｜有人能陪陪咱嘛喵qwq\n匿名提问：https://t.co/kvG9RGwV1R",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "ngl.sgexilq.com",
+                "end": 138,
+                "expanded_url": "http://ngl.sgexilq.com",
+                "start": 115,
+                "url": "https://t.co/kvG9RGwV1R"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "i.sgexilq.com",
+                "end": 23,
+                "expanded_url": "https://i.sgexilq.com",
+                "start": 0,
+                "url": "https://t.co/P1QvnGUZDW"
+              }
+            ]
+          }
+        },
+        "id": "1934880636319485955",
+        "is_identity_verified": false,
+        "location": "谢谢你，让我做了一场甜甜的梦",
+        "most_recent_tweet_id": "2124472371709202779",
+        "name": "雪泠酱🍥🏳️‍⚧️",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1934880636319485955/1772993220",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2096590535536603136/BS8SOQEU_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 633,
+          "following_count": 845,
+          "like_count": 7637,
+          "listed_count": 0,
+          "media_count": 80,
+          "tweet_count": 920
+        },
+        "url": "https://t.co/P1QvnGUZDW",
+        "username": "mrsksyrx_xl",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-01-18T16:59:51.000Z",
+        "description": "生产日期20110318|翻车日期26.1025|小资历|mtf?mtx?|肥肠纯良(确信)|健全人|深柜|泛性恋|大多数时间心情良好|同类私信互fo喵|身高177体重104斤\nqq3562097145or3963716367\n姐妹@Xu72sw",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 123,
+                "start": 116,
+                "username": "Xu72sw"
+              }
+            ]
+          }
+        },
+        "id": "2012932925646573568",
+        "is_identity_verified": false,
+        "location": "New York, USA",
+        "most_recent_tweet_id": "2124444498059260217",
+        "name": "关关🏳️‍⚧️🍥",
+        "pinned_tweet_id": "2121320681384378779",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2012932925646573568/1792860946",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2112125796672573441/SUQAqa_G_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 325,
+          "following_count": 197,
+          "like_count": 2446,
+          "listed_count": 0,
+          "media_count": 19,
+          "tweet_count": 244
+        },
+        "url": "",
+        "username": "xiaoguan0318",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

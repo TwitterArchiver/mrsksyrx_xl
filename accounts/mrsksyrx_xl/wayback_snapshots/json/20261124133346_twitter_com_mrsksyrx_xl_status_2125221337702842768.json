@@ -1,0 +1,267 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1934880636319485955",
+    "conversation_id": "2124864278293594419",
+    "created_at": "2026-11-24T13:33:46.000Z",
+    "display_text_range": [
+      12,
+      19
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-24T14:33:46.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2125221337702842768"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "2076319612279607296",
+          "start": 0,
+          "username": "Irosas_sub"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2125221337702842768",
+    "in_reply_to_user_id": "2076319612279607296",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2124864278293594419",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "other",
+    "text": "@Irosas_sub 这谁不想🤤🤤🤤"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1934880636319485955",
+        "conversation_id": "2124864278293594419",
+        "created_at": "2026-11-24T13:33:46.000Z",
+        "display_text_range": [
+          12,
+          19
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-24T14:33:46.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2125221337702842768"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "2076319612279607296",
+              "start": 0,
+              "username": "Irosas_sub"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125221337702842768",
+        "in_reply_to_user_id": "2076319612279607296",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2124864278293594419",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "other",
+        "text": "@Irosas_sub 这谁不想🤤🤤🤤"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2076319612279607296",
+        "conversation_id": "2124864278293594419",
+        "created_at": "2026-11-23T13:54:56.000Z",
+        "display_text_range": [
+          0,
+          35
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-23T14:54:56.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2124864278293594419"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2124864278293594419",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 7,
+          "impression_count": 8659,
+          "like_count": 190,
+          "quote_count": 6,
+          "reply_count": 13,
+          "retweet_count": 1
+        },
+        "reply_settings": "other",
+        "text": "好想被草啊🤤好像发情惹🥵\n被男孩子狠狠顶住前列腺，只能哼哼唧唧的🤤……"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-06-17T07:48:01.000Z",
+        "description": "跨女MtF🏳️‍⚧️｜小证家长党｜持证含糖 HRT2026.10.5\n诞生日2009.10.10｜高一休学｜175/64｜重庆&苏州\nINFP-T/双｜二次元/音游/百合/术力口\n想要变可爱呜呜｜有人能陪陪咱嘛喵qwq\n匿名提问：https://t.co/kvG9RGwV1R",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "ngl.sgexilq.com",
+                "end": 138,
+                "expanded_url": "http://ngl.sgexilq.com",
+                "start": 115,
+                "url": "https://t.co/kvG9RGwV1R"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "i.sgexilq.com",
+                "end": 23,
+                "expanded_url": "https://i.sgexilq.com",
+                "start": 0,
+                "url": "https://t.co/P1QvnGUZDW"
+              }
+            ]
+          }
+        },
+        "id": "1934880636319485955",
+        "is_identity_verified": false,
+        "location": "谢谢你，让我做了一场甜甜的梦",
+        "most_recent_tweet_id": "2125221337702842768",
+        "name": "雪泠酱🍥🏳️‍⚧️",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1934880636319485955/1772993220",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2096590535536603136/BS8SOQEU_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 635,
+          "following_count": 866,
+          "like_count": 7706,
+          "listed_count": 0,
+          "media_count": 80,
+          "tweet_count": 942
+        },
+        "url": "https://t.co/P1QvnGUZDW",
+        "username": "mrsksyrx_xl",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-07-12T14:58:15.000Z",
+        "description": "家猫@Irosasmeow\nMtF/双/出厂110512/🍥260430/无证/INTP/wmc/长期休学\nhttps://t.co/deDjoMEgUH\nhttps://t.co/jZuRig15xp\n群👇",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 13,
+                "start": 2,
+                "username": "Irosasmeow"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "ngl.link/irosas_xyn",
+                "end": 77,
+                "expanded_url": "http://ngl.link/irosas_xyn",
+                "start": 54,
+                "url": "https://t.co/deDjoMEgUH"
+              },
+              {
+                "display_url": "t.me/irosas_xyn",
+                "end": 101,
+                "expanded_url": "http://t.me/irosas_xyn",
+                "start": 78,
+                "url": "https://t.co/jZuRig15xp"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "telegram.me/+Rvty3iDmz-42N…",
+                "end": 23,
+                "expanded_url": "http://telegram.me/+Rvty3iDmz-42NGYx",
+                "start": 0,
+                "url": "https://t.co/yPFPixBSNr"
+              }
+            ]
+          }
+        },
+        "id": "2076319612279607296",
+        "is_identity_verified": false,
+        "location": "Jinan",
+        "most_recent_tweet_id": "2125185349022618039",
+        "name": "Irоsаs🍥🏳️‍⚧️2.0",
+        "pinned_tweet_id": "2124387995218571641",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2076319612279607296/1785325394",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2090323699866148865/cDOYZwnE_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 957,
+          "following_count": 419,
+          "like_count": 1953,
+          "listed_count": 0,
+          "media_count": 195,
+          "tweet_count": 1048
+        },
+        "url": "https://t.co/yPFPixBSNr",
+        "username": "Irosas_sub",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,268 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1934880636319485955",
+    "conversation_id": "2124842178157645970",
+    "created_at": "2026-11-24T13:37:50.000Z",
+    "display_text_range": [
+      14,
+      17
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-24T14:37:50.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2125222360018219507"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 13,
+          "id": "1927842694979801090",
+          "start": 0,
+          "username": "Lim_Rain_Bow"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2125222360018219507",
+    "in_reply_to_user_id": "1927842694979801090",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2124842178157645970",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@Lim_Rain_Bow 羡慕😣"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 408,
+        "media_key": "3_2124842168347209728",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXz0sbgbMAAuvDx.jpg",
+        "width": 1440
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1934880636319485955",
+        "conversation_id": "2124842178157645970",
+        "created_at": "2026-11-24T13:37:50.000Z",
+        "display_text_range": [
+          14,
+          17
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-24T14:37:50.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2125222360018219507"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 13,
+              "id": "1927842694979801090",
+              "start": 0,
+              "username": "Lim_Rain_Bow"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125222360018219507",
+        "in_reply_to_user_id": "1927842694979801090",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2124842178157645970",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Lim_Rain_Bow 羡慕😣"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2124842168347209728"
+          ]
+        },
+        "author_id": "1927842694979801090",
+        "conversation_id": "2124842178157645970",
+        "created_at": "2026-11-23T12:27:07.000Z",
+        "display_text_range": [
+          0,
+          17
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-23T13:27:07.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2124842178157645970"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/q0dFoXrEHa",
+              "end": 41,
+              "expanded_url": "https://x.com/Lim_Rain_Bow/status/2124842178157645970/photo/1",
+              "media_key": "3_2124842168347209728",
+              "start": 18,
+              "url": "https://t.co/q0dFoXrEHa"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124842178157645970",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2124842168347209728"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 2,
+          "impression_count": 3797,
+          "like_count": 154,
+          "quote_count": 1,
+          "reply_count": 17,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "获得岛娘老师回关了，好高兴，好激动 https://t.co/q0dFoXrEHa"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-06-17T07:48:01.000Z",
+        "description": "跨女MtF🏳️‍⚧️｜小证家长党｜持证含糖 HRT2026.10.5\n诞生日2009.10.10｜高一休学｜175/64｜重庆&苏州\nINFP-T/双｜二次元/音游/百合/术力口\n想要变可爱呜呜｜有人能陪陪咱嘛喵qwq\n匿名提问：https://t.co/kvG9RGwV1R",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "ngl.sgexilq.com",
+                "end": 138,
+                "expanded_url": "http://ngl.sgexilq.com",
+                "start": 115,
+                "url": "https://t.co/kvG9RGwV1R"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "i.sgexilq.com",
+                "end": 23,
+                "expanded_url": "https://i.sgexilq.com",
+                "start": 0,
+                "url": "https://t.co/P1QvnGUZDW"
+              }
+            ]
+          }
+        },
+        "id": "1934880636319485955",
+        "is_identity_verified": false,
+        "location": "谢谢你，让我做了一场甜甜的梦",
+        "most_recent_tweet_id": "2125222360018219507",
+        "name": "雪泠酱🍥🏳️‍⚧️",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1934880636319485955/1772993220",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2096590535536603136/BS8SOQEU_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 635,
+          "following_count": 870,
+          "like_count": 7713,
+          "listed_count": 0,
+          "media_count": 80,
+          "tweet_count": 948
+        },
+        "url": "https://t.co/P1QvnGUZDW",
+        "username": "mrsksyrx_xl",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-05-28T21:41:44.000Z",
+        "description": "MtF🏳️‍⚧️/生产日期08.02.23/HRT26.5.11 无证含糖🍥/半家长党🍡/全国游荡中（）/重焦双相/overdose/紫残/躺平摆烂休学ing/立直麻将 音游狗/最最最爱的姐姐@xunxiaoxiao81 一辈子在一起",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 110,
+                "start": 96,
+                "username": "xunxiaoxiao81"
+              }
+            ]
+          }
+        },
+        "id": "1927842694979801090",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2124842178157645970",
+        "name": "レインボー☆🍥🏳️‍⚧️",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1927842694979801090/1773659747",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2083561763531096064/lzNEfoe__normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 396,
+          "following_count": 279,
+          "like_count": 285,
+          "listed_count": 0,
+          "media_count": 19,
+          "tweet_count": 123
+        },
+        "url": "",
+        "username": "Lim_Rain_Bow",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

@@ -1,0 +1,226 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1934880636319485955",
+    "conversation_id": "2125976836434010492",
+    "created_at": "2026-11-26T15:35:51.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-26T16:35:51.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2125976836434010492"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 19,
+          "id": "2082791515424972800",
+          "start": 3,
+          "username": "Sealin_Official"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2125976836434010492",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 16
+    },
+    "referenced_tweets": [
+      {
+        "id": "2125829030314451008",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @Sealin_Official: 11月4日夜，我在南京卡子门民宿住宿时。受到某人无实据指控后继而报警称我有吞药紫砂行为 。秦淮分局民警和医护人员到达酒店后，尽管我无任何异常并否认紫砂行为，仍将我绑架到市中医院强行抽血检查并抢走了我的手机。检查结果显示一切正常后仍将我绑…"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1934880636319485955",
+        "conversation_id": "2125976836434010492",
+        "created_at": "2026-11-26T15:35:51.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-26T16:35:51.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2125976836434010492"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 19,
+              "id": "2082791515424972800",
+              "start": 3,
+              "username": "Sealin_Official"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125976836434010492",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 16
+        },
+        "referenced_tweets": [
+          {
+            "id": "2125829030314451008",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @Sealin_Official: 11月4日夜，我在南京卡子门民宿住宿时。受到某人无实据指控后继而报警称我有吞药紫砂行为 。秦淮分局民警和医护人员到达酒店后，尽管我无任何异常并否认紫砂行为，仍将我绑架到市中医院强行抽血检查并抢走了我的手机。检查结果显示一切正常后仍将我绑…"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2082791515424972800",
+        "conversation_id": "2125829030314451008",
+        "created_at": "2026-11-26T05:48:31.000Z",
+        "display_text_range": [
+          0,
+          127
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-26T06:48:31.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2125829030314451008"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2125829030314451008",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 9,
+          "impression_count": 5106,
+          "like_count": 120,
+          "quote_count": 1,
+          "reply_count": 9,
+          "retweet_count": 16
+        },
+        "reply_settings": "everyone",
+        "text": "11月4日夜，我在南京卡子门民宿住宿时。受到某人无实据指控后继而报警称我有吞药紫砂行为 。秦淮分局民警和医护人员到达酒店后，尽管我无任何异常并否认紫砂行为，仍将我绑架到市中医院强行抽血检查并抢走了我的手机。检查结果显示一切正常后仍将我绑架到南京脑科医院。"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-06-17T07:48:01.000Z",
+        "description": "跨女MtF🏳️‍⚧️｜小证家长党｜持证含糖 HRT2026.10.5\n诞生日2009.10.10｜高一休学｜175/64｜重庆&苏州\nINFP-T/双｜二次元/音游/百合/术力口\n想要变可爱呜呜｜有人能陪陪咱嘛喵qwq\n匿名提问：https://t.co/kvG9RGwV1R",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "ngl.sgexilq.com",
+                "end": 138,
+                "expanded_url": "http://ngl.sgexilq.com",
+                "start": 115,
+                "url": "https://t.co/kvG9RGwV1R"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "i.sgexilq.com",
+                "end": 23,
+                "expanded_url": "https://i.sgexilq.com",
+                "start": 0,
+                "url": "https://t.co/P1QvnGUZDW"
+              }
+            ]
+          }
+        },
+        "id": "1934880636319485955",
+        "is_identity_verified": false,
+        "location": "谢谢你，让我做了一场甜甜的梦",
+        "most_recent_tweet_id": "2125976836434010492",
+        "name": "雪泠酱🍥🏳️‍⚧️",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1934880636319485955/1772993220",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2096590535536603136/BS8SOQEU_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 636,
+          "following_count": 887,
+          "like_count": 7761,
+          "listed_count": 0,
+          "media_count": 81,
+          "tweet_count": 970
+        },
+        "url": "https://t.co/P1QvnGUZDW",
+        "username": "mrsksyrx_xl",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-07-30T11:35:52.000Z",
+        "description": "笨蛋oder小手子休学中，双意识体\n脊索动物门蜥形纲企鹅目企鹅科阿德利企鹅属",
+        "id": "2082791515424972800",
+        "is_identity_verified": false,
+        "location": "1cm Back",
+        "most_recent_tweet_id": "2125932457669406892",
+        "name": "阿德利鹊🍥",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2082791515424972800/1786333906",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2102040248939315200/WhN9LP3b_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 102,
+          "following_count": 215,
+          "like_count": 372,
+          "listed_count": 0,
+          "media_count": 41,
+          "tweet_count": 161
+        },
+        "url": "",
+        "username": "Sealin_Official",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

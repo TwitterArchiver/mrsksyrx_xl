@@ -1,0 +1,214 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1934880636319485955",
+    "conversation_id": "2122339270367285612",
+    "created_at": "2026-11-16T14:41:27.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-16T15:41:27.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2122339270367285612"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "1997341844003516416",
+          "start": 3,
+          "username": "3899596230X"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2122339270367285612",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2122050687127433237",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @3899596230X: 今天我想说的是人 生而平等，最近是跨性别意识周，看到各位跨友的宣传，我有很多想法，可能狗屁不通😂，各位就当我胡言乱语吧。\n我们会发现，在过去的日子里面很多跨友离开了我们，他们因为各种原因，离开了我们。她们的离开固然悲伤，但是我想问一句，她们哪里…"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1934880636319485955",
+        "conversation_id": "2122339270367285612",
+        "created_at": "2026-11-16T14:41:27.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-16T15:41:27.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2122339270367285612"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1997341844003516416",
+              "start": 3,
+              "username": "3899596230X"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122339270367285612",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2122050687127433237",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @3899596230X: 今天我想说的是人 生而平等，最近是跨性别意识周，看到各位跨友的宣传，我有很多想法，可能狗屁不通😂，各位就当我胡言乱语吧。\n我们会发现，在过去的日子里面很多跨友离开了我们，他们因为各种原因，离开了我们。她们的离开固然悲伤，但是我想问一句，她们哪里…"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1997341844003516416",
+        "conversation_id": "2122050687127433237",
+        "created_at": "2026-11-15T19:34:44.000Z",
+        "display_text_range": [
+          0,
+          125
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-15T20:34:44.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2122050687127433237"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2122050687127433237",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1,
+          "impression_count": 249,
+          "like_count": 11,
+          "quote_count": 0,
+          "reply_count": 5,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "今天我想说的是人 生而平等，最近是跨性别意识周，看到各位跨友的宣传，我有很多想法，可能狗屁不通😂，各位就当我胡言乱语吧。\n我们会发现，在过去的日子里面很多跨友离开了我们，他们因为各种原因，离开了我们。她们的离开固然悲伤，但是我想问一句，她们哪里错了？"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-06-17T07:48:01.000Z",
+        "description": "跨女MtF🏳️‍⚧️｜小证家长党｜持证含糖 HRT2026.10.5\n诞生日2009.10.10｜高一休学｜175/64｜重庆&苏州\nINFP-T/双｜二次元/音游/百合/术力口\n想要变可爱呜呜｜有人能陪陪咱嘛喵qwq",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "i.sgexilq.com",
+                "end": 23,
+                "expanded_url": "https://i.sgexilq.com",
+                "start": 0,
+                "url": "https://t.co/P1QvnGUZDW"
+              }
+            ]
+          }
+        },
+        "id": "1934880636319485955",
+        "is_identity_verified": false,
+        "location": "谢谢你，让我做了一场甜甜的梦",
+        "most_recent_tweet_id": "2122339270367285612",
+        "name": "雪泠酱🍥🏳️‍⚧️",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1934880636319485955/1772993220",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2096590535536603136/BS8SOQEU_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 608,
+          "following_count": 816,
+          "like_count": 7354,
+          "listed_count": 0,
+          "media_count": 80,
+          "tweet_count": 862
+        },
+        "url": "https://t.co/P1QvnGUZDW",
+        "username": "mrsksyrx_xl",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-12-06T16:27:10.000Z",
+        "description": "",
+        "id": "1997341844003516416",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2122051506186920277",
+        "name": "西園寺クルミ",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1997342255154188288/qEea1uLB_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 33,
+          "following_count": 96,
+          "like_count": 2542,
+          "listed_count": 0,
+          "media_count": 2,
+          "tweet_count": 71
+        },
+        "url": "",
+        "username": "3899596230X",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

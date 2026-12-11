@@ -1,0 +1,289 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2121096089717886976"
+      ],
+      "media_source_tweet_id": [
+        "2121096103005450484"
+      ]
+    },
+    "author_id": "1934880636319485955",
+    "conversation_id": "2121255540261269904",
+    "created_at": "2026-11-13T14:55:06.000Z",
+    "display_text_range": [
+      0,
+      40
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-13T15:55:06.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2121255540261269904"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "1874838241855352832",
+          "start": 3,
+          "username": "biliboardcn"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/IRicmvh4S7",
+          "end": 40,
+          "expanded_url": "https://x.com/biliboardcn/status/2121096103005450484/photo/1",
+          "media_key": "3_2121096089717886976",
+          "start": 17,
+          "url": "https://t.co/IRicmvh4S7"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2121255540261269904",
+    "lang": "zxx",
+    "media_metadata": [
+      {
+        "media_key": "3_2121096089717886976"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 7
+    },
+    "referenced_tweets": [
+      {
+        "id": "2121096103005450484",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @biliboardcn: https://t.co/IRicmvh4S7"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1440,
+        "media_key": "3_2121096089717886976",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HW-lp9Ia0AAnFta.jpg",
+        "width": 1432
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2121096089717886976"
+          ],
+          "media_source_tweet_id": [
+            "2121096103005450484"
+          ]
+        },
+        "author_id": "1934880636319485955",
+        "conversation_id": "2121255540261269904",
+        "created_at": "2026-11-13T14:55:06.000Z",
+        "display_text_range": [
+          0,
+          40
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-13T15:55:06.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2121255540261269904"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1874838241855352832",
+              "start": 3,
+              "username": "biliboardcn"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/IRicmvh4S7",
+              "end": 40,
+              "expanded_url": "https://x.com/biliboardcn/status/2121096103005450484/photo/1",
+              "media_key": "3_2121096089717886976",
+              "start": 17,
+              "url": "https://t.co/IRicmvh4S7"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121255540261269904",
+        "lang": "zxx",
+        "media_metadata": [
+          {
+            "media_key": "3_2121096089717886976"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 7
+        },
+        "referenced_tweets": [
+          {
+            "id": "2121096103005450484",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @biliboardcn: https://t.co/IRicmvh4S7"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2121096089717886976"
+          ]
+        },
+        "author_id": "1874838241855352832",
+        "conversation_id": "2121096103005450484",
+        "created_at": "2026-11-13T04:21:33.000Z",
+        "display_text_range": [
+          0,
+          0
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-13T05:21:33.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2121096103005450484"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/IRicmvh4S7",
+              "end": 23,
+              "expanded_url": "https://x.com/biliboardcn/status/2121096103005450484/photo/1",
+              "media_key": "3_2121096089717886976",
+              "start": 0,
+              "url": "https://t.co/IRicmvh4S7"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121096103005450484",
+        "lang": "zxx",
+        "media_metadata": [
+          {
+            "media_key": "3_2121096089717886976"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 3,
+          "impression_count": 1748,
+          "like_count": 78,
+          "quote_count": 5,
+          "reply_count": 10,
+          "retweet_count": 7
+        },
+        "reply_settings": "everyone",
+        "text": "https://t.co/IRicmvh4S7"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-06-17T07:48:01.000Z",
+        "description": "跨女MtF🏳️‍⚧️｜小证家长党｜持证含糖 HRT2026.10.5\n诞生日2009.10.10｜高一休学｜175/64｜重庆&苏州\nINFP-T/双｜二次元/音游/百合/术力口\n想要变可爱呜呜｜有人能陪陪咱嘛喵qwq",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "i.sgexilq.com",
+                "end": 23,
+                "expanded_url": "https://i.sgexilq.com",
+                "start": 0,
+                "url": "https://t.co/P1QvnGUZDW"
+              }
+            ]
+          }
+        },
+        "id": "1934880636319485955",
+        "is_identity_verified": false,
+        "location": "谢谢你，让我做了一场甜甜的梦",
+        "most_recent_tweet_id": "2121255540261269904",
+        "name": "雪泠酱🍥🏳️‍⚧️",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1934880636319485955/1772993220",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2096590535536603136/BS8SOQEU_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 598,
+          "following_count": 794,
+          "like_count": 7208,
+          "listed_count": 0,
+          "media_count": 80,
+          "tweet_count": 842
+        },
+        "url": "https://t.co/P1QvnGUZDW",
+        "username": "mrsksyrx_xl",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-01-02T15:21:07.000Z",
+        "description": "hrt/oder\n无证含糖/已炸柜/非心理健全人士/码农/账号运营/B站7w粉丝小up/术力口重度依赖/瓦罗兰特\n09在校高三生，欢迎互fo",
+        "id": "1874838241855352832",
+        "is_identity_verified": false,
+        "location": "中国",
+        "most_recent_tweet_id": "2121241207766659333",
+        "name": "零落",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1874838241855352832/1794048281",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2117186348893519872/594g_I7__normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 983,
+          "following_count": 871,
+          "like_count": 1236,
+          "listed_count": 1,
+          "media_count": 39,
+          "tweet_count": 769
+        },
+        "url": "",
+        "username": "biliboardcn",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

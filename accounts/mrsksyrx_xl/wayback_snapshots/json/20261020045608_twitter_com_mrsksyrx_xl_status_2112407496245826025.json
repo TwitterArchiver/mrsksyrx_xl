@@ -1,0 +1,298 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1934880636319485955",
+    "conversation_id": "2112407496245826025",
+    "created_at": "2026-10-20T04:56:08.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-20T05:56:08.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2112407496245826025"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "1929798380240465921",
+          "start": 3,
+          "username": "AacerF59616"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "MtF.wiki",
+          "end": 48,
+          "expanded_url": "https://MtF.wiki",
+          "start": 25,
+          "status": 200,
+          "title": "MtF.wiki",
+          "unwound_url": "https://MtF.wiki",
+          "url": "https://t.co/faVo9OoFJF"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2112407496245826025",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 32
+    },
+    "referenced_tweets": [
+      {
+        "id": "2112143884054638779",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @AacerF59616: 今天去翻了一下 https://t.co/faVo9OoFJF 上关于国内SRS的记录，看完之后对国内医院的伦理委员会真的一点好感都没有。与其说那是医学伦理审查，倒不如说是一场专门针对当事人的破防测试，说穿了就是把各种行政刁难和恶趣味审问包装成…"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1934880636319485955",
+        "conversation_id": "2112407496245826025",
+        "created_at": "2026-10-20T04:56:08.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-20T05:56:08.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2112407496245826025"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1929798380240465921",
+              "start": 3,
+              "username": "AacerF59616"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "MtF.wiki",
+              "end": 48,
+              "expanded_url": "https://MtF.wiki",
+              "start": 25,
+              "status": 200,
+              "title": "MtF.wiki",
+              "unwound_url": "https://MtF.wiki",
+              "url": "https://t.co/faVo9OoFJF"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2112407496245826025",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 32
+        },
+        "referenced_tweets": [
+          {
+            "id": "2112143884054638779",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @AacerF59616: 今天去翻了一下 https://t.co/faVo9OoFJF 上关于国内SRS的记录，看完之后对国内医院的伦理委员会真的一点好感都没有。与其说那是医学伦理审查，倒不如说是一场专门针对当事人的破防测试，说穿了就是把各种行政刁难和恶趣味审问包装成…"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1929798380240465921",
+        "conversation_id": "2112143884054638779",
+        "created_at": "2026-10-19T11:28:38.000Z",
+        "display_text_range": [
+          0,
+          127
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-19T12:28:38.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2112143884054638779"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "MtF.wiki",
+              "end": 31,
+              "expanded_url": "https://MtF.wiki",
+              "start": 8,
+              "status": 200,
+              "title": "MtF.wiki",
+              "unwound_url": "https://MtF.wiki",
+              "url": "https://t.co/faVo9OoFJF"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2112143884054638779",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {
+            "urls": [
+              {
+                "display_url": "MtF.wiki",
+                "end": 31,
+                "expanded_url": "http://MtF.wiki",
+                "start": 8,
+                "url": "https://t.co/90ad02FSi6"
+              }
+            ]
+          },
+          "text": "今天去翻了一下 https://t.co/90ad02FSi6 上关于国内SRS的记录，看完之后对国内医院的伦理委员会真的一点好感都没有。与其说那是医学伦理审查，倒不如说是一场专门针对当事人的破防测试，说穿了就是把各种行政刁难和恶趣味审问包装成了正规流程\n\n一个人能走到去医院排期的这一步，背后其实已经熬过了太多东西。不仅要攒够钱、在指定医院跑满至少一年的精神科病历，还得去派出所开无犯罪证明，甚至最难的一关，是好不容易才让家里父母松口去办完知情同意公证。结果材料交上去干等大半年，医院往往只提前两三天通知开会，你就得带着家里人火急火燎地赶过去，坐在会议室里，同时面对十几个所谓专家的围审。\n\n审查里的很多细节看下来只觉得荒谬。派出所标准模板开出来的无犯罪证明，只因为写了“本辖区”几个字，就能被三院的伦理会拿来挑刺打回；甚至连你之前有没有做过隆胸、动过声带，去开会前都得小心翼翼地瞒着不敢承认，生怕多说一句就被卡住。甚至还有伦理委员当面问出“既然讨厌原本的生殖器，为什么不直接切平，还要造个女的出来”这种话。这已经完全无关医学评估了，纯粹就是居高临下地说点恶心人的话，试探你会不会当场破防。\n\n说白了，这套机制从头到尾都没尊重过当事人作为成年人的自主权。哪怕现在政府文件字面上写的是“告知直系亲属”，到了医院执行层面，依然是父母一票否决。术前反复打电话核实，只要家长表现出一丝犹豫，前期的努力就直接清零。坐在台上的委员真正关心的根本不是患者本身，而是医院怎么规避风险、怎么甩锅免责。\n\n虽然我自己并不需要做 SRS，但总有人是需要靠这台手术活下去的。对于真正需要它的人来说，一路上跟现实、跟家庭死磕，付出了许多东西，才好不容易走到手术室门口。结果临了还要坐在那忍受一群掌握审批权的人用这种高高在上的姿态再恶心自己一次，真的让人非常厌烦。"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 41,
+          "impression_count": 26385,
+          "like_count": 233,
+          "quote_count": 5,
+          "reply_count": 12,
+          "retweet_count": 32
+        },
+        "reply_settings": "everyone",
+        "text": "今天去翻了一下 https://t.co/faVo9OoFJF 上关于国内SRS的记录，看完之后对国内医院的伦理委员会真的一点好感都没有。与其说那是医学伦理审查，倒不如说是一场专门针对当事人的破防测试，说穿了就是把各种行政刁难和恶趣味审问包装成了正规流程"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-06-17T07:48:01.000Z",
+        "description": "MtF/小证2026.6/家长党/持证含糖 2026.10.5/DIY HRT 26.5.10-6.22/诞生日2009.10.10/高一休学/175cm/63kg/重庆&苏州/想要变可爱/友所有人/同类贴贴/缺爱/INFP-T/双/二次元/音游/百合/术力口\n详细自介→https://t.co/P1QvnGUZDW",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "i.sgexilq.com",
+                "end": 159,
+                "expanded_url": "https://i.sgexilq.com",
+                "start": 136,
+                "url": "https://t.co/P1QvnGUZDW"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "sgexilq.com",
+                "end": 23,
+                "expanded_url": "https://sgexilq.com",
+                "start": 0,
+                "url": "https://t.co/lYYLB3nMq8"
+              }
+            ]
+          }
+        },
+        "id": "1934880636319485955",
+        "is_identity_verified": false,
+        "location": "谢谢你，让我做了一场甜甜的梦",
+        "most_recent_tweet_id": "2112407496245826025",
+        "name": "雪泠酱🍥🏳️‍⚧️",
+        "pinned_tweet_id": "2102392920439734600",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1934880636319485955/1772993220",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2096590535536603136/BS8SOQEU_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 540,
+          "following_count": 716,
+          "like_count": 6506,
+          "listed_count": 0,
+          "media_count": 78,
+          "tweet_count": 713
+        },
+        "url": "https://t.co/lYYLB3nMq8",
+        "username": "mrsksyrx_xl",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-06-03T07:12:53.000Z",
+        "description": "成为女生：2008.4.15｜167cm 61～64kg BMI 22+｜指派男性 经验女性 性别酷儿｜青春期和成年期性别不一致｜GAHT：2026.7.9｜准家长党｜后室中文写手&基金会中分写手｜戒od 戒自伤 极少见证｜可以叫咱小琳 琳琳 琳酱 琳大王｜“化作余烬，鏖战到底”｜恒星版：@AAcer_Freilyns",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 160,
+                "start": 145,
+                "username": "AAcer_Freilyns"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/+DIuQ66cDwOwyM…",
+                "end": 23,
+                "expanded_url": "https://t.me/+DIuQ66cDwOwyMDZl",
+                "start": 0,
+                "url": "https://t.co/tjXQmF2PY3"
+              }
+            ]
+          }
+        },
+        "id": "1929798380240465921",
+        "is_identity_verified": false,
+        "location": "金星 伊什塔高地",
+        "most_recent_tweet_id": "2112280757674913938",
+        "name": "🌙艾丝尔娜·芙蕾琳🌙ᴹᴷ⁻ᴱᵐᵇᵉʳ",
+        "pinned_tweet_id": "2107414563687903697",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1929798380240465921/1786959116",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2096454504409669632/Tay42YQX_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3697,
+          "following_count": 1071,
+          "like_count": 8316,
+          "listed_count": 1,
+          "media_count": 823,
+          "tweet_count": 4213
+        },
+        "url": "https://t.co/tjXQmF2PY3",
+        "username": "AacerF59616",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

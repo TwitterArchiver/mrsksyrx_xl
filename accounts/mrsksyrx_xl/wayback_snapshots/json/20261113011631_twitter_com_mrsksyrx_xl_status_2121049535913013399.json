@@ -1,0 +1,274 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1934880636319485955",
+    "conversation_id": "2121049535913013399",
+    "created_at": "2026-11-13T01:16:31.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-13T02:16:31.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2121049535913013399"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "1929798380240465921",
+          "start": 3,
+          "username": "AacerF59616"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2121049535913013399",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 36
+    },
+    "referenced_tweets": [
+      {
+        "id": "2120926189984657527",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @AacerF59616: 今年11月13日到11月19日是第28个跨性别意识周\n\n回想起那些没能走到今天的姐妹们，她们原本也和所有人一样，只是想过最普通的日子，安稳地生活，顺理成章地走完这一生。可她们之中，有人倒在了直接的暴力之下，也有太多人是被日复一日的偏见与排挤、家…"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1024,
+        "media_key": "3_2120926167729594368",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HW8LHMZaYAATD34.jpg",
+        "width": 1536
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1934880636319485955",
+        "conversation_id": "2121049535913013399",
+        "created_at": "2026-11-13T01:16:31.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-13T02:16:31.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2121049535913013399"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1929798380240465921",
+              "start": 3,
+              "username": "AacerF59616"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121049535913013399",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 36
+        },
+        "referenced_tweets": [
+          {
+            "id": "2120926189984657527",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @AacerF59616: 今年11月13日到11月19日是第28个跨性别意识周\n\n回想起那些没能走到今天的姐妹们，她们原本也和所有人一样，只是想过最普通的日子，安稳地生活，顺理成章地走完这一生。可她们之中，有人倒在了直接的暴力之下，也有太多人是被日复一日的偏见与排挤、家…"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2120926167729594368"
+          ]
+        },
+        "author_id": "1929798380240465921",
+        "conversation_id": "2120926189984657527",
+        "created_at": "2026-11-12T17:06:23.000Z",
+        "display_text_range": [
+          0,
+          142
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-12T18:06:23.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2120926189984657527"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/mRsQzmQDdy",
+              "end": 166,
+              "expanded_url": "https://x.com/AacerF59616/status/2120926189984657527/photo/1",
+              "media_key": "3_2120926167729594368",
+              "start": 143,
+              "url": "https://t.co/mRsQzmQDdy"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2120926189984657527",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2120926167729594368"
+          }
+        ],
+        "note_tweet": {
+          "entities": {},
+          "text": "今年11月13日到11月19日是第28个跨性别意识周\n\n回想起那些没能走到今天的姐妹们，她们原本也和所有人一样，只是想过最普通的日子，安稳地生活，顺理成章地走完这一生。可她们之中，有人倒在了直接的暴力之下，也有太多人是被日复一日的偏见与排挤、家庭的驱逐和生存的绝境一点点逼到无路可退。\n\n很多姐妹离开得悄无声息，生前在孤立无援里独自硬撑，死后连真实的名字和身份都被抹去，被塞进陌生的称谓里草草收场，甚至在公开记录里都找不到她们的痕迹。\n\n苦难本身从来不值得歌颂。我们反复提起这些，只是拒绝让这一切变得习以为常，拒绝让她们沦为冰冷的统计数字。她们曾真实地活过、努力过，本不该仅仅为了做自己，就付出生命的代价。\n\n愿所有离开的人，都能卸下生前的防备、疲惫与伤痛，获得真正的安宁。只要还有人记得，她们就没有被真正遗忘。\n\n纪念所有因暴力或偏见而最终死于非命的姐妹们"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 15,
+          "impression_count": 1929,
+          "like_count": 128,
+          "quote_count": 0,
+          "reply_count": 15,
+          "retweet_count": 36
+        },
+        "reply_settings": "everyone",
+        "text": "今年11月13日到11月19日是第28个跨性别意识周\n\n回想起那些没能走到今天的姐妹们，她们原本也和所有人一样，只是想过最普通的日子，安稳地生活，顺理成章地走完这一生。可她们之中，有人倒在了直接的暴力之下，也有太多人是被日复一日的偏见与排挤、家庭的驱逐和生存的绝境一点点逼到无路可退。 https://t.co/mRsQzmQDdy"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-06-17T07:48:01.000Z",
+        "description": "跨女MtF🏳️‍⚧️｜小证家长党｜持证含糖 HRT2026.10.5\n诞生日2009.10.10｜高一休学｜175/64｜重庆&苏州\nINFP-T/双｜二次元/音游/百合/术力口\n想要变可爱呜呜｜有人能陪陪咱嘛喵qwq",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "i.sgexilq.com",
+                "end": 23,
+                "expanded_url": "https://i.sgexilq.com",
+                "start": 0,
+                "url": "https://t.co/P1QvnGUZDW"
+              }
+            ]
+          }
+        },
+        "id": "1934880636319485955",
+        "is_identity_verified": false,
+        "location": "谢谢你，让我做了一场甜甜的梦",
+        "most_recent_tweet_id": "2121049535913013399",
+        "name": "雪泠酱🍥🏳️‍⚧️",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1934880636319485955/1772993220",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2096590535536603136/BS8SOQEU_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 596,
+          "following_count": 791,
+          "like_count": 7176,
+          "listed_count": 0,
+          "media_count": 80,
+          "tweet_count": 836
+        },
+        "url": "https://t.co/P1QvnGUZDW",
+        "username": "mrsksyrx_xl",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-06-03T07:12:53.000Z",
+        "description": "成为女生：2008.4.15｜167cm 59～62kg｜指派男性 经验女性 性别酷儿｜青春期和成年期性别不一致｜GAHT：2026.7.9｜小家长党｜后室中文写手&基金会中分写手｜戒od 戒自伤 极少见证｜可以叫咱小琳 琳琳 琳酱 琳大王\n恒星版：@AAcer_Freilyns｜自动版：@AAcerF59617",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 140,
+                "start": 125,
+                "username": "AAcer_Freilyns"
+              },
+              {
+                "end": 157,
+                "start": 145,
+                "username": "AAcerF59617"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "GAHT-Eridani.site",
+                "end": 23,
+                "expanded_url": "https://GAHT-Eridani.site",
+                "start": 0,
+                "url": "https://t.co/z5zxiKFL1z"
+              }
+            ]
+          }
+        },
+        "id": "1929798380240465921",
+        "is_identity_verified": false,
+        "location": "金星 伊什塔高地",
+        "most_recent_tweet_id": "2120974164744134896",
+        "name": "🌙艾丝尔娜·芙蕾琳🌙ᴹᴷ⁻ᴱᵐᵇᵉʳ",
+        "pinned_tweet_id": "2115006050722267490",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1929798380240465921/1786959116",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2113196929442369536/nIhu5qWu_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 4039,
+          "following_count": 1098,
+          "like_count": 8477,
+          "listed_count": 1,
+          "media_count": 1033,
+          "tweet_count": 4782
+        },
+        "url": "https://t.co/z5zxiKFL1z",
+        "username": "AacerF59616",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

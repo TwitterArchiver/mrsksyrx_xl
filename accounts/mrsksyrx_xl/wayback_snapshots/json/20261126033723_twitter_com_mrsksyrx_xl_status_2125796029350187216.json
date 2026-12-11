@@ -1,0 +1,338 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2125302868064210944"
+      ],
+      "media_source_tweet_id": [
+        "2125392523778830830"
+      ]
+    },
+    "author_id": "1934880636319485955",
+    "conversation_id": "2125796029350187216",
+    "created_at": "2026-11-26T03:37:23.000Z",
+    "display_text_range": [
+      0,
+      77
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-26T04:37:23.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2125796029350187216"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 18,
+          "id": "1918274202580467713",
+          "start": 3,
+          "username": "CyberKanjousen"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/RPUo9pGr9U",
+          "end": 77,
+          "expanded_url": "https://x.com/CyberKanjousen/status/2125392523778830830/photo/1",
+          "media_key": "3_2125302868064210944",
+          "start": 54,
+          "url": "https://t.co/RPUo9pGr9U"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2125796029350187216",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2125302868064210944"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 31
+    },
+    "referenced_tweets": [
+      {
+        "id": "2125392523778830830",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @CyberKanjousen: 我现在急需有人出一个「男孩子如何在外面穿女装而不感到羞耻」的教程🙏 https://t.co/RPUo9pGr9U"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1016,
+        "media_key": "3_2125302868064210944",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HX6XsrsWEAAlkrf.jpg",
+        "width": 592
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2125302868064210944"
+          ],
+          "media_source_tweet_id": [
+            "2125392523778830830"
+          ]
+        },
+        "author_id": "1934880636319485955",
+        "conversation_id": "2125796029350187216",
+        "created_at": "2026-11-26T03:37:23.000Z",
+        "display_text_range": [
+          0,
+          77
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-26T04:37:23.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2125796029350187216"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 18,
+              "id": "1918274202580467713",
+              "start": 3,
+              "username": "CyberKanjousen"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/RPUo9pGr9U",
+              "end": 77,
+              "expanded_url": "https://x.com/CyberKanjousen/status/2125392523778830830/photo/1",
+              "media_key": "3_2125302868064210944",
+              "start": 54,
+              "url": "https://t.co/RPUo9pGr9U"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125796029350187216",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2125302868064210944"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 31
+        },
+        "referenced_tweets": [
+          {
+            "id": "2125392523778830830",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @CyberKanjousen: 我现在急需有人出一个「男孩子如何在外面穿女装而不感到羞耻」的教程🙏 https://t.co/RPUo9pGr9U"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2125302868064210944"
+          ]
+        },
+        "author_id": "1918274202580467713",
+        "conversation_id": "2125392523778830830",
+        "created_at": "2026-11-25T00:54:00.000Z",
+        "display_text_range": [
+          0,
+          33
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-25T01:54:00.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2125392523778830830"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/RPUo9pGr9U",
+              "end": 57,
+              "expanded_url": "https://x.com/CyberKanjousen/status/2125392523778830830/photo/1",
+              "media_key": "3_2125302868064210944",
+              "start": 34,
+              "url": "https://t.co/RPUo9pGr9U"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125392523778830830",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2125302868064210944"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 134,
+          "impression_count": 33742,
+          "like_count": 1267,
+          "quote_count": 3,
+          "reply_count": 37,
+          "retweet_count": 31
+        },
+        "reply_settings": "everyone",
+        "text": "我现在急需有人出一个「男孩子如何在外面穿女装而不感到羞耻」的教程🙏 https://t.co/RPUo9pGr9U"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-06-17T07:48:01.000Z",
+        "description": "跨女MtF🏳️‍⚧️｜小证家长党｜持证含糖 HRT2026.10.5\n诞生日2009.10.10｜高一休学｜175/64｜重庆&苏州\nINFP-T/双｜二次元/音游/百合/术力口\n想要变可爱呜呜｜有人能陪陪咱嘛喵qwq\n匿名提问：https://t.co/kvG9RGwV1R",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "ngl.sgexilq.com",
+                "end": 138,
+                "expanded_url": "http://ngl.sgexilq.com",
+                "start": 115,
+                "url": "https://t.co/kvG9RGwV1R"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "i.sgexilq.com",
+                "end": 23,
+                "expanded_url": "https://i.sgexilq.com",
+                "start": 0,
+                "url": "https://t.co/P1QvnGUZDW"
+              }
+            ]
+          }
+        },
+        "id": "1934880636319485955",
+        "is_identity_verified": false,
+        "location": "谢谢你，让我做了一场甜甜的梦",
+        "most_recent_tweet_id": "2125796029350187216",
+        "name": "雪泠酱🍥🏳️‍⚧️",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1934880636319485955/1772993220",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2096590535536603136/BS8SOQEU_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 636,
+          "following_count": 1,
+          "like_count": 7751,
+          "listed_count": 0,
+          "media_count": 80,
+          "tweet_count": 965
+        },
+        "url": "https://t.co/P1QvnGUZDW",
+        "username": "mrsksyrx_xl",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-05-02T12:00:51.000Z",
+        "description": "中国人 | 男 | CN/EN/JP | 女装大好き | 妈妈是大肥鱼\n订阅解锁好友位 + 更多废话\n日语号：@NihonKanjousen\n環友的 AI 中转站：https://t.co/OPEJHE1514\n给我钱：https://t.co/OB4bJVjpNC\n发邮箱：cyber@kanjousen.com",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 70,
+                "start": 55,
+                "username": "NihonKanjousen"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "keda8.ai/kanjousen",
+                "end": 105,
+                "expanded_url": "https://keda8.ai/kanjousen",
+                "start": 82,
+                "url": "https://t.co/OPEJHE1514"
+              },
+              {
+                "display_url": "kanjousen.com/s",
+                "end": 133,
+                "expanded_url": "https://kanjousen.com/s",
+                "start": 110,
+                "url": "https://t.co/OB4bJVjpNC"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "kanjousen.com",
+                "end": 23,
+                "expanded_url": "https://kanjousen.com",
+                "start": 0,
+                "url": "https://t.co/s9lflnL0nr"
+              }
+            ]
+          }
+        },
+        "id": "1918274202580467713",
+        "is_identity_verified": true,
+        "most_recent_tweet_id": "2125787823429046460",
+        "name": "サイバー環状線",
+        "pinned_tweet_id": "2122676140146118958",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1918274202580467713/1792761860",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2104975397016219648/zuGLMOkY_normal.png",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 26785,
+          "following_count": 911,
+          "like_count": 40525,
+          "listed_count": 42,
+          "media_count": 4257,
+          "tweet_count": 16527
+        },
+        "url": "https://t.co/s9lflnL0nr",
+        "username": "CyberKanjousen",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

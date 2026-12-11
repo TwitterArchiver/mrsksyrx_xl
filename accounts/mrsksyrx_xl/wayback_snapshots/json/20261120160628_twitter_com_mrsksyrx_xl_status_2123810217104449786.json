@@ -1,0 +1,246 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1934880636319485955",
+    "conversation_id": "2123810217104449786",
+    "created_at": "2026-11-20T16:06:28.000Z",
+    "display_text_range": [
+      0,
+      69
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-20T17:06:28.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2123810217104449786"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "2072797085251059713",
+          "start": 3,
+          "username": "EverBlue_H"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2123810217104449786",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 20
+    },
+    "referenced_tweets": [
+      {
+        "id": "2123620416904434000",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @EverBlue_H: 请停下来，为因跨性别斗争而失去生命的孩子们默哀三秒钟，谢谢\nR.I.P.\n我们的存在，就是对恶意最大的反抗"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1934880636319485955",
+        "conversation_id": "2123810217104449786",
+        "created_at": "2026-11-20T16:06:28.000Z",
+        "display_text_range": [
+          0,
+          69
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-20T17:06:28.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2123810217104449786"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "2072797085251059713",
+              "start": 3,
+              "username": "EverBlue_H"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123810217104449786",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 20
+        },
+        "referenced_tweets": [
+          {
+            "id": "2123620416904434000",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @EverBlue_H: 请停下来，为因跨性别斗争而失去生命的孩子们默哀三秒钟，谢谢\nR.I.P.\n我们的存在，就是对恶意最大的反抗"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2072797085251059713",
+        "conversation_id": "2123620416904434000",
+        "created_at": "2026-11-20T03:32:17.000Z",
+        "display_text_range": [
+          0,
+          53
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-20T04:32:17.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2123620416904434000"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2123620416904434000",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 7,
+          "impression_count": 2567,
+          "like_count": 165,
+          "quote_count": 2,
+          "reply_count": 6,
+          "retweet_count": 20
+        },
+        "reply_settings": "everyone",
+        "text": "请停下来，为因跨性别斗争而失去生命的孩子们默哀三秒钟，谢谢\nR.I.P.\n我们的存在，就是对恶意最大的反抗"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-06-17T07:48:01.000Z",
+        "description": "跨女MtF🏳️‍⚧️｜小证家长党｜持证含糖 HRT2026.10.5\n诞生日2009.10.10｜高一休学｜175/64｜重庆&苏州\nINFP-T/双｜二次元/音游/百合/术力口\n想要变可爱呜呜｜有人能陪陪咱嘛喵qwq\n匿名提问：https://t.co/kvG9RGwV1R",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "ngl.sgexilq.com",
+                "end": 138,
+                "expanded_url": "http://ngl.sgexilq.com",
+                "start": 115,
+                "url": "https://t.co/kvG9RGwV1R"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "i.sgexilq.com",
+                "end": 23,
+                "expanded_url": "https://i.sgexilq.com",
+                "start": 0,
+                "url": "https://t.co/P1QvnGUZDW"
+              }
+            ]
+          }
+        },
+        "id": "1934880636319485955",
+        "is_identity_verified": false,
+        "location": "谢谢你，让我做了一场甜甜的梦",
+        "most_recent_tweet_id": "2123810217104449786",
+        "name": "雪泠酱🍥🏳️‍⚧️",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1934880636319485955/1772993220",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2096590535536603136/BS8SOQEU_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 629,
+          "following_count": 833,
+          "like_count": 7534,
+          "listed_count": 0,
+          "media_count": 80,
+          "tweet_count": 899
+        },
+        "url": "https://t.co/P1QvnGUZDW",
+        "username": "mrsksyrx_xl",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-07-02T21:39:36.000Z",
+        "description": "无证含糖MTF｜HRT日期2026.10.26｜双相情感障碍｜休学工作ing｜出厂日期2010.10.8｜坐标湖南｜已炸柜｜\n最爱的宝宝:@sakana829\nTelegram小群:https://t.co/NMN9pPfsh9",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 79,
+                "start": 69,
+                "username": "sakana829"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "t.me/+aI-i7KaqhVJjZ…",
+                "end": 114,
+                "expanded_url": "https://t.me/+aI-i7KaqhVJjZjM1",
+                "start": 91,
+                "url": "https://t.co/NMN9pPfsh9"
+              }
+            ]
+          }
+        },
+        "id": "2072797085251059713",
+        "is_identity_verified": false,
+        "location": "In your heart",
+        "most_recent_tweet_id": "2123797147808334310",
+        "name": "EverBlue🍥🏳️‍⚧️",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2072797085251059713/1792864492",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2107559929456553984/HCwDMbs7_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 454,
+          "following_count": 425,
+          "like_count": 349,
+          "listed_count": 2,
+          "media_count": 55,
+          "tweet_count": 213
+        },
+        "url": "",
+        "username": "EverBlue_H",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

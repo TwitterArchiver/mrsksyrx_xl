@@ -1,0 +1,248 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1934880636319485955",
+    "conversation_id": "2124474103151395045",
+    "created_at": "2026-11-22T12:04:31.000Z",
+    "display_text_range": [
+      0,
+      86
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-22T13:04:31.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2124474103151395045"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "1891118574556921856",
+          "start": 3,
+          "username": "mucute_qwq"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2124474103151395045",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 85
+    },
+    "referenced_tweets": [
+      {
+        "id": "2124095604087554452",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @mucute_qwq: 作为一个 Trans，看到岛娘一直被人用 “男娘”，“女装大佬” 之类的称呼真的很讨厌，跨女是女而不是男，这样的称呼真的超级恶心超级不尊重人"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1934880636319485955",
+        "conversation_id": "2124474103151395045",
+        "created_at": "2026-11-22T12:04:31.000Z",
+        "display_text_range": [
+          0,
+          86
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-22T13:04:31.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2124474103151395045"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "1891118574556921856",
+              "start": 3,
+              "username": "mucute_qwq"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124474103151395045",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 85
+        },
+        "referenced_tweets": [
+          {
+            "id": "2124095604087554452",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @mucute_qwq: 作为一个 Trans，看到岛娘一直被人用 “男娘”，“女装大佬” 之类的称呼真的很讨厌，跨女是女而不是男，这样的称呼真的超级恶心超级不尊重人"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1891118574556921856",
+        "conversation_id": "2124095604087554452",
+        "created_at": "2026-11-21T11:00:30.000Z",
+        "display_text_range": [
+          0,
+          70
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-21T12:00:30.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2124095604087554452"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2124095604087554452",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 80,
+          "impression_count": 42230,
+          "like_count": 1311,
+          "quote_count": 3,
+          "reply_count": 84,
+          "retweet_count": 85
+        },
+        "reply_settings": "everyone",
+        "text": "作为一个 Trans，看到岛娘一直被人用 “男娘”，“女装大佬” 之类的称呼真的很讨厌，跨女是女而不是男，这样的称呼真的超级恶心超级不尊重人"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-06-17T07:48:01.000Z",
+        "description": "跨女MtF🏳️‍⚧️｜小证家长党｜持证含糖 HRT2026.10.5\n诞生日2009.10.10｜高一休学｜175/64｜重庆&苏州\nINFP-T/双｜二次元/音游/百合/术力口\n想要变可爱呜呜｜有人能陪陪咱嘛喵qwq\n匿名提问：https://t.co/kvG9RGwV1R",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "ngl.sgexilq.com",
+                "end": 138,
+                "expanded_url": "http://ngl.sgexilq.com",
+                "start": 115,
+                "url": "https://t.co/kvG9RGwV1R"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "i.sgexilq.com",
+                "end": 23,
+                "expanded_url": "https://i.sgexilq.com",
+                "start": 0,
+                "url": "https://t.co/P1QvnGUZDW"
+              }
+            ]
+          }
+        },
+        "id": "1934880636319485955",
+        "is_identity_verified": false,
+        "location": "谢谢你，让我做了一场甜甜的梦",
+        "most_recent_tweet_id": "2124474103151395045",
+        "name": "雪泠酱🍥🏳️‍⚧️",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1934880636319485955/1772993220",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2096590535536603136/BS8SOQEU_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 633,
+          "following_count": 845,
+          "like_count": 7650,
+          "listed_count": 0,
+          "media_count": 80,
+          "tweet_count": 922
+        },
+        "url": "https://t.co/P1QvnGUZDW",
+        "username": "mrsksyrx_xl",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-02-16T13:33:20.000Z",
+        "description": "MTF | Re HRT Since 2026/11/4 | 🍬小证含糖 | 姐姐 @yfy465 | 未 SRS | 南林（NJFU）大一 Computer Science | 休学 RLE 中....",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 49,
+                "start": 42,
+                "username": "yfy465"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "mucute-qwq.github.io",
+                "end": 23,
+                "expanded_url": "https://mucute-qwq.github.io/",
+                "start": 0,
+                "url": "https://t.co/QMPIhtaFu3"
+              }
+            ]
+          }
+        },
+        "id": "1891118574556921856",
+        "is_identity_verified": false,
+        "location": "江苏 南京",
+        "most_recent_tweet_id": "2124380483429793869",
+        "name": "苏雨汐🍥",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1891118574556921856/1783391506",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2073385377570918400/EpbOSPho_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 916,
+          "following_count": 372,
+          "like_count": 415,
+          "listed_count": 0,
+          "media_count": 43,
+          "tweet_count": 367
+        },
+        "url": "https://t.co/QMPIhtaFu3",
+        "username": "mucute_qwq",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

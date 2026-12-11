@@ -1,0 +1,272 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1934880636319485955",
+    "conversation_id": "2124781233565827159",
+    "created_at": "2026-11-23T08:24:57.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-23T09:24:57.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2124781233565827159"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "2120509008029310976",
+          "start": 3,
+          "username": "bghtmqwq"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2124781233565827159",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 67
+    },
+    "referenced_tweets": [
+      {
+        "id": "2124722228889899507",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @bghtmqwq: 关于2026年11月20日跨性别追悼日期间海淀警方执法事件的公开声明\n\n2026年11月20日，是国际跨性别追悼日（Transgender Day of Remembrance，TDoR），一个用于纪念因跨性别身份而遭受暴力、失去生命的人们的日子。……"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1122,
+        "media_key": "3_2124722221725937664",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXyHmnhacAAseLo.jpg",
+        "width": 1402
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1934880636319485955",
+        "conversation_id": "2124781233565827159",
+        "created_at": "2026-11-23T08:24:57.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-23T09:24:57.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2124781233565827159"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "2120509008029310976",
+              "start": 3,
+              "username": "bghtmqwq"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124781233565827159",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 67
+        },
+        "referenced_tweets": [
+          {
+            "id": "2124722228889899507",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @bghtmqwq: 关于2026年11月20日跨性别追悼日期间海淀警方执法事件的公开声明\n\n2026年11月20日，是国际跨性别追悼日（Transgender Day of Remembrance，TDoR），一个用于纪念因跨性别身份而遭受暴力、失去生命的人们的日子。……"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2124722221725937664"
+          ]
+        },
+        "author_id": "2120509008029310976",
+        "conversation_id": "2124722228889899507",
+        "created_at": "2026-11-23T04:30:29.000Z",
+        "display_text_range": [
+          0,
+          124
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-23T05:20:39.000Z",
+          "edits_remaining": 3,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2124719754384654743",
+          "2124721164497125638",
+          "2124722228889899507"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/BuCzBDRCnh",
+              "end": 148,
+              "expanded_url": "https://x.com/bghtmqwq/status/2124722228889899507/photo/1",
+              "media_key": "3_2124722221725937664",
+              "start": 125,
+              "url": "https://t.co/BuCzBDRCnh"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2124722228889899507",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2124722221725937664"
+          }
+        ],
+        "note_tweet": {
+          "entities": {},
+          "text": "关于2026年11月20日跨性别追悼日期间海淀警方执法事件的公开声明\n\n2026年11月20日，是国际跨性别追悼日（Transgender Day of Remembrance，TDoR），一个用于纪念因跨性别身份而遭受暴力、失去生命的人们的日子。\n\n然而，就在这一天，当事人（本人）与两位朋友因接受聚餐邀请，在北京海淀遭遇了警方执法。\n\n现将本人亲历的事件经过公开如下：\n\n一、事件经过\n\n11月20日，本人与两位朋友因接受跨性别追悼日期间的聚餐邀请，被海淀警方以涉嫌「在敏感日期宣扬不符合大众认知文化」为由处理，并以涉嫌「扰乱公共场所秩序」为由，将我们口头传唤至海淀区看守所。\n\n在执法过程中，警方强制收走了我们的手机。此后，警方检查手机信息，并要求当事人提供手机解锁密码。在未经本人同意的情况下，警方查看了我们的私人信息及聊天记录。\n\n更令人担忧的是，手机中用于记录执法过程的录音证据也遭到了删除，使我们失去了部分能够还原现场情况的重要材料。\n\n二、执法过程中存在的问题\n\n在后续过程中，当事人遭遇了包括但不限于以下情况：\n\n1. 隐私受到侵犯：警方要求提供手机密码，并检查私人信息及聊天记录。相关检查的法律依据、范围和程序至今需要进一步核实。\n2. 证据遭到删除：用于记录执法过程的录音被删除，导致当事人难以完整保存和还原现场情况。\n3. 不当讯问与言语威胁：警方在过程中对当事人进行有罪推断，并通过语言威胁等方式施加压力。\n4. 人身自由受到限制：当事人经历了约24小时的看守，直到第二天相关时间结束后才被告知具体情况。关于这一措施的法律性质、审批程序及告知义务，仍有待调查。\n\n三、我们的疑问与诉求\n\n我们无法理解，仅仅因为接受了一次与跨性别追悼日有关的聚餐邀请，为什么就会被认定为涉嫌扰乱公共场所秩序？\n\n跨性别追悼日是一个关于纪念、悼念与生命尊严的日子。正常的私人聚餐与悼念活动，不应仅仅因为涉及跨性别群体，或发生在所谓的「敏感日期」，就被预设为具有违法性质。\n\n我们提出以下诉求：\n\n1. 请有关部门说明此次传唤及限制人身自由措施的具体法律依据、适用条件和审批程序。\n2. 请调查警方检查手机、要求提供密码及查看私人聊天记录的具体过程和法律依据。\n3. 请调查执法录音被删除的事实，查明删除主体、时间、原因及相关责任。\n4. 请依法保障当事人的隐私权、人身自由及其他合法权益，并对相关问题作出正式答复。\n\n四、最后\n\n跨性别追悼日不应该成为恐惧的来源。\n\n我们纪念逝者，是因为每一个生命都值得被尊重；我们选择聚在一起，是因为人与人之间的陪伴和支持本身并没有错。\n\n我们不希望任何人仅仅因为自己的身份、朋友关系、悼念活动或正常的社会交往，就遭遇缺乏明确法律依据的盘查、限制自由或隐私侵害。\n\n我们公开此事，不是为了制造对立，而是希望事件能够得到公正、透明的调查，希望当事人的合法权益得到保障，也希望公众能够关注跨性别群体在现实生活中所面临的处境。\n\n我们要求的不是特殊待遇，而是平等的法律保护、基本的尊严，以及每个人都应当享有的合法权利。\n\n当事人（本人）\n\n2026年11月23日"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 56,
+          "impression_count": 10771,
+          "like_count": 369,
+          "quote_count": 6,
+          "reply_count": 34,
+          "retweet_count": 67
+        },
+        "reply_settings": "everyone",
+        "text": "关于2026年11月20日跨性别追悼日期间海淀警方执法事件的公开声明\n\n2026年11月20日，是国际跨性别追悼日（Transgender Day of Remembrance，TDoR），一个用于纪念因跨性别身份而遭受暴力、失去生命的人们的日子。 https://t.co/BuCzBDRCnh"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-06-17T07:48:01.000Z",
+        "description": "跨女MtF🏳️‍⚧️｜小证家长党｜持证含糖 HRT2026.10.5\n诞生日2009.10.10｜高一休学｜175/64｜重庆&苏州\nINFP-T/双｜二次元/音游/百合/术力口\n想要变可爱呜呜｜有人能陪陪咱嘛喵qwq\n匿名提问：https://t.co/kvG9RGwV1R",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "ngl.sgexilq.com",
+                "end": 138,
+                "expanded_url": "http://ngl.sgexilq.com",
+                "start": 115,
+                "url": "https://t.co/kvG9RGwV1R"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "i.sgexilq.com",
+                "end": 23,
+                "expanded_url": "https://i.sgexilq.com",
+                "start": 0,
+                "url": "https://t.co/P1QvnGUZDW"
+              }
+            ]
+          }
+        },
+        "id": "1934880636319485955",
+        "is_identity_verified": false,
+        "location": "谢谢你，让我做了一场甜甜的梦",
+        "most_recent_tweet_id": "2124781233565827159",
+        "name": "雪泠酱🍥🏳️‍⚧️",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1934880636319485955/1772993220",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2096590535536603136/BS8SOQEU_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 635,
+          "following_count": 853,
+          "like_count": 7670,
+          "listed_count": 0,
+          "media_count": 80,
+          "tweet_count": 930
+        },
+        "url": "https://t.co/P1QvnGUZDW",
+        "username": "mrsksyrx_xl",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-11-11T13:30:52.000Z",
+        "description": "📖🖥 大一计算机 /  🍰**.** /  🧊🔥 冰棍必须是烫的！/  🍥 断续含糖  / 🏳‍⚧🏳️‍🌈  无性别or跨女同 / 🦋 INFP-A  /   Ⓐ☭ 无政府共产主义   /   🪨登越无人见闻顶，重置五岳三山名",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "space.bilibili.com/37475756938387…",
+                "end": 23,
+                "expanded_url": "https://space.bilibili.com/3747575693838729",
+                "start": 0,
+                "url": "https://t.co/ZQsVAGHFkG"
+              }
+            ]
+          }
+        },
+        "id": "2120509008029310976",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2124764585492406287",
+        "name": "冰棍好烫喵qwq🍥🧊🍔🍟🍜🍣🍙🍧🍮🍩☕️💊🤤",
+        "pinned_tweet_id": "2122702352524390671",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2120509008029310976/1794749329",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2120509702765461504/KwmllmSk_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1206,
+          "following_count": 147,
+          "like_count": 2224,
+          "listed_count": 0,
+          "media_count": 83,
+          "tweet_count": 863
+        },
+        "url": "https://t.co/ZQsVAGHFkG",
+        "username": "bghtmqwq",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

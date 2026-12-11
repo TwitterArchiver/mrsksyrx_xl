@@ -1,0 +1,251 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1934880636319485955",
+    "conversation_id": "2119651673438404644",
+    "created_at": "2026-11-09T13:18:24.000Z",
+    "display_text_range": [
+      12,
+      15
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-09T14:18:24.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2119781654893912290"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "1891118574556921856",
+          "start": 0,
+          "username": "mucute_qwq"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2119781654893912290",
+    "in_reply_to_user_id": "1891118574556921856",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2119651673438404644",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@mucute_qwq 神了😰"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1934880636319485955",
+        "conversation_id": "2119651673438404644",
+        "created_at": "2026-11-09T13:18:24.000Z",
+        "display_text_range": [
+          12,
+          15
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-09T14:18:24.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2119781654893912290"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1891118574556921856",
+              "start": 0,
+              "username": "mucute_qwq"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2119781654893912290",
+        "in_reply_to_user_id": "1891118574556921856",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2119651673438404644",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@mucute_qwq 神了😰"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1891118574556921856",
+        "conversation_id": "2119651673438404644",
+        "created_at": "2026-11-09T04:41:54.000Z",
+        "display_text_range": [
+          0,
+          145
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-09T05:41:54.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2119651673438404644"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2119651673438404644",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 5,
+          "impression_count": 3159,
+          "like_count": 88,
+          "quote_count": 0,
+          "reply_count": 22,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "今天是真让我鉴跨了。抖音刷到个想当女生的视频，然后我就去评论区回了个姐妹，结果说他是男的，难绷。然后又开始主动找我加我 QQ，一上来一句 “哥们”，我真的差点气炸了。后续的回答更是顺男思维，说自己 28 岁但是思维特别混乱，看着像个小学生。有点搞笑了顺男发视频说想当女生结果自我认知还是个男"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-06-17T07:48:01.000Z",
+        "description": "MtF/小证2026.6/家长党/持证含糖 HRT2026.10.5/诞生日2009.10.10/高一休学/175cm/64kg/重庆&苏州/想要变可爱/友所有人/同类贴贴/缺爱/INFP-T/双/二次元/音游/百合/术力口\n详细自介→https://t.co/P1QvnGUZDW",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "i.sgexilq.com",
+                "end": 141,
+                "expanded_url": "https://i.sgexilq.com",
+                "start": 118,
+                "url": "https://t.co/P1QvnGUZDW"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "sgexilq.com",
+                "end": 23,
+                "expanded_url": "https://sgexilq.com",
+                "start": 0,
+                "url": "https://t.co/lYYLB3nMq8"
+              }
+            ]
+          }
+        },
+        "id": "1934880636319485955",
+        "is_identity_verified": false,
+        "location": "谢谢你，让我做了一场甜甜的梦",
+        "most_recent_tweet_id": "2119781654893912290",
+        "name": "雪泠酱🍥🏳️‍⚧️",
+        "pinned_tweet_id": "2102392920439734600",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1934880636319485955/1772993220",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2096590535536603136/BS8SOQEU_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 578,
+          "following_count": 769,
+          "like_count": 7009,
+          "listed_count": 0,
+          "media_count": 80,
+          "tweet_count": 805
+        },
+        "url": "https://t.co/lYYLB3nMq8",
+        "username": "mrsksyrx_xl",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-02-16T13:33:20.000Z",
+        "description": "MTF | Re HRT Since 2026/11/4 | 🍬小证含糖 | 姐姐 @yfy465 | 未 SRS | 南林（NJFU）大一 Computer Science | 休学 RLE 中....",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 49,
+                "start": 42,
+                "username": "yfy465"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "mucute-qwq.github.io",
+                "end": 23,
+                "expanded_url": "https://mucute-qwq.github.io/",
+                "start": 0,
+                "url": "https://t.co/QMPIhtaFu3"
+              }
+            ]
+          }
+        },
+        "id": "1891118574556921856",
+        "is_identity_verified": false,
+        "location": "江苏 南京",
+        "most_recent_tweet_id": "2119779463131197769",
+        "name": "苏雨汐🍥",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1891118574556921856/1783391506",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2073385377570918400/EpbOSPho_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 824,
+          "following_count": 339,
+          "like_count": 322,
+          "listed_count": 0,
+          "media_count": 37,
+          "tweet_count": 313
+        },
+        "url": "https://t.co/QMPIhtaFu3",
+        "username": "mucute_qwq",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

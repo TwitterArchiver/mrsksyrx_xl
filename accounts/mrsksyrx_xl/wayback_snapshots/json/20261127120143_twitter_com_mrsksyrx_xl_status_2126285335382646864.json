@@ -1,0 +1,272 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1934880636319485955",
+    "conversation_id": "2126223161381593155",
+    "created_at": "2026-11-27T12:01:43.000Z",
+    "display_text_range": [
+      13,
+      17
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-27T13:01:43.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2126285335382646864"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "2040043859317510144",
+          "start": 0,
+          "username": "nekonekohrt"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2126285335382646864",
+    "in_reply_to_user_id": "2040043859317510144",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2126223161381593155",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@nekonekohrt 扎起来嘛"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1934880636319485955",
+        "conversation_id": "2126223161381593155",
+        "created_at": "2026-11-27T12:01:43.000Z",
+        "display_text_range": [
+          13,
+          17
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-27T13:01:43.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2126285335382646864"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "2040043859317510144",
+              "start": 0,
+              "username": "nekonekohrt"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126285335382646864",
+        "in_reply_to_user_id": "2040043859317510144",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2126223161381593155",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@nekonekohrt 扎起来嘛"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2040043859317510144",
+        "conversation_id": "2126223161381593155",
+        "created_at": "2026-11-27T07:54:39.000Z",
+        "display_text_range": [
+          0,
+          74
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-27T08:54:39.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2126223161381593155"
+        ],
+        "entities": {
+          "hashtags": [
+            {
+              "end": 70,
+              "start": 66,
+              "tag": "mtf"
+            },
+            {
+              "end": 74,
+              "start": 71,
+              "tag": "药娘"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2126223161381593155",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1,
+          "impression_count": 2687,
+          "like_count": 39,
+          "quote_count": 0,
+          "reply_count": 9,
+          "retweet_count": 1
+        },
+        "reply_settings": "everyone",
+        "text": "今天仔细看了下，头发已经长到屁股那了 估计再长5cm拉屎就要沾大份了... 怎么办...要修剪一下吗？基咪可不想头发沾到大份啊呜呜！#mtf #药娘"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-06-17T07:48:01.000Z",
+        "description": "跨女MtF🏳️‍⚧️｜小证家长党｜持证含糖 HRT2026.10.5\n诞生日2009.10.10｜高一休学｜175/64｜重庆&苏州\nINFP-T/双｜二次元/音游/百合/术力口\n想要变可爱呜呜｜有人能陪陪咱嘛喵qwq\n匿名提问：https://t.co/kvG9RGwV1R",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "ngl.sgexilq.com",
+                "end": 138,
+                "expanded_url": "http://ngl.sgexilq.com",
+                "start": 115,
+                "url": "https://t.co/kvG9RGwV1R"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "i.sgexilq.com",
+                "end": 23,
+                "expanded_url": "https://i.sgexilq.com",
+                "start": 0,
+                "url": "https://t.co/P1QvnGUZDW"
+              }
+            ]
+          }
+        },
+        "id": "1934880636319485955",
+        "is_identity_verified": false,
+        "location": "谢谢你，让我做了一场甜甜的梦",
+        "most_recent_tweet_id": "2126285335382646864",
+        "name": "雪泠酱🍥🏳️‍⚧️",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1934880636319485955/1772993220",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2096590535536603136/BS8SOQEU_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 635,
+          "following_count": 889,
+          "like_count": 7770,
+          "listed_count": 0,
+          "media_count": 81,
+          "tweet_count": 976
+        },
+        "url": "https://t.co/P1QvnGUZDW",
+        "username": "mrsksyrx_xl",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-04-03T12:29:06.000Z",
+        "description": "我是猫猫也可以叫我哈基咪,应该很多人都认识我哩, 私信不回🍥hrt🍬找→https://t.co/1VY28SMgdo →或微信:maomaoriyuan或→qq:399927705 被封掉历史遗物@ipaddress22 希望能解封呜呜",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 111,
+                "start": 99,
+                "username": "ipaddress22"
+              }
+            ],
+            "urls": [
+              {
+                "display_url": "t.me/riyuanyaoyao",
+                "end": 59,
+                "expanded_url": "http://t.me/riyuanyaoyao",
+                "start": 36,
+                "url": "https://t.co/1VY28SMgdo"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/+XvAAdBVL-AlmM…",
+                "end": 23,
+                "expanded_url": "https://t.me/+XvAAdBVL-AlmMTVl",
+                "start": 0,
+                "url": "https://t.co/NHt0Vt8WkJ"
+              }
+            ]
+          }
+        },
+        "id": "2040043859317510144",
+        "is_identity_verified": false,
+        "location": "tg群联系↓→",
+        "most_recent_tweet_id": "2126280647622971509",
+        "name": "猫猫日雌🍥糖商🏳️‍⚧️",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2040043859317510144/1780212141",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2040044014855208960/LV9rB9-S_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 843,
+          "following_count": 108,
+          "like_count": 226,
+          "listed_count": 1,
+          "media_count": 46,
+          "tweet_count": 133
+        },
+        "url": "https://t.co/NHt0Vt8WkJ",
+        "username": "nekonekohrt",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

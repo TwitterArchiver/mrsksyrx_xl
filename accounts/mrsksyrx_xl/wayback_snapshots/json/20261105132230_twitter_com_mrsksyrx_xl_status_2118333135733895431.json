@@ -1,0 +1,279 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1934880636319485955",
+    "conversation_id": "2118333135733895431",
+    "created_at": "2026-11-05T13:22:30.000Z",
+    "display_text_range": [
+      0,
+      48
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-05T14:22:30.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2118333135733895431"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "1674391048137900033",
+          "start": 3,
+          "username": "medusa79573"
+        },
+        {
+          "end": 28,
+          "id": "2405393725",
+          "start": 17,
+          "username": "sokyuuzenn"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2118333135733895431",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2118268769395183862",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "other",
+    "text": "RT @medusa79573: @sokyuuzenn 我一直觉得跨女就是女。没有什么跨不跨的"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1934880636319485955",
+        "conversation_id": "2118333135733895431",
+        "created_at": "2026-11-05T13:22:30.000Z",
+        "display_text_range": [
+          0,
+          48
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-05T14:22:30.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2118333135733895431"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1674391048137900033",
+              "start": 3,
+              "username": "medusa79573"
+            },
+            {
+              "end": 28,
+              "id": "2405393725",
+              "start": 17,
+              "username": "sokyuuzenn"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118333135733895431",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2118268769395183862",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "other",
+        "text": "RT @medusa79573: @sokyuuzenn 我一直觉得跨女就是女。没有什么跨不跨的"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1674391048137900033",
+        "conversation_id": "2117949530419474875",
+        "created_at": "2026-11-05T09:06:44.000Z",
+        "display_text_range": [
+          12,
+          31
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-05T10:06:44.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2118268769395183862"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "2405393725",
+              "start": 0,
+              "username": "sokyuuzenn"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118268769395183862",
+        "in_reply_to_user_id": "2405393725",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 104,
+          "like_count": 3,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2117949530419474875",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "other",
+        "text": "@sokyuuzenn 我一直觉得跨女就是女。没有什么跨不跨的"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-06-17T07:48:01.000Z",
+        "description": "MtF/小证2026.6/家长党/持证含糖 HRT2026.10.5/诞生日2009.10.10/高一休学/175cm/64kg/重庆&苏州/想要变可爱/友所有人/同类贴贴/缺爱/INFP-T/双/二次元/音游/百合/术力口\n详细自介→https://t.co/P1QvnGUZDW",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "i.sgexilq.com",
+                "end": 141,
+                "expanded_url": "https://i.sgexilq.com",
+                "start": 118,
+                "url": "https://t.co/P1QvnGUZDW"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "sgexilq.com",
+                "end": 23,
+                "expanded_url": "https://sgexilq.com",
+                "start": 0,
+                "url": "https://t.co/lYYLB3nMq8"
+              }
+            ]
+          }
+        },
+        "id": "1934880636319485955",
+        "is_identity_verified": false,
+        "location": "谢谢你，让我做了一场甜甜的梦",
+        "most_recent_tweet_id": "2118333135733895431",
+        "name": "雪泠酱🍥🏳️‍⚧️",
+        "pinned_tweet_id": "2102392920439734600",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1934880636319485955/1772993220",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2096590535536603136/BS8SOQEU_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 573,
+          "following_count": 757,
+          "like_count": 6889,
+          "listed_count": 0,
+          "media_count": 80,
+          "tweet_count": 788
+        },
+        "url": "https://t.co/lYYLB3nMq8",
+        "username": "mrsksyrx_xl",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-06-29T12:15:25.000Z",
+        "description": "猫咪保护组织会员，性少数友好，三观正直像把尺。",
+        "id": "1674391048137900033",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2118319862669811778",
+        "name": "程小楠",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1674391048137900033/1793252862",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2115879022777475072/1M1tU9CW_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 91,
+          "following_count": 515,
+          "like_count": 61,
+          "listed_count": 0,
+          "media_count": 1,
+          "tweet_count": 458
+        },
+        "url": "",
+        "username": "medusa79573",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2014-03-23T00:54:10.000Z",
+        "description": "野芳傷逝，纔覺宛在；麋杳殄夷，軫念殊深\nRLE:2003.09~2004.08\nHRT:2011.06~2011.06",
+        "id": "2405393725",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2118315890882330811",
+        "name": "Ruth 翕然",
+        "pinned_tweet_id": "2099480602747732197",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2405393725/1774449870",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2027753570280628224/WgaQfV1A_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 216,
+          "following_count": 87,
+          "like_count": 23385,
+          "listed_count": 1,
+          "media_count": 29,
+          "tweet_count": 711
+        },
+        "url": "",
+        "username": "sokyuuzenn",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

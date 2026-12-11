@@ -1,0 +1,258 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1934880636319485955",
+    "conversation_id": "2121126733340631434",
+    "created_at": "2026-11-16T10:28:25.000Z",
+    "display_text_range": [
+      12,
+      18
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-16T11:28:25.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2122275592879931672"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "1884777520299638784",
+          "start": 0,
+          "username": "HexasBosas"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2122275592879931672",
+    "in_reply_to_user_id": "1884777520299638784",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2121126733340631434",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@HexasBosas 打不开qwq"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1536,
+        "media_key": "3_2121126716513128448",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HW_Bgq1bEAAA4aB.jpg",
+        "width": 2048
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1934880636319485955",
+        "conversation_id": "2121126733340631434",
+        "created_at": "2026-11-16T10:28:25.000Z",
+        "display_text_range": [
+          12,
+          18
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-16T11:28:25.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2122275592879931672"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1884777520299638784",
+              "start": 0,
+              "username": "HexasBosas"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122275592879931672",
+        "in_reply_to_user_id": "1884777520299638784",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2121126733340631434",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@HexasBosas 打不开qwq"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2121126716513128448"
+          ]
+        },
+        "author_id": "1884777520299638784",
+        "conversation_id": "2121126733340631434",
+        "created_at": "2026-11-13T06:23:16.000Z",
+        "display_text_range": [
+          0,
+          80
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-13T07:23:16.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2121126733340631434"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "description": "匿名评分展示学校自由指数，颜色从绿到红，支持地图缩放至街道",
+              "display_url": "schoolfree.pub.atoms.world",
+              "end": 47,
+              "expanded_url": "https://schoolfree.pub.atoms.world",
+              "start": 24,
+              "status": 200,
+              "title": "中国学校自由指数地图",
+              "unwound_url": "https://schoolfree.pub.atoms.world",
+              "url": "https://t.co/X1mEk3RHrx"
+            },
+            {
+              "display_url": "pic.x.com/rjrdCrucm1",
+              "end": 104,
+              "expanded_url": "https://x.com/HexasBosas/status/2121126733340631434/photo/1",
+              "media_key": "3_2121126716513128448",
+              "start": 81,
+              "url": "https://t.co/rjrdCrucm1"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121126733340631434",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2121126716513128448"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 543,
+          "impression_count": 136891,
+          "like_count": 1189,
+          "quote_count": 13,
+          "reply_count": 94,
+          "retweet_count": 95
+        },
+        "reply_settings": "everyone",
+        "text": "各位好，我是中国学校自由指数网站的站长，新网址是https://t.co/X1mEk3RHrx，台湾问题是因为B站审核呢，争议问题我是不能发的，可以找我提建议！ https://t.co/rjrdCrucm1"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-06-17T07:48:01.000Z",
+        "description": "跨女MtF🏳️‍⚧️｜小证家长党｜持证含糖 HRT2026.10.5\n诞生日2009.10.10｜高一休学｜175/64｜重庆&苏州\nINFP-T/双｜二次元/音游/百合/术力口\n想要变可爱呜呜｜有人能陪陪咱嘛喵qwq",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "i.sgexilq.com",
+                "end": 23,
+                "expanded_url": "https://i.sgexilq.com",
+                "start": 0,
+                "url": "https://t.co/P1QvnGUZDW"
+              }
+            ]
+          }
+        },
+        "id": "1934880636319485955",
+        "is_identity_verified": false,
+        "location": "谢谢你，让我做了一场甜甜的梦",
+        "most_recent_tweet_id": "2122275592879931672",
+        "name": "雪泠酱🍥🏳️‍⚧️",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1934880636319485955/1772993220",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2096590535536603136/BS8SOQEU_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 606,
+          "following_count": 809,
+          "like_count": 7312,
+          "listed_count": 0,
+          "media_count": 80,
+          "tweet_count": 858
+        },
+        "url": "https://t.co/P1QvnGUZDW",
+        "username": "mrsksyrx_xl",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-01-30T01:36:02.000Z",
+        "description": "泥嚎我是小波 今年13\n一个天天犯困的小波\n蜷缩在被子里哭的小波\n\n平时画画 计算机系 文学系\n看点音乐剧 学点语言…\n算半个楠娘吧 语言🇨🇳🇯🇵🇰🇷🇬🇧🇭🇰🇹🇭",
+        "id": "1884777520299638784",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2121974201385209932",
+        "name": "HexasBosas",
+        "pinned_tweet_id": "2121251965636432366",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1884777520299638784/1794721801",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1884777615975985152/4bTD5eiH_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1300,
+          "following_count": 103,
+          "like_count": 202,
+          "listed_count": 1,
+          "media_count": 6,
+          "tweet_count": 28
+        },
+        "url": "",
+        "username": "HexasBosas",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

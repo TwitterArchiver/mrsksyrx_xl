@@ -1,0 +1,260 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1934880636319485955",
+    "conversation_id": "2120164813624258736",
+    "created_at": "2026-11-10T14:40:56.000Z",
+    "display_text_range": [
+      0,
+      73
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-10T15:40:56.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2120164813624258736"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "1929798380240465921",
+          "start": 3,
+          "username": "AacerF59616"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2120164813624258736",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 2
+    },
+    "referenced_tweets": [
+      {
+        "id": "2120134824560382218",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @AacerF59616: 真的很讨厌这种狗哨话。表面上看着温温和和像是在关心人，实际上稍微顺着逻辑往下想两步，全是漏洞和居高临下的傲慢。…"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1934880636319485955",
+        "conversation_id": "2120164813624258736",
+        "created_at": "2026-11-10T14:40:56.000Z",
+        "display_text_range": [
+          0,
+          73
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-10T15:40:56.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2120164813624258736"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1929798380240465921",
+              "start": 3,
+              "username": "AacerF59616"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2120164813624258736",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 2
+        },
+        "referenced_tweets": [
+          {
+            "id": "2120134824560382218",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @AacerF59616: 真的很讨厌这种狗哨话。表面上看着温温和和像是在关心人，实际上稍微顺着逻辑往下想两步，全是漏洞和居高临下的傲慢。…"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1929798380240465921",
+        "conversation_id": "2120134824560382218",
+        "created_at": "2026-11-10T12:41:47.000Z",
+        "display_text_range": [
+          0,
+          55
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-10T13:41:47.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2120134824560382218"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/SheenLun/statu…",
+              "end": 79,
+              "expanded_url": "https://twitter.com/SheenLun/status/2120026939494899894",
+              "start": 56,
+              "url": "https://t.co/mfN1Ez3g4w"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2120134824560382218",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {},
+          "text": "真的很讨厌这种狗哨话。表面上看着温温和和像是在关心人，实际上稍微顺着逻辑往下想两步，全是漏洞和居高临下的傲慢。\n\n先说开头那句没有医嘱不要私下进行，父母不支持就建议等待成年。稍微懂点现实情况的人都知道，未成年人想去医院开正规医嘱，前提本来就是必须得父母签字同意，父母不支持和拿不到医嘱在现实里根本就是同一件事。你把这两句话拼一块说出来，翻译一下不就是只要家里人不同意，你就只能老老实实在那硬熬着吗。\n\n而且在你们看来，是不是只要一过了 18 岁生日，人就立马从小树苗变成参天大树了啊？好像 18 岁之前就完全没有判断力，只要生日零点一过就突然心智成熟、什么都懂了一样。把法律和行政管理上一刀切的年龄线，真当成人体发育和心理成熟的生理开关，本身就很搞笑。\n\n更离谱的是那句成年后再做也可以使你改变自己的身体。说这话之前你真的了解过 GAHT 能改变什么、不能改变什么吗？你知不知道喉结、骨架、身高、体毛还有声带这些东西，一旦在青春期因为睾酮发育定型之后，是根本没办法通过 GAHT 改变回去的？\n\n青春期的发育又不会因为你还没满 18 岁就给你按暂停键。你嘴皮子一碰轻飘飘地让人家等成年，那你又了解过几个因为错失了早期干预，最后只能以一个始终会让自己感到难受的样子活下去的案例？就算成年之后攒钱去挨刀做各种手术、做电针脱毛，花一堆钱受一堆罪，很多不可逆的第二性征也回不到原本可以保留下来的状态。你让人家等，这些一辈子的代价你替别人背吗？\n\n然后又拿见过太多悲惨的药娘都是因为私下药物滥用不听医嘱导致的出来说事。先不说把 DIY-GAHT 直接和药物滥用画等号有多离谱，很多人去 DIY 本来就是因为正规医疗途径被卡死了，自己啃文献、看指南、定期去医院查血项盯着指标的人多得是，怎么到你嘴里就全成乱吃药了？\n\n退一步讲，你看到了很多人因为 DIY-GAHT 最终变成一个悲剧，那么这些悲剧真的是 DIY-GAHT 导致的吗？一个人走到境遇悲惨的地步，背后往往是原生家庭的打压、经济断绝、周围环境的排挤，正规路子全被堵死才只能自己想办法自救。结果你不看是谁把人逼到那一步的，反而倒果为因怪起她们自救的手段了。\n\n而且你光盯着所谓 DIY 的风险，那不进行 GAHT 的情况呢？你又知道在不进行 GAHT 的情况下，对方只能日复一日被性别不一致伴随的 GD 一直折磨、眼睁睁看着自己身体往和经验性别完全相反的方向发育是什么感受吗？那些没熬到成年就撑不下去的人，怎么就不算在你见过的案例里了？在网上看几个案例就跑出来劝阻别人，给自己当啥了这是，我都不敢这么膨胀。\n\n到了第二段就更奇异搞笑了。劝人当跨女又是什么东西，你们都这么喜欢去说一个根本不存在的事物吗？当跨女是什么很有甜头的事吗还得靠人到处拉人头？还是说在你们看来，一个人的经验性别就像衣服一样可以随穿随换，别人过来劝两句就能换一套？\n\n最绝的是你前脚刚说完绝对不要劝别人当跨女，后脚紧接着又补一句这种东西必须是先天的。这不左右脑互搏了吗？咱们顺着你的话推一下：如果这东西真是严格先天的，那一个本来没有这个先天前提的人，别人就算把嘴皮子说破也不可能把他劝成跨女啊，那你在这防什么呢？反过来，如果真有人能因为别人劝了两句就去当跨女了，那不恰恰推翻了你说的必须是先天的吗？前后两句话直接自己把自己的前提给否了，打字的时候都不顺一下逻辑的吗。\n\n至于把跨性别和 GD 死死绑在一起这种老误区就懒得说什么了，连 ICD-11 都早就转向以经验性别与指派性别之间的性别不一致为核心去界定了，结果这儿还在拿必须自带强烈痛苦的旧病理化刻板印象当硬门槛。\n\n而且经验性别这东西其实也不一定是先天的，这方面目前在科学上本来就没有确切定论。真正可以确定的，其实是它先于察觉。\n\n很多人想不明白这一点，总是把一件事物本身的存在，和人在意识层面察觉到它混为一谈。一个人在真正接触到相关概念之前，经验性别与指派性别之间的那种不一致其实早就已经在日常生命经验里运行了，只是那时候你手里没有对应的词汇和概念框架，你不知道该怎么去理解它、命名它，它只是处于一种还没被反思和归类的状态。\n\n等你后来看到相关的概念或者别人的经历时，语言和概念只是给了你一个参照工具，让你突然认出了那个早就存在于你身上的状态。人的认识和语言本来就是滞后于自身存在的，是先有经验性别层面的实际体验在，后来才有了意识对它的察觉，而不是你先听到了某个词，这个词才凭空把体验塞进你脑子里。\n\n外人看不到别人内在那个漫长的、还没法用语言说出来的阶段，只看到对方接触到相关信息之后确认自身经验性别的那一瞬间，就会很浅薄地觉得这人是被别人劝出来的。而像原推这种人，为了反驳别人是被劝出来的，又只能退回去死抱住必须是先天的教条不放，其实两边都没搞懂人对自身经验性别的察觉是怎么发生的，全在拿粗糙的线性逻辑去硬套别人的真实体验。\n\n是啊，有些人就是很喜欢自作聪明，表面上看是在那苦口婆心地劝阻和关心，实际上字里行间全都是傲慢。医学常识没搞明白，前后逻辑也理不顺，就急着摆出一副过来人的架子指点江山，说白了就是喜欢进行一点廉价的自我感动罢了。"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 3,
+          "impression_count": 607,
+          "like_count": 34,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 2
+        },
+        "referenced_tweets": [
+          {
+            "id": "2120026939494899894",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "真的很讨厌这种狗哨话。表面上看着温温和和像是在关心人，实际上稍微顺着逻辑往下想两步，全是漏洞和居高临下的傲慢。 https://t.co/mfN1Ez3g4w"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-06-17T07:48:01.000Z",
+        "description": "跨女MtF🏳️‍⚧️｜小证家长党｜持证含糖 HRT2026.10.5\n诞生日2009.10.10｜高一休学｜175/64｜重庆&苏州\nINFP-T/双｜二次元/音游/百合/术力口\n想要变可爱呜呜｜有人能陪陪咱嘛喵qwq",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "i.sgexilq.com",
+                "end": 23,
+                "expanded_url": "https://i.sgexilq.com",
+                "start": 0,
+                "url": "https://t.co/P1QvnGUZDW"
+              }
+            ]
+          }
+        },
+        "id": "1934880636319485955",
+        "is_identity_verified": false,
+        "location": "谢谢你，让我做了一场甜甜的梦",
+        "most_recent_tweet_id": "2120164813624258736",
+        "name": "雪泠酱🍥🏳️‍⚧️",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1934880636319485955/1772993220",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2096590535536603136/BS8SOQEU_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 586,
+          "following_count": 785,
+          "like_count": 7081,
+          "listed_count": 0,
+          "media_count": 80,
+          "tweet_count": 819
+        },
+        "url": "https://t.co/P1QvnGUZDW",
+        "username": "mrsksyrx_xl",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-06-03T07:12:53.000Z",
+        "description": "成为女生：2008.4.15｜167cm 59～62kg｜指派男性 经验女性 性别酷儿｜青春期和成年期性别不一致｜GAHT：2026.7.9｜小家长党｜后室中文写手&基金会中分写手｜戒od 戒自伤 极少见证｜可以叫咱小琳 琳琳 琳酱 琳大王\n恒星版：@AAcer_Freilyns｜自动版：@AAcerF59617",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 140,
+                "start": 125,
+                "username": "AAcer_Freilyns"
+              },
+              {
+                "end": 157,
+                "start": 145,
+                "username": "AAcerF59617"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "GAHT-Eridani.site",
+                "end": 23,
+                "expanded_url": "https://GAHT-Eridani.site",
+                "start": 0,
+                "url": "https://t.co/z5zxiKFL1z"
+              }
+            ]
+          }
+        },
+        "id": "1929798380240465921",
+        "is_identity_verified": false,
+        "location": "金星 伊什塔高地",
+        "most_recent_tweet_id": "2120159998345150804",
+        "name": "🌙艾丝尔娜·芙蕾琳🌙ᴹᴷ⁻ᴱᵐᵇᵉʳ",
+        "pinned_tweet_id": "2115006050722267490",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1929798380240465921/1786959116",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2113196929442369536/nIhu5qWu_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3975,
+          "following_count": 1094,
+          "like_count": 8457,
+          "listed_count": 1,
+          "media_count": 1005,
+          "tweet_count": 4724
+        },
+        "url": "https://t.co/z5zxiKFL1z",
+        "username": "AacerF59616",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

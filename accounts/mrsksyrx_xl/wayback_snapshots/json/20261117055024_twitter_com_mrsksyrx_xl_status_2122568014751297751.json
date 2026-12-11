@@ -1,0 +1,215 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1934880636319485955",
+    "conversation_id": "2122568014751297751",
+    "created_at": "2026-11-17T05:50:24.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-17T06:50:24.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2122568014751297751"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 17,
+          "id": "1750466202462474240",
+          "start": 3,
+          "username": "Shiroha_baiyu"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2122568014751297751",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2122399311052914701",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @Shiroha_baiyu: 刚加入跨圈的时候，我经常会思考一个问题：我究竟只是跟风进入这个圈子，还是确实是一名真正的 MTF？\n\n直到十月的一场梦，让我开始重新审视这个问题。\n\n梦的开始，我已经完成了 SRS，穿着漂亮的 JK，和母亲一起出门。她自然地称呼我为「女儿」。"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1934880636319485955",
+        "conversation_id": "2122568014751297751",
+        "created_at": "2026-11-17T05:50:24.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-17T06:50:24.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2122568014751297751"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 17,
+              "id": "1750466202462474240",
+              "start": 3,
+              "username": "Shiroha_baiyu"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122568014751297751",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2122399311052914701",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @Shiroha_baiyu: 刚加入跨圈的时候，我经常会思考一个问题：我究竟只是跟风进入这个圈子，还是确实是一名真正的 MTF？\n\n直到十月的一场梦，让我开始重新审视这个问题。\n\n梦的开始，我已经完成了 SRS，穿着漂亮的 JK，和母亲一起出门。她自然地称呼我为「女儿」。"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1750466202462474240",
+        "conversation_id": "2122399311052914701",
+        "created_at": "2026-11-16T18:40:02.000Z",
+        "display_text_range": [
+          0,
+          121
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-16T19:40:02.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2122399311052914701"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2122399311052914701",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 4,
+          "impression_count": 3036,
+          "like_count": 74,
+          "quote_count": 2,
+          "reply_count": 5,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "刚加入跨圈的时候，我经常会思考一个问题：我究竟只是跟风进入这个圈子，还是确实是一名真正的 MTF？\n\n直到十月的一场梦，让我开始重新审视这个问题。\n\n梦的开始，我已经完成了 SRS，穿着漂亮的 JK，和母亲一起出门。她自然地称呼我为「女儿」。"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-06-17T07:48:01.000Z",
+        "description": "跨女MtF🏳️‍⚧️｜小证家长党｜持证含糖 HRT2026.10.5\n诞生日2009.10.10｜高一休学｜175/64｜重庆&苏州\nINFP-T/双｜二次元/音游/百合/术力口\n想要变可爱呜呜｜有人能陪陪咱嘛喵qwq",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "i.sgexilq.com",
+                "end": 23,
+                "expanded_url": "https://i.sgexilq.com",
+                "start": 0,
+                "url": "https://t.co/P1QvnGUZDW"
+              }
+            ]
+          }
+        },
+        "id": "1934880636319485955",
+        "is_identity_verified": false,
+        "location": "谢谢你，让我做了一场甜甜的梦",
+        "most_recent_tweet_id": "2122568014751297751",
+        "name": "雪泠酱🍥🏳️‍⚧️",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1934880636319485955/1772993220",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2096590535536603136/BS8SOQEU_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 614,
+          "following_count": 822,
+          "like_count": 7390,
+          "listed_count": 0,
+          "media_count": 80,
+          "tweet_count": 871
+        },
+        "url": "https://t.co/P1QvnGUZDW",
+        "username": "mrsksyrx_xl",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-01-25T10:30:46.000Z",
+        "description": "大家好！我是白羽喵 /\n MTF🏳️‍⚧️ 重焦重抑 家暴党 oder💊 自残🔪 自伤 想自杀... /\n音游入 Milthm OSU Mania Malody Etterna节奏大师 4k  舞萌dx 原神 Minecraft 世界计划/ \n生产日期2011.12 坐标广西南宁 / \n可以互fo哦",
+        "id": "1750466202462474240",
+        "is_identity_verified": false,
+        "location": "广西南宁",
+        "most_recent_tweet_id": "2122399754806292642",
+        "name": "Shiroha_白羽🏳️‍⚧️",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1750466202462474240/1762667536",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1987397479411703808/sjuw0v_T_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 359,
+          "following_count": 392,
+          "like_count": 931,
+          "listed_count": 0,
+          "media_count": 29,
+          "tweet_count": 894
+        },
+        "url": "",
+        "username": "Shiroha_baiyu",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

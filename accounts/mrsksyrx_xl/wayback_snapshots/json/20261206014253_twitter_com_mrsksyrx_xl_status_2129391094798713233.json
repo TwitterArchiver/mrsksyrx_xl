@@ -1,0 +1,258 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1934880636319485955",
+    "conversation_id": "2129391094798713233",
+    "created_at": "2026-12-06T01:42:53.000Z",
+    "display_text_range": [
+      0,
+      10
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-06T02:42:53.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2129391094798713233"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/hasmiku520/sta…",
+          "end": 34,
+          "expanded_url": "https://twitter.com/hasmiku520/status/2129389433367806029",
+          "start": 11,
+          "url": "https://t.co/FbuDZIlvwJ"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2129391094798713233",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2129389433367806029",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "我打舞萌简直在浪费币 https://t.co/FbuDZIlvwJ"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1934880636319485955",
+        "conversation_id": "2129391094798713233",
+        "created_at": "2026-12-06T01:42:53.000Z",
+        "display_text_range": [
+          0,
+          10
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-06T02:42:53.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2129391094798713233"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/hasmiku520/sta…",
+              "end": 34,
+              "expanded_url": "https://twitter.com/hasmiku520/status/2129389433367806029",
+              "start": 11,
+              "url": "https://t.co/FbuDZIlvwJ"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2129391094798713233",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2129389433367806029",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "我打舞萌简直在浪费币 https://t.co/FbuDZIlvwJ"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2044896801497509888",
+        "conversation_id": "2129389433367806029",
+        "created_at": "2026-12-06T01:36:17.000Z",
+        "display_text_range": [
+          0,
+          10
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-06T02:36:17.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2129389433367806029"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/Lonelyf_G/stat…",
+              "end": 34,
+              "expanded_url": "https://twitter.com/Lonelyf_G/status/2128320900386967988",
+              "start": 11,
+              "url": "https://t.co/3kODfZYCyR"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2129389433367806029",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 13,
+          "like_count": 0,
+          "quote_count": 1,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2128320900386967988",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "我打舞萌简直在浪费币 https://t.co/3kODfZYCyR"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-06-17T07:48:01.000Z",
+        "description": "跨女MtF🏳️‍⚧️｜小证家长党｜持证含糖 HRT2026.10.5\n诞生日2009.10.10｜高一休学｜175/64｜重庆&苏州\nINFP-T/双｜二次元/音游/百合/术力口\n想要变可爱呜呜｜有人能陪陪咱嘛喵qwq\n匿名提问：https://t.co/kvG9RGwV1R",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "ngl.sgexilq.com",
+                "end": 138,
+                "expanded_url": "http://ngl.sgexilq.com",
+                "start": 115,
+                "url": "https://t.co/kvG9RGwV1R"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "i.sgexilq.com",
+                "end": 23,
+                "expanded_url": "https://i.sgexilq.com",
+                "start": 0,
+                "url": "https://t.co/P1QvnGUZDW"
+              }
+            ]
+          }
+        },
+        "id": "1934880636319485955",
+        "is_identity_verified": false,
+        "location": "谢谢你，让我做了一场甜甜的梦",
+        "most_recent_tweet_id": "2129391094798713233",
+        "name": "雪泠酱",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1934880636319485955/1772993220",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2096590535536603136/BS8SOQEU_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 640,
+          "following_count": 890,
+          "like_count": 7832,
+          "listed_count": 0,
+          "media_count": 82,
+          "tweet_count": 1007
+        },
+        "url": "https://t.co/P1QvnGUZDW",
+        "username": "mrsksyrx_xl",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-04-16T21:53:12.000Z",
+        "description": "感谢关注喵！|2009.12.22|浙江 温州|信竞小菜喵\n高一物化技desu|关注滴咱都会回关desuwa！|家长反对党\n探索X中喵w|《云律茶馆》游戏制作喵|割手手喵w\n菜菜音游入｜ＰＪＳＫ｜hrt 26.4.21|无证含糖\n不讨论政治喵~🇨🇳🇹🇼一家亲啦～各具优势，和平相处！\n没回应该是被限制发言惹喵ww",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "mtf.report",
+                "end": 23,
+                "expanded_url": "https://mtf.report",
+                "start": 0,
+                "url": "https://t.co/keklKvVv4R"
+              }
+            ]
+          }
+        },
+        "id": "2044896801497509888",
+        "is_identity_verified": false,
+        "location": "浙江省",
+        "most_recent_tweet_id": "2129389433367806029",
+        "name": "Puuki🏳️‍⚧️🍥",
+        "pinned_tweet_id": "2050332288106610761",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2044896801497509888/1777391817",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2044897193967190016/SOBDwJyV_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 471,
+          "following_count": 385,
+          "like_count": 1763,
+          "listed_count": 2,
+          "media_count": 40,
+          "tweet_count": 774
+        },
+        "url": "https://t.co/keklKvVv4R",
+        "username": "hasmiku520",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

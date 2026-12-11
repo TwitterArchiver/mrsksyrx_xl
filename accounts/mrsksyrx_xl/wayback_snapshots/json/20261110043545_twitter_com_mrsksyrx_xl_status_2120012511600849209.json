@@ -1,0 +1,270 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1934880636319485955",
+    "conversation_id": "2119998655642165461",
+    "created_at": "2026-11-10T04:35:45.000Z",
+    "display_text_range": [
+      17,
+      41
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-10T05:35:45.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2120012511600849209"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "2118563723103334401",
+          "start": 0,
+          "username": "AmekuraNina_mtf"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2120012511600849209",
+    "in_reply_to_user_id": "2118563723103334401",
+    "lang": "ja",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2119998655642165461",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@AmekuraNina_mtf 不要不要呜呜QAQ\n姐姐很棒的不要走好不好QAQ"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 4096,
+        "media_key": "3_2119998633055772672",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HWu_hkeaYAAYuKb.jpg",
+        "width": 3072
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1934880636319485955",
+        "conversation_id": "2119998655642165461",
+        "created_at": "2026-11-10T04:35:45.000Z",
+        "display_text_range": [
+          17,
+          41
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-10T05:35:45.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2120012511600849209"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "2118563723103334401",
+              "start": 0,
+              "username": "AmekuraNina_mtf"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2120012511600849209",
+        "in_reply_to_user_id": "2118563723103334401",
+        "lang": "ja",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2119998655642165461",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@AmekuraNina_mtf 不要不要呜呜QAQ\n姐姐很棒的不要走好不好QAQ"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2119998633055772672"
+          ]
+        },
+        "author_id": "2118563723103334401",
+        "conversation_id": "2119998655642165461",
+        "created_at": "2026-11-10T03:40:41.000Z",
+        "display_text_range": [
+          0,
+          129
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-10T04:40:41.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2119998655642165461"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/HGqAFVScMq",
+              "end": 153,
+              "expanded_url": "https://x.com/AmekuraNina_mtf/status/2119998655642165461/photo/1",
+              "media_key": "3_2119998633055772672",
+              "start": 130,
+              "url": "https://t.co/HGqAFVScMq"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2119998655642165461",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2119998633055772672"
+          }
+        ],
+        "note_tweet": {
+          "entities": {},
+          "text": "仁奈前段时间好不容易预约上了本地唯一一个能看性心理的医生，苦苦等待了这么多天，再从家里大老远跑来医院，仁奈本来和医生聊的很好，都要开始做检查了，直到我妈接通电话的那一刻…一切全都毁了，我再十次和她强调了再不配合我就去死，但显然她根本不在乎我这个“物品”的死活\n这是已经数不清多少次我开证失败了…\n再见了，我的耐心耗尽了，我懒得再等了，既然我从生下来就是个错误，既然最该亲近我的人都这么喜欢给我使绊子，那就下辈子再见吧\n永别了さよーなら"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 1296,
+          "like_count": 38,
+          "quote_count": 2,
+          "reply_count": 28,
+          "retweet_count": 2
+        },
+        "reply_settings": "everyone",
+        "text": "仁奈前段时间好不容易预约上了本地唯一一个能看性心理的医生，苦苦等待了这么多天，再从家里大老远跑来医院，仁奈本来和医生聊的很好，都要开始做检查了，直到我妈接通电话的那一刻…一切全都毁了，我再十次和她强调了再不配合我就去死，但显然她根本不在乎我这个“物品”的死活 https://t.co/HGqAFVScMq"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-06-17T07:48:01.000Z",
+        "description": "MtF/小证2026.6/家长党/持证含糖 HRT2026.10.5/诞生日2009.10.10/高一休学/175cm/64kg/重庆&苏州/想要变可爱/友所有人/同类贴贴/缺爱/INFP-T/双/二次元/音游/百合/术力口\n详细自介→https://t.co/P1QvnGUZDW",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "i.sgexilq.com",
+                "end": 141,
+                "expanded_url": "https://i.sgexilq.com",
+                "start": 118,
+                "url": "https://t.co/P1QvnGUZDW"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "sgexilq.com",
+                "end": 23,
+                "expanded_url": "https://sgexilq.com",
+                "start": 0,
+                "url": "https://t.co/lYYLB3nMq8"
+              }
+            ]
+          }
+        },
+        "id": "1934880636319485955",
+        "is_identity_verified": false,
+        "location": "谢谢你，让我做了一场甜甜的梦",
+        "most_recent_tweet_id": "2120012511600849209",
+        "name": "雪泠酱🍥🏳️‍⚧️",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1934880636319485955/1772993220",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2096590535536603136/BS8SOQEU_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 586,
+          "following_count": 784,
+          "like_count": 7080,
+          "listed_count": 0,
+          "media_count": 80,
+          "tweet_count": 818
+        },
+        "url": "https://t.co/lYYLB3nMq8",
+        "username": "mrsksyrx_xl",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-11-06T04:40:50.000Z",
+        "description": "你好喵，这里是仁奈@AmekuraNina的备用账号\n如果仁奈的主号出问题就会启用这个账号，建议大家提前关注仁奈的备用账号以防万一哦\n希望可以寻回前世互fo，仁奈的梦想是能被温柔以待\n\n注：因为是小号所以所有fo都会回的，快来和仁奈互fo吧喵！\n\n“人类早已飞向星海，却仍未曾踏足意识所在”",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 21,
+                "start": 9,
+                "username": "AmekuraNina"
+              }
+            ]
+          }
+        },
+        "id": "2118563723103334401",
+        "is_identity_verified": false,
+        "location": "中国大连",
+        "most_recent_tweet_id": "2120011097394888796",
+        "name": "仁奈nina🍥🏳️‍⚧️(二代目)前世互fo寻回中",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2118563723103334401/1793940226",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2118564316412837888/hfSOHy07_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 456,
+          "following_count": 510,
+          "like_count": 635,
+          "listed_count": 1,
+          "media_count": 25,
+          "tweet_count": 151
+        },
+        "url": "",
+        "username": "AmekuraNina_mtf",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

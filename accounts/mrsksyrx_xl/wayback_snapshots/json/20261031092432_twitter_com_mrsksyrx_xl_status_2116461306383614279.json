@@ -1,0 +1,351 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1934880636319485955",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Top level interests and hobbies groupings, like Food or Travel",
+          "id": "65",
+          "name": "Interests and Hobbies Vertical"
+        },
+        "entity": {
+          "description": "Wellness & Health",
+          "id": "903303816698671104",
+          "name": "Wellness and health"
+        }
+      }
+    ],
+    "conversation_id": "2116461306383614279",
+    "created_at": "2026-10-31T09:24:32.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-31T10:24:32.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2116461306383614279"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "1679858508467159041",
+          "start": 3,
+          "username": "Amiartisan"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2116461306383614279",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 47
+    },
+    "referenced_tweets": [
+      {
+        "id": "2116027267390509336",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @Amiartisan: 这是大学生心理健康课本。\n我不明白在世界上易性症已经去病化的今天，为何在所有人接触的课本里还有如此歧视和偏见的描写，如“性爱倾向为纯粹同性恋”“歧途”“非要请医生改变成女性”、以及将其和其他心理问题放在一起，鼓励歧视和扭转的描述。\n难道这就是某些…"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2116027257869443072",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HV2jlHBaIAAaJpG.jpg",
+        "width": 1536
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2116027257907204096",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HV2jlHKaUAAo0N1.jpg",
+        "width": 1536
+      },
+      {
+        "height": 2048,
+        "media_key": "3_2116027257907191808",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HV2jlHKaIAA2jow.jpg",
+        "width": 1536
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1934880636319485955",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Top level interests and hobbies groupings, like Food or Travel",
+              "id": "65",
+              "name": "Interests and Hobbies Vertical"
+            },
+            "entity": {
+              "description": "Wellness & Health",
+              "id": "903303816698671104",
+              "name": "Wellness and health"
+            }
+          }
+        ],
+        "conversation_id": "2116461306383614279",
+        "created_at": "2026-10-31T09:24:32.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-31T10:24:32.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2116461306383614279"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "1679858508467159041",
+              "start": 3,
+              "username": "Amiartisan"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2116461306383614279",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 47
+        },
+        "referenced_tweets": [
+          {
+            "id": "2116027267390509336",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @Amiartisan: 这是大学生心理健康课本。\n我不明白在世界上易性症已经去病化的今天，为何在所有人接触的课本里还有如此歧视和偏见的描写，如“性爱倾向为纯粹同性恋”“歧途”“非要请医生改变成女性”、以及将其和其他心理问题放在一起，鼓励歧视和扭转的描述。\n难道这就是某些…"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2116027257869443072",
+            "3_2116027257907204096",
+            "3_2116027257907191808"
+          ]
+        },
+        "author_id": "1679858508467159041",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Top level interests and hobbies groupings, like Food or Travel",
+              "id": "65",
+              "name": "Interests and Hobbies Vertical"
+            },
+            "entity": {
+              "description": "Wellness & Health",
+              "id": "903303816698671104",
+              "name": "Wellness and health"
+            }
+          }
+        ],
+        "conversation_id": "2116027267390509336",
+        "created_at": "2026-10-30T04:39:49.000Z",
+        "display_text_range": [
+          0,
+          134
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-30T05:39:49.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2116027267390509336"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/torJKbwVVu",
+              "end": 158,
+              "expanded_url": "https://x.com/Amiartisan/status/2116027267390509336/photo/1",
+              "media_key": "3_2116027257869443072",
+              "start": 135,
+              "url": "https://t.co/torJKbwVVu"
+            },
+            {
+              "display_url": "pic.x.com/torJKbwVVu",
+              "end": 158,
+              "expanded_url": "https://x.com/Amiartisan/status/2116027267390509336/photo/1",
+              "media_key": "3_2116027257907204096",
+              "start": 135,
+              "url": "https://t.co/torJKbwVVu"
+            },
+            {
+              "display_url": "pic.x.com/torJKbwVVu",
+              "end": 158,
+              "expanded_url": "https://x.com/Amiartisan/status/2116027267390509336/photo/1",
+              "media_key": "3_2116027257907191808",
+              "start": 135,
+              "url": "https://t.co/torJKbwVVu"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2116027267390509336",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2116027257869443072"
+          },
+          {
+            "media_key": "3_2116027257907204096"
+          },
+          {
+            "media_key": "3_2116027257907191808"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 74,
+          "impression_count": 32792,
+          "like_count": 597,
+          "quote_count": 15,
+          "reply_count": 38,
+          "retweet_count": 47
+        },
+        "reply_settings": "everyone",
+        "text": "这是大学生心理健康课本。\n我不明白在世界上易性症已经去病化的今天，为何在所有人接触的课本里还有如此歧视和偏见的描写，如“性爱倾向为纯粹同性恋”“歧途”“非要请医生改变成女性”、以及将其和其他心理问题放在一起，鼓励歧视和扭转的描述。\n难道这就是某些人说的“没有歧视”？😁 https://t.co/torJKbwVVu"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2025-06-17T07:48:01.000Z",
+        "description": "MtF/小证2026.6/家长党/持证含糖 HRT2026.10.5/诞生日2009.10.10/高一休学/175cm/64kg/重庆&苏州/想要变可爱/友所有人/同类贴贴/缺爱/INFP-T/双/二次元/音游/百合/术力口\n详细自介→https://t.co/P1QvnGUZDW",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "i.sgexilq.com",
+                "end": 141,
+                "expanded_url": "https://i.sgexilq.com",
+                "start": 118,
+                "url": "https://t.co/P1QvnGUZDW"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "sgexilq.com",
+                "end": 23,
+                "expanded_url": "https://sgexilq.com",
+                "start": 0,
+                "url": "https://t.co/lYYLB3nMq8"
+              }
+            ]
+          }
+        },
+        "id": "1934880636319485955",
+        "is_identity_verified": false,
+        "location": "谢谢你，让我做了一场甜甜的梦",
+        "most_recent_tweet_id": "2116461306383614279",
+        "name": "雪泠酱🍥🏳️‍⚧️",
+        "pinned_tweet_id": "2102392920439734600",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1934880636319485955/1772993220",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2096590535536603136/BS8SOQEU_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 557,
+          "following_count": 735,
+          "like_count": 6665,
+          "listed_count": 0,
+          "media_count": 79,
+          "tweet_count": 759
+        },
+        "url": "https://t.co/lYYLB3nMq8",
+        "username": "mrsksyrx_xl",
+        "verified": true,
+        "verified_type": "blue"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-07-14T14:20:59.000Z",
+        "description": "🏳️‍⚧️｜She/Her｜烤｜mai｜mzk推｜计算机｜Mac｜Linux｜Smartisan大好き｜最好最好的宝宝@WuYueMeow｜试着去成为这个世界美好的那部分吧",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 69,
+                "start": 59,
+                "username": "WuYueMeow"
+              }
+            ]
+          }
+        },
+        "id": "1679858508467159041",
+        "is_identity_verified": false,
+        "location": "宝宝心里❤️",
+        "most_recent_tweet_id": "2116425155564220615",
+        "name": "夕子",
+        "pinned_tweet_id": "1980666621510451487",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1679858508467159041/1769603323",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2116117442078580736/QgmV8ymb_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 540,
+          "following_count": 163,
+          "like_count": 4103,
+          "listed_count": 0,
+          "media_count": 200,
+          "tweet_count": 1174
+        },
+        "url": "",
+        "username": "Amiartisan",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}
